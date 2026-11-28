@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Claude-Tutor: 학원·과외 강사를 위해 만든 시험 대비 자료 플러그인">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3b3f"/><stop offset="0.55" stop-color="#11545a"/><stop offset="1" stop-color="#1f2f5c"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4a261"/><stop offset="1" stop-color="#e0663a"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/></pattern>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ffd8a8"/></marker></defs>
+<rect width="1280" height="340" rx="22" fill="url(#bg)"/><rect width="1280" height="340" rx="22" fill="url(#grid)"/>
+<g font-family="'Noto Sans KR', Pretendard, 'Malgun Gothic', 'Apple SD Gothic Neo', 'Segoe UI', sans-serif">
+
+<rect x="72" y="70" width="64" height="6" rx="3" fill="url(#accent)"/>
+<text x="72" y="118" fill="#ffd8a8" font-size="30" font-weight="700">학원·과외 강사를 위해 만든</text>
+<text x="68" y="210" fill="#ffffff" font-size="96" font-weight="800" letter-spacing="-1">Claude-Tutor</text>
+<text x="72" y="266" fill="#d6ecec" font-size="30" font-weight="500">국어 · 영어 · 수학 시험 대비 자료를 PDF와 한글(hwpx)로</text>
+<g transform="translate(980 62)">
+<rect x="0" y="18" width="170" height="226" rx="10" fill="#ffffff" fill-opacity="0.92"/>
+<rect x="44" y="0" width="170" height="226" rx="10" fill="#ffffff"/>
+<rect x="60" y="18" width="34" height="34" rx="6" fill="#11545a"/><rect x="104" y="22" width="90" height="10" rx="4" fill="#11545a" fill-opacity="0.8"/><rect x="104" y="40" width="64" height="7" rx="3" fill="#9aa9b4"/>
+<rect x="60" y="62" width="138" height="4" fill="#11545a"/><rect x="60" y="62" width="30" height="4" fill="#e0663a"/>
+<rect x="60" y="80" width="138" height="8" rx="3" fill="#c9d6dc"/><rect x="60" y="96" width="120" height="8" rx="3" fill="#c9d6dc"/><rect x="60" y="112" width="132" height="8" rx="3" fill="#c9d6dc"/>
+<rect x="60" y="134" width="138" height="54" rx="6" fill="#fdeee6" stroke="#e0663a" stroke-width="2"/><rect x="70" y="146" width="80" height="8" rx="3" fill="#e0663a" fill-opacity="0.7"/><rect x="70" y="162" width="110" height="7" rx="3" fill="#c9d6dc"/>
+<text x="129" y="214" fill="#11545a" font-size="16" font-weight="800" text-anchor="middle">PDF · hwpx</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,67 @@
+{
+ "title": "실전 예상 문제 제1회",
+ "canvas_title": "본보기 영어 예상 문제 제1회",
+ "round": 1,
+ "area": "영어 영역",
+ "subtitle": "실전 예상 · 본보기 지문으로",
+ "counts": "선택형 1문항(본보기: 실제로는 지문 10개로 10문항)",
+ "points_note": "[3점] 표시가 없는 문항은 2점",
+ "ratio": {
+  "A": 60,
+  "B": 30,
+  "C": 10
+ },
+ "items": [
+  {
+   "no": 1,
+   "passage": "passage.json",
+   "type": "요약",
+   "label": "요약",
+   "anchors": [
+    2,
+    3,
+    4
+   ],
+   "target": "2번째 문장 주제문(빈 여백) + 4번째 문장 결론(더 많이 가르침)을 두 칸으로",
+   "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
+   "points": 3,
+   "build": {
+    "order": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "edit": [
+     {
+      "n": 2,
+      "find": "margins",
+      "put": "margins*"
+     }
+    ]
+   },
+   "footnotes": [
+    "*margin: 여백"
+   ],
+   "summary": "→ Space that is left (A)______ in a notebook can be more (B)______ than a full page, since it invites the reader to come back and think further.",
+   "choices": [
+    "crowded – useful",
+    "untouched – confusing",
+    "decorated – instructive",
+    "unused – instructive",
+    "blank – harmful"
+   ],
+   "answer": 4,
+   "explain": {
+    "key": "빈 여백은 질문할 자리를 주고, 빈 곳이 가득 찬 곳보다 더 많이 가르친다. (A)는 비어 있음, (B)는 배움에 도움이 됨이다.",
+    "evidence": "give the mind room to ask questions, the empty part of a page often teaches more than the full part",
+    "wrong": {
+     "1": "(B)만 맞음. (A)의 빽빽한 곳은 1번째 문장처럼 채운 쪽이라 반대",
+     "2": "(A)만 맞음. (B)의 헷갈리게 함은 더 많이 가르친다(teaches more)와 반대",
+     "3": "(B)만 맞음. (A)의 꾸밈은 글에 없고, 글은 비워 두는 것을 말함",
+     "5": "(A)만 맞음. (B)의 해로움은 더 많이 가르친다는 결론과 반대"
+    }
+   }
+  }
+ ]
+}

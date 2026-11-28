@@ -1,0 +1,270 @@
+{
+ "passage": "passage.json",
+ "no": 1,
+ "items": [
+  {
+   "no": 1,
+   "title_ko": "말보다 많이 전하는 침묵",
+   "passage": [
+    "Many speakers rush to fill every pause in a conversation. However, short silences give listeners time to think. A listener who is given a quiet moment often comes back with a deeper reply. Thus, a well-placed pause can say more than a stream of words."
+   ],
+   "footnotes": [],
+   "choices": [
+    "tips for keeping a conversation going without breaks",
+    "reasons why long speeches bore listeners",
+    "the benefit of short silences in conversation",
+    "how speaking fast shows confidence",
+    "the risk of thinking too long before replying"
+   ],
+   "answer": 3,
+   "structure": [
+    [
+     "1번째 문장 통념: 많은 학생은 공책의 모든 줄을 채운다",
+     "1번째 문장 통념: 많은 사람은 대화의 모든 틈을 서둘러 말로 채운다"
+    ],
+    [
+     "2번째 문장 주제문: However, 빈 여백은 질문할 자리를 준다",
+     "2번째 문장 주제문: However, 짧은 침묵은 생각할 시간을 준다"
+    ],
+    [
+     "3번째 문장 뒷받침: 자리를 남기는 독자가 돌아와 의문을 더한다",
+     "3번째 문장 뒷받침: 조용한 틈을 얻은 듣는 이가 더 깊은 대답을 한다"
+    ],
+    [
+     "4번째 문장 결론: Thus, 빈 곳이 가득 찬 곳보다 더 많이 가르친다",
+     "4번째 문장 결론: Thus, 알맞은 멈춤이 쏟아지는 말보다 더 많이 전한다"
+    ]
+   ],
+   "ko": "많은 사람은 대화의 모든 틈을 서둘러 말로 채운다. 그러나 짧은 침묵은 듣는 이에게 생각할 시간을 준다. 조용한 틈을 얻은 듣는 이는 더 깊은 대답을 가지고 돌아올 때가 많다. 그래서 알맞은 자리의 멈춤은 쏟아지는 말보다 더 많은 것을 전할 수 있다.",
+   "lecture": {
+    "skill": "통념과 맞서는 주제문을 찾아 글 전체를 묶는 주제 고르기",
+    "logic": [
+     [
+      "통념 보기",
+      "1번째 문장 Many speakers rush to fill every pause",
+      "많은 사람이 하는 일(틈을 말로 채움)을 먼저 보인다. 필자는 이와 다른 말을 할 것이다."
+     ],
+     [
+      "주제문 찾기",
+      "2번째 문장 However, short silences give listeners time to think",
+      "However 뒤가 필자의 생각이다. 소재는 짧은 침묵, 핵심은 '생각할 시간을 준다'이다."
+     ],
+     [
+      "뒷받침과 결론 보기",
+      "3번째 문장 comes back with a deeper reply / 4번째 문장 Thus, a well-placed pause can say more",
+      "더 깊은 대답(3번째)과 Thus 뒤 결론(4번째)이 모두 침묵의 좋은 점을 다시 말한다."
+     ],
+     [
+      "선지 고르기",
+      "③ the benefit of short silences in conversation",
+      "짧은 침묵(short silences)과 좋은 점(benefit)을 함께 담은 것은 ③뿐이다."
+     ]
+    ],
+    "final": "대화에서 짧은 침묵이 주는 좋은 점 → ③",
+    "check": "주제를 물음으로 바꾼다. '대화 속 짧은 침묵은 왜 좋은가?'에 2~4번째 문장이 모두 답하는지 본다.",
+    "choices": [
+     [
+      "끊김 없이 대화를 이어 가는 요령",
+      "1번째 문장의 통념(틈을 채움) 쪽이다. However 뒤 필자의 생각과 반대이다.",
+      "통념 쪽"
+     ],
+     [
+      "긴 연설이 듣는 이를 지루하게 하는 까닭",
+      "4번째 문장의 a stream of words는 견주는 대상일 뿐이다. 지루함 이야기는 없다.",
+      "없는 내용"
+     ],
+     [
+      "대화에서 짧은 침묵이 주는 좋은 점",
+      "2번째 문장 주제문과 4번째 문장 결론을 그대로 담는다.",
+      "정답"
+     ],
+     [
+      "빨리 말하는 것이 자신감을 보여 주는 방식",
+      "말의 빠르기와 자신감은 글에 나오지 않는다.",
+      "없는 내용"
+     ],
+     [
+      "대답하기 전에 너무 오래 생각하는 것의 위험",
+      "글은 생각할 시간을 좋게 본다. 위험이라고 하면 반대이다.",
+      "반대 내용"
+     ]
+    ],
+    "words": [
+     [
+      "benefit",
+      "좋은 점, 이점",
+      "advantage",
+      "drawback"
+     ],
+     [
+      "silence",
+      "침묵",
+      "quiet",
+      "noise"
+     ],
+     [
+      "confidence",
+      "자신감",
+      "self-belief",
+      "doubt"
+     ]
+    ],
+    "ask": [
+     [
+      "However 앞과 뒤 가운데 필자의 생각은 어느 쪽인가요?",
+      "뒤쪽이다. 앞은 많은 사람이 하는 일, 뒤는 필자가 말하고 싶은 것이다."
+     ],
+     [
+      "원본 1번과 무엇이 같은가요?",
+      "통념 → However 주제문 → 사람의 예 → Thus 결론의 뼈대가 같고, 비어 있는 것이 오히려 더 많은 일을 한다는 생각이 같다."
+     ]
+    ],
+    "mistakes": [
+     [
+      "①을 고른다",
+      "conversation이라는 낱말이 겹쳐 고른 것이다. 끊김 없이 이어 가기는 1번째 문장의 통념이라고 짚는다."
+     ],
+     [
+      "⑤를 고른다",
+      "thinking, replying 같은 글 속 낱말만 보고 고른 것이다. 글은 생각할 시간을 좋게 본다는 점을 다시 읽게 한다."
+     ]
+    ]
+   }
+  },
+  {
+   "no": 2,
+   "title_ko": "비워 둔 한 시간의 쓸모",
+   "passage": [
+    "Many people pack every hour of their week with plans. However, open time on a calendar leaves space for new ideas. A worker who keeps one free afternoon often uses it to solve problems that busy days hide. Thus, an unplanned hour can be more useful than a planned one."
+   ],
+   "footnotes": [],
+   "choices": [
+    "the value of free time in a schedule",
+    "how to plan a week down to the hour",
+    "why busy workers feel tired on weekends",
+    "the cost of missing deadlines at work",
+    "ways to share a calendar with coworkers"
+   ],
+   "answer": 1,
+   "structure": [
+    [
+     "1번째 문장 통념: 많은 학생은 공책의 모든 줄을 채운다",
+     "1번째 문장 통념: 많은 사람은 한 주의 모든 시간을 계획으로 채운다"
+    ],
+    [
+     "2번째 문장 주제문: However, 빈 여백은 질문할 자리를 준다",
+     "2번째 문장 주제문: However, 달력의 빈 시간은 새 생각이 들어올 자리를 남긴다"
+    ],
+    [
+     "3번째 문장 뒷받침: 자리를 남기는 독자가 돌아와 의문과 연결을 더한다",
+     "3번째 문장 뒷받침: 오후 하나를 비워 둔 직장인이 바쁜 날에 가려진 문제를 푼다"
+    ],
+    [
+     "4번째 문장 결론: Thus, 빈 곳이 가득 찬 곳보다 더 많이 가르친다",
+     "4번째 문장 결론: Thus, 계획하지 않은 한 시간이 계획한 시간보다 더 쓸모 있다"
+    ]
+   ],
+   "ko": "많은 사람은 한 주의 모든 시간을 계획으로 빽빽이 채운다. 그러나 달력의 빈 시간은 새로운 생각이 들어올 자리를 남긴다. 오후 하나를 비워 두는 직장인은 바쁜 날에는 보이지 않던 문제를 그 시간에 풀 때가 많다. 그래서 계획하지 않은 한 시간이 계획한 한 시간보다 더 쓸모 있을 수 있다.",
+   "lecture": {
+    "skill": "예와 결론이 함께 가리키는 주제 고르기",
+    "logic": [
+     [
+      "통념 보기",
+      "1번째 문장 Many people pack every hour of their week with plans",
+      "시간을 계획으로 가득 채우는 것이 많은 사람의 습관이다. 필자는 이와 다른 말을 할 것이다."
+     ],
+     [
+      "주제문 찾기",
+      "2번째 문장 However, open time on a calendar leaves space for new ideas",
+      "However 뒤가 필자의 생각이다. 빈 시간이 새 생각이 들어올 자리가 된다."
+     ],
+     [
+      "예와 결론 잇기",
+      "3번째 문장 keeps one free afternoon ~ to solve problems / 4번째 문장 Thus, an unplanned hour can be more useful",
+      "빈 오후로 문제를 푼 예(3번째)와 Thus 뒤 결론(4번째)이 모두 빈 시간이 쓸모 있다고 말한다."
+     ],
+     [
+      "선지 고르기",
+      "① the value of free time in a schedule",
+      "빈 시간(free time)과 쓸모(value)를 함께 담은 것은 ①뿐이다."
+     ]
+    ],
+    "final": "일정 속 빈 시간의 쓸모 → ①",
+    "check": "①을 제목처럼 붙이고 2~4번째 문장을 읽는다. 모든 문장이 빈 시간의 쓸모를 말하는지 본다.",
+    "choices": [
+     [
+      "일정 속 빈 시간의 가치",
+      "2번째 문장 주제문(빈 시간이 자리를 남김)과 4번째 문장 결론(더 쓸모 있음)을 담는다.",
+      "정답"
+     ],
+     [
+      "한 주를 한 시간 단위까지 계획하는 법",
+      "1번째 문장의 통념 쪽이다. However 뒤 필자의 생각과 반대이다.",
+      "통념 쪽"
+     ],
+     [
+      "바쁜 직장인이 주말에 지치는 까닭",
+      "3번째 문장의 busy days만 본 것이다. 주말과 지침은 글에 나오지 않는다.",
+      "없는 내용"
+     ],
+     [
+      "직장에서 마감을 놓치는 일의 대가",
+      "마감 이야기는 없다. 3번째 문장의 problems를 마감 문제로 넓혀 읽은 것이다.",
+      "없는 내용"
+     ],
+     [
+      "동료와 달력을 함께 쓰는 방법",
+      "calendar라는 낱말만 겹친다. 달력을 함께 쓰는 이야기는 없다.",
+      "낱말 겹침"
+     ]
+    ],
+    "words": [
+     [
+      "value",
+      "가치",
+      "worth",
+      "–"
+     ],
+     [
+      "schedule",
+      "일정",
+      "timetable",
+      "–"
+     ],
+     [
+      "deadline",
+      "마감",
+      "due date",
+      "–"
+     ],
+     [
+      "coworker",
+      "동료",
+      "colleague",
+      "–"
+     ]
+    ],
+    "ask": [
+     [
+      "3번째 문장의 직장인 이야기는 글에서 어떤 구실을 하나요?",
+      "2번째 문장 주제문을 보여 주는 예이다. 예만 보고 주제를 고르면 안 된다."
+     ],
+     [
+      "4번째 문장의 Thus 뒤는 2번째 문장과 어떤 관계인가요?",
+      "같은 생각을 결론으로 다시 말한다. 주제문과 결론이 같은 말을 하는지 확인한다."
+     ]
+    ],
+    "mistakes": [
+     [
+      "⑤를 고른다",
+      "calendar가 글에 나와서 고른 것이다. 낱말이 겹친다고 주제가 되지 않는다고 짚는다."
+     ],
+     [
+      "②를 고른다",
+      "plan, hour가 많이 보여 고른 것이다. 계획을 꼼꼼히 세우는 것은 1번째 문장의 통념이고 필자는 반대로 말한다."
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "passage": "passage.json",
+ "blueprint": "blueprint_1.json",
+ "title": "변형 문제",
+ "items": [
+  {
+   "no": 1,
+   "row": "blank",
+   "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+   "build": {
+    "order": [
+     1,
+     2,
+     3
+    ],
+    "edit": [
+     {
+      "n": 2,
+      "find": "room to ask questions",
+      "put": "____________"
+     }
+    ]
+   },
+   "choices": [
+    "a clear rule for writing faster",
+    "room to ask questions",
+    "a break from all thinking",
+    "a reason to skip the reading",
+    "a place to copy the teacher's words"
+   ],
+   "answer": 2,
+   "explain": {
+    "key": "However 뒤는 1번째 문장의 통념(모든 줄을 채움)과 반대로 빈 여백의 쓸모를 말한다. 3번째 문장에서 자리를 남긴 독자가 돌아와 의문을 더하므로 여백은 질문할 자리이다.",
+    "evidence": "However, returns to add doubts and new links",
+    "wrong": {
+     "1": "쓰는 빠르기는 글에 없음",
+     "3": "독자는 돌아와 의문과 연결을 더하므로 생각을 쉬는 것과 반대",
+     "4": "독자는 다시 돌아온다(returns). 건너뛴다는 말과 반대",
+     "5": "옮겨 적기는 1번째 문장처럼 채우는 일이라 However 뒤에 올 수 없음"
+    }
+   }
+  },
+  {
+   "no": 2,
+   "row": "writing",
+   "kind": "writing",
+   "stem": "다음 물음에 답하시오.",
+   "subs": [
+    {
+     "label": "(1)",
+     "ask": "다음 글의 빈칸에 들어갈 문장을 우리말과 뜻이 같도록 <보기>의 말을 모두 한 번씩 사용하여 쓰시오.",
+     "passage_n": 3,
+     "blank": "Thus, ____________________.",
+     "ko": "그래서 쪽의 빈 곳은 가득 찬 곳보다 더 많은 것을 가르칠 때가 많다.",
+     "words": [
+      "more",
+      "the full part",
+      "teach",
+      "often",
+      "the empty part of a page",
+      "than"
+     ],
+     "conditions": [
+      "<보기>의 말은 필요하면 형태를 바꿀 것",
+      "Thus, 뒤에 이어 쓸 것"
+     ],
+     "lines": 2,
+     "answer": "Thus, the empty part of a page often teaches more than the full part.",
+     "scoring": [
+      "teach를 teaches로 바꿈 (2점)",
+      "often을 teaches 앞에 둠 (1점)",
+      "more than the full part를 바른 차례로 씀 (1점)"
+     ],
+     "accept": "4점 만점. <보기>의 말을 빠뜨리거나 더하면 하나에 1점씩 감점(0점 아래로는 깎지 않음). Thus,를 다시 쓰지 않아도 맞음. 첫 글자 대소문자와 마침표는 따지지 않음",
+     "wrong": "the empty part of a page teach often more than the full part(동사 꼴과 often의 자리가 틀림)",
+     "notes": []
+    },
+    {
+     "label": "(2)",
+     "ask": "다음 문장에서 어법상 틀린 부분을 두 군데 찾아 바르게 고쳐 쓰시오.",
+     "box": [
+      "Every students who keeps a notebook have a different way of using it."
+     ],
+     "conditions": [
+      "틀린 말과 고친 말을 '틀린 말 → 고친 말'의 꼴로 쓸 것"
+     ],
+     "lines": 2,
+     "answer": "students → student, have → has",
+     "scoring": [
+      "students → student (2점)",
+      "have → has (2점)"
+     ],
+     "accept": "4점 만점. 고친 곳마다 2점. 틀린 곳만 찾고 고치지 못하면 그곳은 1점",
+     "wrong": "keeps → keep(who의 앞말은 student 하나라 keeps가 맞음), have를 그대로 둠(주어 Every student는 하나라 has)",
+     "notes": []
+    }
+   ],
+   "explain": {
+    "key": "주어에 맞는 동사의 꼴(teaches)과 often의 자리, every 뒤의 단수 명사, 관계사절을 건너뛴 주어와 동사의 일치를 쓸 수 있는지 묻는다.",
+    "evidence": "every line of their notebooks, A reader who leaves space returns, the empty part of a page often teaches more than the full part",
+    "wrong": {}
+   }
+  }
+ ],
+ "common_edit": [
+  {
+   "n": 2,
+   "find": "margins",
+   "put": "margins*"
+  }
+ ],
+ "footnotes": [
+  "*margin: 여백"
+ ]
+}

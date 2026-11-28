@@ -1,8 +1,8 @@
+<p align="center">
+  <img src="docs/images/banner.svg" alt="Claude-Tutor: 학원·과외 강사를 위해 만든 시험 대비 자료 플러그인" width="100%">
+</p>
+
 <div align="center">
-
-# claude-tutor
-
-**학원·과외 강사를 위한 국어·영어·수학 시험 대비 자료 만들기 (무료)**
 
 [![release](https://img.shields.io/github/v/release/akaz01/claude-tutor?label=release&color=2ea44f)](https://github.com/akaz01/claude-tutor/releases/latest)
 [![license](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey)](LICENSE)
@@ -32,6 +32,12 @@
 </tbody>
 </table>
 
+<p align="center"><b><a href="#결과물-미리-보기">👀 결과물 미리 보기</a></b></p>
+
+<p align="center">
+  <img src="docs/images/flow.svg" alt="쓰는 흐름: 자료 올리기 → 말하기 → 받기" width="100%">
+</p>
+
 <br>
 
 ---
@@ -43,15 +49,59 @@
 <table>
 <thead><tr><th nowrap>부르는 말</th><th>영어</th><th>국어</th><th>수학</th></tr></thead>
 <tbody>
-<tr><td nowrap align="center"><kbd>분석:</kbd></td><td>지문분석: 원본 문제, 수업자료(문장 카드), 단어 목록, 해석, 문장 요약, 단어 시험, 어법</td><td>지문 자료: 풀기, 구조, 본문, 문항, 확인</td><td>문제지와 해설지</td></tr>
-<tr><td nowrap align="center"><kbd>변형:</kbd></td><td>한 지문 변형 문제 세트</td><td>한 지문 변형 문제 세트</td><td>문제지 속 유제 네 문항</td></tr>
-<tr><td nowrap align="center"><kbd>예상:</kbd></td><td>지문 열 개로 실전 예상 문제지</td><td>준비 중</td><td>준비 중</td></tr>
-<tr><td nowrap align="center"><kbd>대비:</kbd></td><td>위를 차례로</td><td>위를 차례로</td><td>위를 차례로</td></tr>
+<tr><td nowrap align="center"><kbd>분석:</kbd></td><td><b>지문분석</b>: 원본 문제, 수업자료(문장 카드), 단어 목록, 해석, 문장 요약, 단어 시험, 어법</td><td><b>지문 자료</b>: 풀기, 구조, 본문, 문항, 확인</td><td><b>문제지와 해설지</b>: 대표 문항, 유제, 서술형과 풀이</td></tr>
+<tr><td nowrap align="center"><kbd>변형:</kbd></td><td><b>변형 문제</b>: 한 지문으로 2문항(선택형 1 + 서술형 1)</td><td><b>변형 문제</b>: 한 지문으로 변형 세트</td><td><b>유제</b>: 문제지 속 유제 네 문항</td></tr>
+<tr><td nowrap align="center"><kbd>동형:</kbd></td><td><b>동형 문제</b>: 원본과 같은 발문·유형·글 구조로 <b>새로 쓴 지문</b> 2문항</td><td>준비 중</td><td>준비 중</td></tr>
+<tr><td nowrap align="center"><kbd>예상:</kbd></td><td><b>실전 예상 문제지</b>: 시험 범위 지문을 모아 10문항씩 한 회로 만든 수능 꼴 2단 시험지(지문 하나에 한 문항, 원래 나온 유형은 빼고), 출제 구성표, 정답과 해설</td><td>준비 중</td><td>준비 중</td></tr>
+<tr><td nowrap align="center"><kbd>대비:</kbd></td><td>한 지문으로 <b>지문분석 → 변형 문제 → 동형 문제</b>를 차례로 만들어 한 세트로 묶습니다. 시험 범위 지문이 여럿이면 <b>실전 예상 문제지</b>까지 만듭니다.</td><td>한 지문으로 <b>지문 자료 → 변형 문제</b>를 차례로 만듭니다.</td><td>문항마다 <b>문제지와 해설지</b>(유제 포함)를 만듭니다.</td></tr>
 </tbody>
 </table>
 
 > - **강사용과 학생용이 짝으로 나옵니다.** 강사용은 학생과 같은 문제에 문항마다 정답, 해설, 지도할 말이 붙습니다.
-> - 영어 지문분석은 `1 수업`(원본 문제, 수업자료, 단어 목록)과 `2 복습`(해석, 문장 요약, 단어 시험, 어법)으로 나뉘고, 강사용·학생용마다 **한 파일로 묶은 통합본 PDF**도 함께 나옵니다.
+> - 영어 자료는 `1 수업`(원본 문제, 수업자료, 단어 목록), `2 복습`(해석, 문장 요약, 단어 시험, 어법), `3 평가`(변형 문제, 동형 문제, 실전 예상 문제) 폴더로 나뉘고, 강사용·학생용마다 **한 파일로 묶은 통합본 PDF**도 함께 나옵니다.
+
+<p align="center">
+  <img src="docs/images/sets.svg" alt="영어 한 지문으로 나오는 자료: 1 수업, 2 복습, 3 평가" width="100%">
+</p>
+
+## 결과물 미리 보기
+
+플러그인이 직접 지은 짧은 본보기 지문으로 만든 실제 쪽입니다. 그림을 누르면 크게 볼 수 있습니다.
+
+<table>
+<thead><tr><th>영어 지문분석 · 강사용 문장 카드</th><th>영어 지문분석 · 학생용 수업자료</th></tr></thead>
+<tbody><tr>
+<td><img src="docs/images/pages/en-analysis-teacher.png" alt="영어 지문분석 강사용 문장 카드" width="100%"></td>
+<td><img src="docs/images/pages/en-analysis-student.png" alt="영어 지문분석 학생용 수업자료" width="100%"></td>
+</tr></tbody>
+<thead><tr><th>영어 변형 문제 · 학생용</th><th>영어 변형 문제 · 강사용 해설과 강의</th></tr></thead>
+<tbody><tr>
+<td><img src="docs/images/pages/en-variant-student.png" alt="영어 변형 문제 학생용" width="100%"></td>
+<td><img src="docs/images/pages/en-variant-teacher.png" alt="영어 변형 문제 강사용" width="100%"></td>
+</tr></tbody>
+<thead><tr><th>영어 동형 문제 · 학생용</th><th>영어 동형 문제 · 강사용 강의</th></tr></thead>
+<tbody><tr>
+<td><img src="docs/images/pages/en-isomorph-student.png" alt="영어 동형 문제 학생용" width="100%"></td>
+<td><img src="docs/images/pages/en-isomorph-teacher.png" alt="영어 동형 문제 강사용" width="100%"></td>
+</tr></tbody>
+<thead><tr><th>영어 실전 예상 문제지 · 학생용</th><th>영어 실전 예상 문제지 · 강사용 정답과 해설</th></tr></thead>
+<tbody><tr>
+<td><img src="docs/images/pages/en-mock-student.png" alt="영어 실전 예상 문제지 학생용" width="100%"></td>
+<td><img src="docs/images/pages/en-mock-teacher.png" alt="영어 실전 예상 문제지 강사용" width="100%"></td>
+</tr></tbody>
+<thead><tr><th>국어 지문 자료 · 풀기</th><th>국어 지문 자료 · 구조</th></tr></thead>
+<tbody><tr>
+<td><img src="docs/images/pages/ko-solve.png" alt="국어 지문 자료 풀기" width="100%"></td>
+<td><img src="docs/images/pages/ko-structure.png" alt="국어 지문 자료 구조" width="100%"></td>
+</tr></tbody>
+<thead><tr><th>수학 문제지</th><th>수학 해설지</th></tr></thead>
+<tbody><tr>
+<td><img src="docs/images/pages/math-problem.png" alt="수학 문제지" width="100%"></td>
+<td><img src="docs/images/pages/math-solution.png" alt="수학 해설지" width="100%"></td>
+</tr></tbody>
+</table>
+
+> 영어 원본 문제 강사용(정답 근거와 오답 까닭)도 함께 나옵니다: [그림 보기](docs/images/pages/en-original-teacher.png)
 
 ## 이런 원칙으로 만들었습니다
 
@@ -89,6 +139,10 @@
 | **Claude Code** (터미널) | 플러그인 명령 두 줄 |
 
 ### Claude 데스크톱 앱
+
+<p align="center">
+  <img src="docs/images/install.svg" alt="Claude 데스크톱 앱 설치 순서: zip 받기 → 플러그인 → 올리기 → 확인" width="100%">
+</p>
 
 #### 1단계: 앱 설치와 기능 켜기
 
@@ -158,9 +212,10 @@ claude plugin update tutor-kit@claude-tutor
 | 영어 지문분석 | `분석: 고2 3월 모의고사 영어 31번` |
 | 국어 지문 자료 | `분석: 고3 수능 국어 독서 첫 지문` |
 | 수학 문제지와 해설지 | `분석: 고1 중간고사 수학 12번` |
-| 변형 문제 | `변형: 위 지문으로 변형 문제` |
-| 영어 실전 예상 문제지 | `예상: 고3 영어 10지문` |
-| 한 번에 차례로 | `대비: 고2 3월 모의고사 영어 31번` |
+| 변형 문제 | `변형: 고2 3월 모의고사 영어 31번` |
+| 영어 동형 문제 | `동형: 고2 3월 모의고사 영어 31번` |
+| 영어 실전 예상 문제지 | `예상: 고3 영어 중간고사 범위 지문 10개` |
+| 지문분석부터 변형·동형까지 한 번에 | `대비: 고2 3월 모의고사 영어 31번` |
 
 - 지문이 여럿 든 자료를 올리면 **몇 번(어느 쪽) 지문으로 무엇을 만들지** 함께 말해 주세요. 말하지 않으시면 만들기 전에 여쭤봅니다.
 - 과목, 학년, 시험 이름이나 교재 이름을 함께 알려 주시면 묻는 것이 줄어듭니다.
@@ -194,7 +249,7 @@ claude plugin update tutor-kit@claude-tutor
 
 ### 0.1.0 (2026-11-28) — 첫 공개
 
-- 국어·영어·수학 `분석:`, 영어·국어 `변형:`, 영어 `예상:`, `대비:`
+- 국어·영어·수학 `분석:`, 영어·국어 `변형:`, 영어 `동형:`·`예상:`(실전 예상 문제지), `대비:`
 - 결과는 PDF와 hwpx, 강사용과 학생용
 - Claude 데스크톱 앱과 Claude Code에서 플러그인 하나로 동작하고, 필요한 프로그램은 알아서 설치합니다
 - 글꼴(Noto Sans KR, Noto Serif KR, STIX Two Math, Tinos)이 들어 있어 인터넷 글꼴을 받지 않습니다
