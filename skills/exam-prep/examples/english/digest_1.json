@@ -1,0 +1,94 @@
+{
+ "sentences": [
+  {
+   "n": 1,
+   "en": "Many students / fill / every line / of their notebooks.",
+   "ko": "많은 학생들은 공책의 모든 줄을 채운다.",
+   "point": "every line: every 뒤에는 단수 명사 (every lines ×)",
+   "sum": "공책을 가득 채우는 학생들",
+   "role": "통념"
+  },
+  {
+   "n": 2,
+   "en": "However, / blank margins / give / the mind / room to ask questions.",
+   "ko": "그러나 빈 여백은 마음에 질문할 자리를 준다.",
+   "point": "give + 간접목적어 + 직접목적어: ~에게 …을 주다",
+   "sum": "여백은 질문할 자리를 줌",
+   "role": "주제문"
+  },
+  {
+   "n": 3,
+   "en": "A reader / who leaves space / returns / to add doubts and new links.",
+   "ko": "자리를 남기는 독자는 의문과 새 연결을 더하려고 돌아온다.",
+   "point": "A reader who leaves ~ returns: 주어는 A reader(단수) → returns",
+   "sum": "자리를 남긴 독자는 돌아옴",
+   "role": "근거"
+  },
+  {
+   "n": 4,
+   "en": "Thus, / the empty part of a page / often teaches / more / than the full part.",
+   "ko": "그래서 쪽의 빈 곳은 가득 찬 곳보다 더 많은 것을 가르칠 때가 많다.",
+   "point": "teaches more than ~: 비교급 + than",
+   "sum": "빈 곳이 더 많이 가르침",
+   "role": "결론"
+  }
+ ],
+ "words": [
+  [
+   "fill",
+   "동",
+   "채우다",
+   "pack",
+   "drain"
+  ],
+  [
+   "margin",
+   "명",
+   "여백",
+   "edge",
+   "center"
+  ],
+  [
+   "blank",
+   "형",
+   "빈",
+   "vacant",
+   "covered"
+  ],
+  [
+   "mind",
+   "명",
+   "마음",
+   "brain",
+   "body"
+  ],
+  [
+   "doubt",
+   "명",
+   "의문",
+   "uncertainty",
+   "trust"
+  ],
+  [
+   "link",
+   "명",
+   "연결",
+   "tie",
+   "gap"
+  ],
+  [
+   "often",
+   "부",
+   "자주",
+   "frequently",
+   "rarely"
+  ],
+  [
+   "part",
+   "명",
+   "부분",
+   "piece",
+   "whole"
+  ]
+ ]
+}

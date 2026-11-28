@@ -1,0 +1,12 @@
+{
+  "name": "tutor-kit",
+  "version": "0.1.0",
+  "description": "학원·과외 강사를 위한 국어·영어·수학 시험 대비 자료 만들기 (지문·문항 분석, 변형·예상 문제, PDF와 한글 hwpx)",
+  "author": {
+    "name": "AkazHoon",
+    "email": "akazhoon@gmail.com"
+  },
+  "repository": "https://github.com/akaz01/claude-tutor",
+  "license": "CC-BY-NC-4.0",
+  "keywords": ["education", "tutor", "hagwon", "korea", "exam-prep", "naeshin", "suneung"]
+}

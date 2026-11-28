@@ -1,0 +1,30 @@
+{
+ "1": {
+  "stem": "다음 글의 주제로 가장 적절한 것은?",
+  "build": {
+   "order": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "edit": [
+    {
+     "n": 2,
+     "find": "margins",
+     "put": "margins*"
+    }
+   ]
+  },
+  "choices": [
+   "ways to fill notebooks neatly",
+   "the learning value of blank space in notes",
+   "reasons students dislike writing",
+   "how paper size affects memory",
+   "dangers of asking too many questions"
+  ],
+  "footnotes": [
+   "*margin: 여백"
+  ]
+ }
+}

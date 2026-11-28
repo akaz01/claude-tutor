@@ -1,0 +1,139 @@
+{
+ "lesson": {
+  "background": [
+   "여백에 질문과 생각을 적는 필기법이 여러 가지 있다."
+  ],
+  "board": [
+   "통념(1번째 문장) → However 주제(2번째 문장) → 까닭(3번째 문장) → Thus 결론(4번째 문장)"
+  ],
+  "qna": [
+   [
+    "room이 '방' 아닌가요?",
+    "여기서는 '자리, 여유'라는 뜻이다."
+   ]
+  ],
+  "solve": [
+   {
+    "do": "주제문을 찾는다",
+    "at": [
+     2
+    ],
+    "quote": "However, blank margins give the mind room to ask questions.",
+    "key": [
+     "blank margins"
+    ],
+    "then": "However 뒤 2번째 문장이 주제문이다. 빈 여백이 생각할 자리를 준다."
+   },
+   {
+    "do": "선지를 고른다",
+    "at": [],
+    "then": "빈 여백과 배움이 함께 든 ②를 고른다."
+   }
+  ]
+ },
+ "hit": {
+  "1": [
+   1,
+   "every 뒤는 단수 명사다.",
+   "every line에 밑줄"
+  ],
+  "2": [
+   3,
+   "However 뒤가 주제문이다. 빈칸이 여기서 나온다.",
+   "However에 세모"
+  ],
+  "3": [
+   2,
+   "A reader의 동사를 찾아라.",
+   "returns에 V"
+  ],
+  "4": [
+   2,
+   "Thus 뒤는 결론이다.",
+   "Thus에 동그라미"
+  ]
+ },
+ "mark": {
+  "1": [
+   "every line"
+  ],
+  "2": [
+   "However",
+   "room to ask questions"
+  ],
+  "3": [
+   "returns"
+  ],
+  "4": [
+   "Thus"
+  ]
+ },
+ "expect": {
+  "1": [
+   "어법",
+   "every 뒤 명사의 꼴 묻기",
+   "단수 명사 line"
+  ],
+  "2": [
+   "빈칸",
+   "주제문의 핵심 구를 비우고 추론하기",
+   "room to ask questions"
+  ],
+  "3": [
+   "어법",
+   "주어와 동사의 일치 묻기",
+   "A reader ~ returns"
+  ],
+  "4": [
+   "순서",
+   "Thus를 단서로 마지막 자리 찾기",
+   "까닭을 말한 3번째 문장 뒤"
+  ]
+ },
+ "read": {
+  "1": "공책을 가득 채우는 흔한 모습으로 글을 연다.",
+  "2": "빈 여백이 질문할 자리를 준다는 주제를 내놓는다.",
+  "3": "자리를 남긴 독자가 돌아와 생각을 더한다고 까닭을 든다.",
+  "4": "빈 곳이 더 많이 가르친다고 맺는다."
+ },
+ "grammar": [
+  {
+   "ask": "다음 중 어법상 틀린 것은?",
+   "choices": [
+    "She likes to read at night.",
+    "They is playing outside.",
+    "He has two brothers.",
+    "I went home early.",
+    "We were tired."
+   ],
+   "answer": 2,
+   "why": [
+    "like 뒤의 to부정사가 바르다.",
+    "They의 동사이므로 are로 고친다.",
+    "He의 동사 has가 바르다.",
+    "과거의 일을 말한 바른 문장이다.",
+    "We의 동사 were가 바르다."
+   ],
+   "from": "1번째 문장과 3번째 문장의 수 일치"
+  },
+  {
+   "ask": "다음 중 어법상 옳은 것은?",
+   "choices": [
+    "He can sings well.",
+    "She don't know him.",
+    "There are a cat here.",
+    "My friends live near the river.",
+    "I am go to school."
+   ],
+   "answer": 4,
+   "why": [
+    "can 뒤에는 동사원형 sing을 쓴다.",
+    "She의 동사이므로 doesn't로 고친다.",
+    "a cat은 하나이므로 is로 고친다.",
+    "주어 My friends와 동사 live가 맞다.",
+    "am going이나 go로 고친다."
+   ],
+   "from": "1번째 문장과 3번째 문장의 수 일치"
+  }
+ ]
+}

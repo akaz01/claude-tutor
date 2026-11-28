@@ -1,0 +1,317 @@
+{
+ "meta": {
+  "exam": "본보기 모의고사 영어",
+  "grade": "고1",
+  "copyright": "본보기(직접 지은 글)",
+  "canvas_title": "영어 지문분석 본보기",
+  "canvas_note": "직접 지은 짧은 글",
+  "originals": "originals.json",
+  "source_text": "source.json",
+  "types": [
+   "요지·주제·제목",
+   "빈칸",
+   "어법",
+   "어휘",
+   "서술형"
+  ]
+ },
+ "passages": [
+  {
+   "id": "X1",
+   "no": 1,
+   "type": "주제",
+   "score": 2,
+   "title_en": "What Empty Margins Teach",
+   "title_ko": "빈 여백이 가르치는 것",
+   "gist": "공책의 빈 여백은 질문하고 다시 생각할 자리를 주므로 가득 찬 쪽보다 더 많은 것을 가르친다.",
+   "summary": "많은 학생은 공책을 가득 채우지만 빈 여백이 질문할 자리를 준다. 자리를 남긴 독자는 돌아와 의문과 연결을 더하므로 빈 곳이 더 많은 것을 가르칠 때가 많다.",
+   "flow": [
+    [
+     "통념",
+     "1",
+     "많은 학생은 공책을 가득 채운다"
+    ],
+    [
+     "주제",
+     "2~3",
+     "여백은 질문하고 돌아올 자리를 준다"
+    ],
+    [
+     "결론",
+     "4",
+     "빈 곳이 더 많이 가르친다"
+    ]
+   ],
+   "sentences": [
+    {
+     "n": 1,
+     "chunks": [
+      [
+       "Many students",
+       "S"
+      ],
+      [
+       "fill",
+       "V"
+      ],
+      [
+       "every line",
+       "O"
+      ],
+      [
+       "of their notebooks.",
+       "M"
+      ]
+     ],
+     "lit": "많은 학생들은 / 채운다 / 모든 줄을 / 공책의",
+     "ko": "많은 학생들은 공책의 모든 줄을 채운다.",
+     "grammar": [
+      "every line: every 뒤에는 단수 명사 (every lines ×)"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "every 뒤 명사",
+      "q": "Many students fill every ( line / lines ) of their notebooks.",
+      "a": "line"
+     }
+    },
+    {
+     "n": 2,
+     "chunks": [
+      [
+       "However,",
+       "M"
+      ],
+      [
+       "blank margins",
+       "S"
+      ],
+      [
+       "give",
+       "V"
+      ],
+      [
+       "the mind",
+       "O"
+      ],
+      [
+       "room to ask questions.",
+       "O"
+      ]
+     ],
+     "lit": "그러나 / 빈 여백은 / 준다 / 마음에 / 질문할 자리를",
+     "ko": "그러나 빈 여백은 마음에 질문할 자리를 준다.",
+     "grammar": [
+      "give + 간접목적어 + 직접목적어: ~에게 …을 주다",
+      "room to ask: room을 꾸미는 to부정사"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "주제문"
+     ],
+     "check": {
+      "ask": "to부정사의 꾸밈",
+      "q": "However, blank margins give the mind room ( to ask / ask ) questions.",
+      "a": "to ask"
+     }
+    },
+    {
+     "n": 3,
+     "chunks": [
+      [
+       "A reader",
+       "S"
+      ],
+      [
+       "who leaves space",
+       "M"
+      ],
+      [
+       "returns",
+       "V"
+      ],
+      [
+       "to add doubts and new links.",
+       "M"
+      ]
+     ],
+     "lit": "독자는 / 자리를 남기는 / 돌아온다 / 의문과 새 연결을 더하려고",
+     "ko": "자리를 남기는 독자는 의문과 새 연결을 더하려고 돌아온다.",
+     "grammar": [
+      "A reader who leaves ~ returns: 주어는 A reader(단수) → returns",
+      "to add ~: 목적을 나타내는 to부정사"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "어법"
+     ],
+     "check": {
+      "ask": "주어와 동사의 일치",
+      "q": "A reader who ( leaves / leave ) space ( returns / return ) to add doubts and new links.",
+      "a": "leaves · returns"
+     }
+    },
+    {
+     "n": 4,
+     "chunks": [
+      [
+       "Thus,",
+       "M"
+      ],
+      [
+       "the empty part of a page",
+       "S"
+      ],
+      [
+       "often teaches",
+       "V"
+      ],
+      [
+       "more",
+       "O"
+      ],
+      [
+       "than the full part.",
+       "M"
+      ]
+     ],
+     "lit": "그래서 / 쪽의 빈 곳은 / 자주 가르친다 / 더 많은 것을 / 가득 찬 곳보다",
+     "ko": "그래서 쪽의 빈 곳은 가득 찬 곳보다 더 많은 것을 가르칠 때가 많다.",
+     "grammar": [
+      "teaches more than ~: 비교급 + than"
+     ],
+     "vocab": [],
+     "writing": [
+      "빈 곳이 더 많이 가르친다는 뜻을 영작"
+     ],
+     "flow": "",
+     "tags": [
+      "빈칸",
+      "서술형"
+     ],
+     "check": {
+      "ask": "비교 표현",
+      "q": "Thus, the empty part of a page often teaches more ( than / as ) the full part.",
+      "a": "than"
+     }
+    }
+   ],
+   "question": {
+    "ask": "다음 글의 주제로 가장 적절한 것은?",
+    "answer": "②",
+    "basis": "2번째 문장의 However 뒤가 주제문이고 4번째 문장이 다시 말한다.",
+    "choices": [
+     [
+      "ways to fill notebooks neatly",
+      false,
+      "가득 채우는 법은 1번째 문장의 통념일 뿐이다."
+     ],
+     [
+      "the learning value of blank space in notes",
+      true,
+      "2번째 문장과 4번째 문장의 내용이다."
+     ],
+     [
+      "reasons students dislike writing",
+      false,
+      "쓰기를 싫어하는 까닭은 없다."
+     ],
+     [
+      "how paper size affects memory",
+      false,
+      "종이 크기는 나오지 않는다."
+     ],
+     [
+      "dangers of asking too many questions",
+      false,
+      "질문을 좋은 것으로 본다."
+     ]
+    ],
+    "choices_ko": [
+     "공책을 깔끔하게 채우는 법",
+     "필기에서 빈 곳의 학습 가치",
+     "학생이 쓰기를 싫어하는 까닭",
+     "종이 크기가 기억에 미치는 영향",
+     "질문이 지나친 것의 위험"
+    ]
+   },
+   "types": [
+    "요지·주제·제목",
+    "빈칸",
+    "서술형"
+   ],
+   "vocab": [
+    [
+     "fill",
+     "채우다"
+    ],
+    [
+     "margin",
+     "여백"
+    ],
+    [
+     "room",
+     "자리"
+    ],
+    [
+     "doubt",
+     "의문"
+    ],
+    [
+     "link",
+     "연결"
+    ],
+    [
+     "empty",
+     "빈"
+    ]
+   ],
+   "recap": {
+    "keywords": [
+     [
+      "빈 여백",
+      "blank margins"
+     ],
+     [
+      "질문할 자리",
+      "room to ask"
+     ],
+     [
+      "새 연결",
+      "new links"
+     ]
+    ],
+    "quote": 2,
+    "bullets": [
+     "많은 학생은 공책의 모든 줄을 채운다.",
+     "빈 여백은 질문할 자리를 준다.",
+     "자리를 남긴 독자는 돌아와 생각을 더한다."
+    ],
+    "map": {
+     "center": "빈 여백",
+     "branches": [
+      [
+       "여백은 무엇을 주나?",
+       [
+        "질문할 자리"
+       ]
+      ],
+      [
+       "독자는 왜 돌아오나?",
+       [
+        "의문과 새 연결을 더하려고"
+       ]
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

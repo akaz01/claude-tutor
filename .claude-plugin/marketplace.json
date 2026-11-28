@@ -1,0 +1,15 @@
+{
+  "name": "claude-tutor",
+  "description": "학원·과외 강사를 위한 시험 대비 자료 스킬 모음 (무료)",
+  "owner": {
+    "name": "AkazHoon"
+  },
+  "plugins": [
+    {
+      "name": "tutor-kit",
+      "description": "국어·영어·수학 지문·문항 분석지, 변형·예상 문제, 해설지 (내신·수능 대비, PDF·한글)",
+      "source": "./",
+      "category": "education"
+    }
+  ]
+}
