@@ -1,29 +1,72 @@
-"""국어 변형 문제 세트 — 분석 자료의 지문(글자 그대로)에 새로 낸 문항을 붙인다.
+"""국어 변형·동형 문제 세트 — 지문 자료의 지문에 새로 낸 문항을 붙인다.
 
-쪽: 문제(두 단, 왼쪽부터 채움) → 출제 설계표 → 정답과 해설. 등급은 분석 자료의 출제 포인트(grades)에서 가져온다.
-사용법: python gen_korean_variants.py <변형 자료.json> <캔버스 루트>
+변형(kind 없음 또는 "변형"): 원래 시험 지문(글자 그대로)에 새 문항.
+동형(kind "동형", 사용자 11-28 "국어-영어-수학 모든 과목에서 구현"): 원본과 같은 갈래·글 구조·발문 유형으로 **새로 쓴 지문**
+  (passage_file은 새 지문 자료, original은 원본 {passage_file, passage_id}, structure는 [[원본 자리, 새 지문 자리]…]).
+  새 지문에 원본과 같은 어절이 여섯 개 이어진 곳이 있으면 멈춘다(밑줄 기호·문장부호는 빼고, 문장 경계를 건너서 견줌).
+쪽: 문제(두 단, 왼쪽부터 채움) → 출제 설계표 → 정답과 해설. 등급은 지문 자료의 출제 포인트(grades)에서 가져온다.
+사용법: python gen_korean_variants.py <변형·동형 자료.json> <캔버스 루트>
 """
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
 import korean_parts as ko
+from check_korean import item_problems
 from korean_parts import CIRCLED, FS_TEXT, esc, sec_head, sheet, solution_block, table
 
 from parts import date_name  # noqa: E402
 from variants import source_tag  # noqa: E402
 
 STAGES = ["문제", "출제 설계표", "정답과 해설"]
+KINDS = ("변형", "동형")
+COPY_RUN = 6                                              # 원본과 같은 어절이 이만큼 이어지면 옮겨 쓴 것으로 본다
+NOT_LETTER = re.compile(r"[^0-9A-Za-z가-힣]")              # 밑줄 기호(㉠·ⓐ)와 문장부호는 견주지 않는다
+
+
+def kind_of(v: dict) -> str:
+    kind = v.get("kind", "변형")
+    if kind not in KINDS:
+        raise ValueError(f"kind는 {', '.join(KINDS)} 가운데 하나: {kind}")
+    return kind
+
+
+def load_passage(base: Path, passage_file: str, passage_id: str) -> tuple[dict, dict]:
+    """(시험 정보, 지문)."""
+    data = json.loads((base / passage_file).read_text(encoding="utf-8"))
+    found = [x for x in data["passages"] if x["id"] == passage_id]
+    if not found:
+        raise ValueError(f'{passage_file}에 지문 id {passage_id}가 없음 (있는 id: {", ".join(x["id"] for x in data["passages"])})')
+    return data["meta"], found[0]
 
 
 def load_set(path: str) -> tuple[dict, dict, dict]:
     """(세트, 시험 정보, 지문)."""
     v = json.loads(Path(path).read_text(encoding="utf-8"))
-    data = json.loads((Path(path).resolve().parent / v["passage_file"]).read_text(encoding="utf-8"))
-    p = next(x for x in data["passages"] if x["id"] == v["passage_id"])
-    return v, data["meta"], p
+    meta, p = load_passage(Path(path).resolve().parent, v["passage_file"], v["passage_id"])
+    return v, meta, p
+
+
+def passage_words(p: dict) -> list[str]:
+    """지문 전체를 한 줄로 이은 어절(기호·문장부호를 뺀 글자만). 문장을 나누거나 밑줄 자리를 바꿔 옮겨도 잡히게."""
+    raw = (w for para in p["paragraphs"] for s in para["sentences"] for w in ko.plain(s).replace("¶", " ").split())
+    return [w for w in (NOT_LETTER.sub("", x) for x in raw) if w]
+
+
+def copied_runs(orig: dict, new: dict, n: int = COPY_RUN) -> list[str]:
+    """새 지문에서 원본과 어절 n개가 이어서 같은 곳(옮겨 쓴 곳)."""
+    ow, nw = passage_words(orig), passage_words(new)
+    seen = {tuple(ow[k:k + n]) for k in range(len(ow) - n + 1)}
+    return [" ".join(nw[k:k + n]) for k in range(len(nw) - n + 1) if tuple(nw[k:k + n]) in seen]
+
+
+def check_items(items: list[dict]) -> None:
+    """새 문항의 정답·판정·근거를 원래 시험 문항과 같은 규칙으로 본다."""
+    if bad := [x for it in items for x in item_problems(it)]:
+        raise ValueError("문항 꼴이 맞지 않음: " + " / ".join(bad))
 
 
 def grade_of(p: dict, kind: str) -> str:
@@ -84,8 +127,12 @@ def plan_page(v: dict, p: dict, items: list[dict]) -> str:
     body = [[r[0], grade_of(p, r[1]), *r[1:]] for r in rows]
     plan = table("52px 132px 1fr 44px 44px 170px", ["번호", "등급", "유형", "노린 곳", "배점", "정답", "쓴 함정"], body)
     avoid = "".join(f'<div style="padding: 4px 0; border-bottom: 1px solid {ko.LINE}">{esc(x)}</div>' for x in v["notes"])
-    return (f'<section>{sec_head("출제 설계표")}{plan}</section>'
-            f'<section style="padding-top: 20px">{sec_head("원래 문항과 다르게 낸 점")}<div style="font-size: {FS_TEXT}px; line-height: 1.6; padding-bottom: 20px">{avoid}</div></section>')
+    same = kind_of(v) == "동형"
+    pairs = (f'<section style="padding-top: 20px">{sec_head("원본과 새 지문의 구조")}'
+             f'{table("1fr 1fr", ["차례", "원본", "새 지문"], [[str(k), a, b] for k, (a, b) in enumerate(v["structure"], 1)])}</section>') if same else ""   # table은 맨 앞 이름 칸을 하나 더 둔다
+    return (f'<section>{sec_head("출제 설계표")}{plan}</section>{pairs}'
+            f'<section style="padding-top: 20px">{sec_head("원본과 같게 한 점" if same else "원래 문항과 다르게 낸 점")}'
+            f'<div style="font-size: {FS_TEXT}px; line-height: 1.6; padding-bottom: 20px">{avoid}</div></section>')
 
 
 def writing_key(w: dict) -> str:
@@ -121,8 +168,14 @@ def key_pages(blocks: list[tuple[str, str]]) -> list[tuple[set[str], str]]:
 
 def build(path: str) -> tuple[dict[str, tuple[str, str]], list[list[str]], dict]:
     v, meta, p = load_set(path)
+    kind = kind_of(v)
+    if kind == "동형":
+        _, orig = load_passage(Path(path).resolve().parent, v["original"]["passage_file"], v["original"]["passage_id"])
+        if copied := copied_runs(orig, p):
+            raise ValueError(f"새 지문이 원본을 옮겨 씀(어절 {COPY_RUN}개 이어서 같음): {copied[:3]}")
+    check_items(v["items"])
     sheet.STAGES = STAGES
-    source = f'{p["source"]} 변형'
+    source = f'{p["source"]} {kind}'
     items = [question(it, source) for it in v["items"]]
     pages: list[tuple[set[str], str]] = [({"문제"}, h) for h in problem_pages(v, p, items, source)]
     blocks = ([("출제 설계표", plan_page(v, p, items))]

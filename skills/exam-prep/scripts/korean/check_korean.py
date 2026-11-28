@@ -162,23 +162,34 @@ def check_lead(p: dict, src: str, bad: list[str]) -> None:
     bad += [f"{p['no']}: 안내 글이 시험지와 다름 → {x[:30]}" for x in p.get("lead", []) if letters(x) not in src]
 
 
+def item_problems(q: dict) -> list[str]:
+    """문항 하나의 꼴: 선지 다섯, 정답 1~5, 선지 ○× 판정과 정답이 맞는지, 근거·풀이·함정 이름.
+    원래 시험 문항과 새로 낸 변형·동형·예상 문항이 함께 쓴다(11-28 리뷰: 새 문항은 이 점검이 없었음)."""
+    bad = [f'{q["no"]}번: 선지 {len(q["choices"])}개'] if len(q["choices"]) != 5 else []
+    if q["answer"] not in range(1, len(CIRCLED) + 1):
+        return [*bad, f'{q["no"]}번: 정답 번호는 1~5 ({q["answer"]})']
+    negative = bool(NEGATIVE.search(q["ask"]))
+    for i, c in enumerate(q["choices"], 1):
+        if "ok" not in c:
+            bad.append(f'{q["no"]}번 {i}: 선지 판정(ok)이 없음')
+            continue
+        if c["ok"] != ((i == q["answer"]) != negative):
+            bad.append(f'{q["no"]}번 {i}: 판정과 정답이 어긋남')
+        if not c.get("where") or not c.get("why"):
+            bad.append(f'{q["no"]}번 {i}: 근거 자리·풀이 필요')
+        if not c["ok"] and not c.get("trap"):
+            bad.append(f'{q["no"]}번 {i}: 틀린 선지에는 함정 이름(trap) 필요')
+        if len(c.get("brief", c["text"])) > 66:
+            bad.append(f'{q["no"]}번 {i}: 긴 선지는 brief(요지)를 적기')
+    return bad
+
+
 def check_questions(p: dict, src: str, key: dict[int, list[tuple[int, int]]], bad: list[str]) -> None:
     check_lead(p, src, bad)
     for q in p["questions"]:
-        if len(q["choices"]) != 5:
-            bad.append(f'{q["no"]}번: 선지 {len(q["choices"])}개')
         check_question_text(q, src, bad)
         check_answer(p, q, key, bad)
-        negative = bool(NEGATIVE.search(q["ask"]))
-        for i, c in enumerate(q["choices"], 1):
-            if c["ok"] != ((i == q["answer"]) != negative):
-                bad.append(f'{q["no"]}번 {i}: 판정과 정답이 어긋남')
-            if not c["where"] or not c["why"]:
-                bad.append(f'{q["no"]}번 {i}: 근거 자리·풀이 필요')
-            if not c["ok"] and not c.get("trap"):
-                bad.append(f'{q["no"]}번 {i}: 틀린 선지에는 함정 이름(trap) 필요')
-            if len(c.get("brief", c["text"])) > 66:
-                bad.append(f'{q["no"]}번 {i}: 긴 선지는 brief(요지)를 적기')
+        bad += item_problems(q)
 
 
 def check_rest(p: dict, bad: list[str]) -> None:

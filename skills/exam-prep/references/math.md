@@ -11,6 +11,15 @@
 - `variants` 넷: 쌍둥이 둘, 유사 하나, 발전 하나. {no, level, stem, choices, answer, solution, why(실수에서 나온 선지만), same, diff}. 같은 수준이 이웃하지 않게, 정답 번호가 몰리지 않게.
 - `writing`: {ask, subs, score, answers, scoring [[요소, 내용, "2점"]]}. **대표 문항이나 유제의 발상·경우 나눔을 알려 주는 물음을 내지 않는다.** "…뿐이다", "존재하지 않는다"처럼 결론을 미리 말하는 발문도 조심한다.
 
+## 동형·실전 예상 (`gen_math_set.py`)
+
+`python scripts/math/gen_math_set.py <자료.json> <출력폴더>`. 자료 {meta, kind, title, no, round, items}. items는 `variants`와 같은 꼴(no 1부터 이어서, stem, choices, answer, solution, why) + score, type.
+
+- **동형**(`kind: "동형"`, `no`: 원본 번호): 원본 문항과 같은 유형·풀이 구조에 수·조건만 바꾼 새 문항. 문항마다 `original`(원본 문항 번호, "3"이나 "3번" — 문항 꼬리표에 "3번 동형"으로 나옴), `same`, `diff`. 해설지에 원본과의 대응 표.
+- **실전 예상**(`kind: "예상"`, `round`: 회, 정수, 꼭 적음): 시험 범위 유형으로 새로 낸 문항. `score` 2·3·4(다른 값이면 멈춤, 없으면 2점), `type`(단원). 3점·4점은 생성기가 발문 끝에 [3점]·[4점]을 붙인다(발문에 직접 쓰면 score와 같아야 한다). 해설지에 출제 구성표.
+- 문제지: 한 단에 한 문항, 아래는 풀이 자리. 해설지: 빠른 정답 → 구성표 → 문항 풀이(두 단).
+- 검산은 대표 문항과 같다: 문항마다 verify 파일로 풀이와 다른 길로 답을 구하고 `check_lines`로 풀이 식을 다시 계산한다. 본보기 `examples/math/isomorph_1.json`·`mock_01.json`과 `verify_isomorph_1.py`·`verify_mock_01.py`.
+
 ## 수식
 
 `$…$` 안에 작은 LaTeX: `\frac` `\sqrt` `\abs` `\log` `\lim` `\sum` `\int` `\begin{cases}` `\pt{P}` `\text{한글}` `\vec` `\overline` `\binom`, 첨자와 관계 기호. 모르는 명령과 `# & ~` 같은 글자는 멈춘다(`&`는 cases 안에서만). 왼쪽 첨자는 `{}_nC_r`, 겹친 절댓값은 `\abs{…}`, 조건의 세로줄은 `|` 하나나 `\mid`, 수식 속 한글은 `\text{…}`. hwpx에는 한글 수식으로 들어간다.

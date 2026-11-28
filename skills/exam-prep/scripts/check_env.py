@@ -4,7 +4,7 @@
     python scripts/check_env.py --no-install # 점검만
     python scripts/check_env.py --project <작업 폴더>   # Claude Code: 강사가 Claude Code를 연 폴더 아래에 결과물을 둔다
 
-필요한 것: 파이썬 3.11 이상, playwright, pymupdf, 쪽을 그릴 브라우저(엣지, 크롬, 크로미엄), 스킬 안 글꼴(assets/fonts, 인터넷에서 받지 않음).
+필요한 것: 파이썬 3.12 이상, playwright, pymupdf, 쪽을 그릴 브라우저(엣지, 크롬, 크로미엄), 스킬 안 글꼴(assets/fonts, 인터넷에서 받지 않음).
 결과물 자리: claude.ai는 /mnt/user-data/outputs(앱에 내려받기 단추가 생김), Claude Code는 지금 작업 폴더 아래 시험대비자료.
 """
 from __future__ import annotations
@@ -23,7 +23,7 @@ PACKAGES = {"playwright": "playwright", "fitz": "pymupdf"}         # 불러올 �
 FONT_DIR = HERE.parent / "assets" / "fonts"
 FONT_FILES = ("NotoSansKR.woff2", "NotoSerifKR.woff2", "STIXTwoMath.woff2",       # hwpx/extract.py의 FONT_FACES와 같다(시험)
               "Tinos-Regular.woff2", "Tinos-Bold.woff2", "Tinos-Italic.woff2")
-MIN_PYTHON = (3, 11)
+MIN_PYTHON = (3, 12)
 NOT_INSTALLABLE = ("파이썬", "글꼴(스킬 안)", "결과물 자리")        # 설치 명령으로 채울 수 없는 것
 
 
@@ -62,7 +62,7 @@ def check_python(version: tuple[int, ...] = tuple(sys.version_info[:3])) -> Chec
     shown = ".".join(map(str, version))
     if tuple(version[:2]) >= MIN_PYTHON:
         return Check("파이썬", True, shown)
-    return Check("파이썬", False, f"{shown} (3.11 이상이 필요함)")
+    return Check("파이썬", False, f"{shown} (3.12 이상이 필요함)")
 
 
 def check_packages() -> list[Check]:

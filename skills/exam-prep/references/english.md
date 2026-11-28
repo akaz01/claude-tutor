@@ -72,8 +72,8 @@
 
 두 파일을 지문 자료와 같은 폴더에 둔다(이름만 적으면 그 폴더에서 찾는다).
 
-- `blueprint_*.json`: `passage`, `passage_no`, `ratio`({"A": 60, …}), `rows` [{id, type, label, anchors 근거 문장, target 노릴 곳, trap 함정, use 쓸 재료}]
-- `variants_*.json`: `passage`, `blueprint`, `title`, `common_edit`(모든 문항에 함께 하는 고침: 각주 별표), `footnotes`, `items`
+- `blueprint_<지문 no>.json` (예: 지문 no가 1이면 `blueprint_1.json`. 이름이 다르면 검사 묶음 check_all이 이 파일을 못 찾고 건너뜀): `passage`, `passage_no`, `ratio`({"A": 60, …}), `rows` [{id, type, label, anchors 근거 문장, target 노릴 곳, trap 함정, use 쓸 재료}]
+- `variants_<지문 no>.json` (이름 규칙은 위와 같음): `passage`, `blueprint`, `title`, `common_edit`(모든 문항에 함께 하는 고침: 각주 별표), `footnotes`, `items`
   - 문항 차례: 앞에서부터 두 개씩 한 쪽에 놓인다. 두 문항이 서로 답을 보이면 안 된다(예: 순서·삽입과 본문 전체를 보이는 문항, 영작과 그 문장이 보이는 문항). 피할 수 없으면 한쪽 지문에서 그 문장을 뺀다.
   - 선택형 문항: {no, row(설계표의 id), stem, build, choices, answer(1~5), explain {key, evidence, wrong {번호: 까닭}}}. 요약은 `summary`(화살표로 시작하는 문장), 어법·어휘는 `marks` [{mark, n, point, grammar(문법 줄 번호, 어휘면 없음)}]. 문항마다 다르면 `common_edit`·`footnotes`를 그 문항에 적는다.
   - 서술형: {no, row, kind: "writing", stem, subs [{label, ask, conditions, lines(답 줄 수), answer, scoring, accept 유의, wrong 오답 예, 그리고 box 또는 passage_n·blank·ko·words}], explain}

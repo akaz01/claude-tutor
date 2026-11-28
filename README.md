@@ -51,9 +51,9 @@
 <tbody>
 <tr><td nowrap align="center"><kbd>분석:</kbd></td><td><b>지문분석</b>: 원본 문제, 수업자료(문장 카드), 단어 목록, 해석, 문장 요약, 단어 시험, 어법</td><td><b>지문 자료</b>: 풀기, 구조, 본문, 문항, 확인</td><td><b>문제지와 해설지</b>: 대표 문항, 유제, 서술형과 풀이</td></tr>
 <tr><td nowrap align="center"><kbd>변형:</kbd></td><td><b>변형 문제</b>: 한 지문으로 2문항(선택형 1 + 서술형 1)</td><td><b>변형 문제</b>: 한 지문으로 변형 세트</td><td><b>유제</b>: 문제지 속 유제 네 문항</td></tr>
-<tr><td nowrap align="center"><kbd>동형:</kbd></td><td><b>동형 문제</b>: 원본과 같은 발문·유형·글 구조로 <b>새로 쓴 지문</b> 2문항</td><td>준비 중</td><td>준비 중</td></tr>
-<tr><td nowrap align="center"><kbd>예상:</kbd></td><td><b>실전 예상 문제지</b>: 시험 범위 지문을 모아 10문항씩 한 회로 만든 수능 꼴 2단 시험지(지문 하나에 한 문항, 원래 나온 유형은 빼고), 출제 구성표, 정답과 해설</td><td>준비 중</td><td>준비 중</td></tr>
-<tr><td nowrap align="center"><kbd>대비:</kbd></td><td>한 지문으로 <b>지문분석 → 변형 문제 → 동형 문제</b>를 차례로 만들어 한 세트로 묶습니다. 시험 범위 지문이 여럿이면 <b>실전 예상 문제지</b>까지 만듭니다.</td><td>한 지문으로 <b>지문 자료 → 변형 문제</b>를 차례로 만듭니다.</td><td>문항마다 <b>문제지와 해설지</b>(유제 포함)를 만듭니다.</td></tr>
+<tr><td nowrap align="center"><kbd>동형:</kbd></td><td><b>동형 문제</b>: 원본과 같은 발문·유형·글 구조로 <b>새로 쓴 지문</b> 2문항</td><td><b>동형 문제</b>: 원본과 같은 갈래·글 구조로 <b>새로 쓴 지문</b>에 원본과 같은 발문 유형의 문항, 원본과의 구조 대응표</td><td><b>동형 문제</b>: 원본과 같은 유형·풀이 구조에 수·조건만 바꾼 새 문항, 문제지와 해설지</td></tr>
+<tr><td nowrap align="center"><kbd>예상:</kbd></td><td><b>실전 예상 문제지</b>: 시험 범위 지문을 모아 10문항씩 한 회로 만든 수능 꼴 2단 시험지(지문 하나에 한 문항, 원래 나온 유형은 빼고), 출제 구성표, 정답과 해설</td><td><b>실전 예상 문제지</b>: 시험 범위 지문 여럿에 새 문항을 붙여 한 회로, 출제 구성표, 정답과 해설</td><td><b>실전 예상 문제지</b>: 시험 범위 유형으로 새 문항, 배점 [3점]·[4점], 빠른 정답·출제 구성표·해설지</td></tr>
+<tr><td nowrap align="center"><kbd>대비:</kbd></td><td>한 지문으로 <b>지문분석 → 변형 문제 → 동형 문제</b>를 차례로 만들어 한 세트로 묶습니다. 시험 범위 지문이 여럿이면 <b>실전 예상 문제지</b>까지 만듭니다.</td><td>한 지문으로 <b>지문 자료 → 변형 문제 → 동형 문제</b>를 차례로 만듭니다. 지문이 여럿이면 <b>실전 예상 문제지</b>까지 만듭니다.</td><td>문항마다 <b>문제지와 해설지</b>(유제 포함) → <b>동형 문제</b>를 만듭니다. 문항이 여럿이면 <b>실전 예상 문제지</b>까지 만듭니다.</td></tr>
 </tbody>
 </table>
 
@@ -91,13 +91,38 @@
 </tr></tbody>
 <thead><tr><th>국어 지문 자료 · 풀기</th><th>국어 지문 자료 · 구조</th></tr></thead>
 <tbody><tr>
-<td><img src="docs/images/pages/ko-solve.png" alt="국어 지문 자료 풀기" width="100%"></td>
-<td><img src="docs/images/pages/ko-structure.png" alt="국어 지문 자료 구조" width="100%"></td>
+<td><img src="docs/images/pages/ko-solve.png" alt="국어 지문 자료 · 풀기" width="100%"></td>
+<td><img src="docs/images/pages/ko-structure.png" alt="국어 지문 자료 · 구조" width="100%"></td>
+</tr></tbody>
+<thead><tr><th>국어 변형 문제 · 학생용</th><th>국어 변형 문제 · 강사용 해설</th></tr></thead>
+<tbody><tr>
+<td><img src="docs/images/pages/ko-variant-student.png" alt="국어 변형 문제 · 학생용" width="100%"></td>
+<td><img src="docs/images/pages/ko-variant-teacher.png" alt="국어 변형 문제 · 강사용 해설" width="100%"></td>
+</tr></tbody>
+<thead><tr><th>국어 동형 문제 · 새로 쓴 지문</th><th>국어 동형 문제 · 원본과의 구조 대응</th></tr></thead>
+<tbody><tr>
+<td><img src="docs/images/pages/ko-isomorph-student.png" alt="국어 동형 문제 · 새로 쓴 지문" width="100%"></td>
+<td><img src="docs/images/pages/ko-isomorph-teacher.png" alt="국어 동형 문제 · 원본과의 구조 대응" width="100%"></td>
+</tr></tbody>
+<thead><tr><th>국어 실전 예상 문제지 · 학생용</th><th>국어 실전 예상 문제지 · 출제 구성표와 해설</th></tr></thead>
+<tbody><tr>
+<td><img src="docs/images/pages/ko-mock-student.png" alt="국어 실전 예상 문제지 · 학생용" width="100%"></td>
+<td><img src="docs/images/pages/ko-mock-teacher.png" alt="국어 실전 예상 문제지 · 출제 구성표와 해설" width="100%"></td>
 </tr></tbody>
 <thead><tr><th>수학 문제지</th><th>수학 해설지</th></tr></thead>
 <tbody><tr>
 <td><img src="docs/images/pages/math-problem.png" alt="수학 문제지" width="100%"></td>
 <td><img src="docs/images/pages/math-solution.png" alt="수학 해설지" width="100%"></td>
+</tr></tbody>
+<thead><tr><th>수학 동형 문제 · 문제지</th><th>수학 동형 문제 · 해설지</th></tr></thead>
+<tbody><tr>
+<td><img src="docs/images/pages/math-isomorph-problem.png" alt="수학 동형 문제 · 문제지" width="100%"></td>
+<td><img src="docs/images/pages/math-isomorph-solution.png" alt="수학 동형 문제 · 해설지" width="100%"></td>
+</tr></tbody>
+<thead><tr><th>수학 실전 예상 문제지 · 문제지</th><th>수학 실전 예상 문제지 · 해설지</th></tr></thead>
+<tbody><tr>
+<td><img src="docs/images/pages/math-mock-problem.png" alt="수학 실전 예상 문제지 · 문제지" width="100%"></td>
+<td><img src="docs/images/pages/math-mock-solution.png" alt="수학 실전 예상 문제지 · 해설지" width="100%"></td>
 </tr></tbody>
 </table>
 
@@ -213,8 +238,8 @@ claude plugin update tutor-kit@claude-tutor
 | 국어 지문 자료 | `분석: 고3 수능 국어 독서 첫 지문` |
 | 수학 문제지와 해설지 | `분석: 고1 중간고사 수학 12번` |
 | 변형 문제 | `변형: 고2 3월 모의고사 영어 31번` |
-| 영어 동형 문제 | `동형: 고2 3월 모의고사 영어 31번` |
-| 영어 실전 예상 문제지 | `예상: 고3 영어 중간고사 범위 지문 10개` |
+| 동형 문제 | `동형: 고2 3월 모의고사 영어 31번`, `동형: 고1 중간고사 수학 12번` |
+| 실전 예상 문제지 | `예상: 고3 영어 중간고사 범위 지문 10개`, `예상: 고2 국어 기말고사 범위` |
 | 지문분석부터 변형·동형까지 한 번에 | `대비: 고2 3월 모의고사 영어 31번` |
 
 - 지문이 여럿 든 자료를 올리면 **몇 번(어느 쪽) 지문으로 무엇을 만들지** 함께 말해 주세요. 말하지 않으시면 만들기 전에 여쭤봅니다.
@@ -249,10 +274,20 @@ claude plugin update tutor-kit@claude-tutor
 
 ### 0.1.0 (2026-11-28) — 첫 공개
 
-- 국어·영어·수학 `분석:`, 영어·국어 `변형:`, 영어 `동형:`·`예상:`(실전 예상 문제지), `대비:`
+- 국어·영어·수학 `분석:`, 변형 문제(`변형:`), 동형 문제(`동형:`), 실전 예상 문제지(`예상:`), `대비:`
+  - 국어 동형 문제: 원본과 같은 갈래·글 구조로 새로 쓴 지문에 원본과 같은 발문 유형의 문항. 새 지문이 원본 문장을 옮겨 쓰면 멈춥니다.
+  - 국어 실전 예상 문제지: 시험 범위 지문 여럿에 새 문항을 붙여 한 회로 묶습니다.
+  - 수학 동형 문제·실전 예상 문제지: 원본과 같은 풀이 구조의 새 문항, 시험 범위 유형의 한 회 시험지(배점 [3점]·[4점]). 문항마다 검산합니다.
 - 결과는 PDF와 hwpx, 강사용과 학생용
 - Claude 데스크톱 앱과 Claude Code에서 플러그인 하나로 동작하고, 필요한 프로그램은 알아서 설치합니다
 - 글꼴(Noto Sans KR, Noto Serif KR, STIX Two Math, Tinos)이 들어 있어 인터넷 글꼴을 받지 않습니다
+
+**업데이트:** 데스크톱 앱은 새 `exam-prep.zip`을 올려 **교체**하고, Claude Code는 아래 두 줄을 입력합니다.
+
+```bash
+claude plugin marketplace update claude-tutor
+claude plugin update tutor-kit@claude-tutor
+```
 
 <br>
 
