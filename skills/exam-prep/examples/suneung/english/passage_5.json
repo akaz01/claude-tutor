@@ -1,0 +1,463 @@
+{
+ "meta": {
+  "exam": "2028학년도 대비 실전 모의고사 영어",
+  "grade": "고3",
+  "copyright": "직접 지은 글",
+  "canvas_title": "영어 실전 모의고사 1회 (고3 샘플)",
+  "canvas_note": "직접 지은 글 10편",
+  "originals": "originals.json",
+  "source_text": "source.json",
+  "types": [
+   "요지·주제·제목",
+   "세부 내용",
+   "어법",
+   "어휘",
+   "빈칸",
+   "무관한 문장",
+   "순서",
+   "문장 삽입",
+   "요약"
+  ]
+ },
+ "passages": [
+  {
+   "id": "M5",
+   "no": 5,
+   "type": "요지",
+   "score": 2,
+   "title_en": "The Past Is Not Simply Found",
+   "title_ko": "과거는 단지 발견되는 것이 아니다",
+   "gist": "역사는 고정된 사실의 모음이 아니라, 각 시대의 질문이 과거를 선택하고 해석하는 지속적인 대화이다.",
+   "summary": "사실은 스스로 말하지 않으며 극히 일부만 기록되고 책에 실린다. 선택은 질문을 반영하고 질문은 세대마다 달라지므로 같은 전쟁도 다르게 이야기된다. 역사는 오늘의 질문이 과거의 말을 정하는 대화이다.",
+   "flow": [
+    [
+     "통념",
+     "1",
+     "과거는 고정된 사실의 모음이라는 생각"
+    ],
+    [
+     "반론",
+     "2~4",
+     "사실은 선택되고 질문은 변한다"
+    ],
+    [
+     "결론",
+     "5~7",
+     "역사는 현재와 과거의 대화이다"
+    ]
+   ],
+   "sentences": [
+    {
+     "n": 1,
+     "chunks": [
+      [
+       "We",
+       "S"
+      ],
+      [
+       "often imagine",
+       "V"
+      ],
+      [
+       "that the past is a fixed collection of facts",
+       "O"
+      ],
+      [
+       "waiting to be discovered,",
+       "M"
+      ],
+      [
+       "like fossils buried beneath the ground.",
+       "M"
+      ]
+     ],
+     "lit": "우리는 / 흔히 상상한다 / 과거가 고정된 사실들의 모음이라고 / 발견되기를 기다리는 / 땅속에 묻힌 화석처럼",
+     "ko": "우리는 흔히 과거가 땅속에 묻힌 화석처럼 발견되기를 기다리는 고정된 사실들의 모음이라고 상상한다.",
+     "grammar": [
+      "waiting to be discovered: 사실들은 발견되는 대상이므로 수동 (discovering ×)",
+      "fossils buried ~: 과거분사구가 fossils를 꾸밈"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "분사의 꾸밈",
+      "q": "We often imagine that the past is a fixed collection of facts waiting to be ( discovered / discovering ), like fossils buried beneath the ground.",
+      "a": "discovered"
+     }
+    },
+    {
+     "n": 2,
+     "chunks": [
+      [
+       "Historians,",
+       "S"
+      ],
+      [
+       "however,",
+       "M"
+      ],
+      [
+       "know",
+       "V"
+      ],
+      [
+       "that facts do not speak for themselves.",
+       "O"
+      ]
+     ],
+     "lit": "역사가들은 / 그러나 / 안다 / 사실들이 스스로 말하지 않는다는 것을",
+     "ko": "그러나 역사가들은 사실이 스스로 말해 주지 않는다는 것을 안다.",
+     "grammar": [
+      "for themselves: 주어 facts가 복수이므로 재귀대명사 themselves (itself ×)",
+      "do not speak: 복수 주어의 부정은 do not + 동사원형"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "주제문",
+      "어법"
+     ],
+     "check": {
+      "ask": "재귀대명사",
+      "q": "Historians, however, know that facts do not speak for ( themselves / itself ).",
+      "a": "themselves"
+     }
+    },
+    {
+     "n": 3,
+     "chunks": [
+      [
+       "Out of the countless events that occurred on any single day,",
+       "M"
+      ],
+      [
+       "only a tiny fraction",
+       "S"
+      ],
+      [
+       "survives",
+       "V"
+      ],
+      [
+       "in records,",
+       "M"
+      ],
+      [
+       "and an even smaller portion",
+       "S"
+      ],
+      [
+       "is chosen",
+       "V"
+      ],
+      [
+       "to appear in a book.",
+       "M"
+      ]
+     ],
+     "lit": "어느 하루에 일어난 수많은 사건 중에서 / 극히 작은 일부만이 / 살아남고 / 기록 속에서 / 그보다 훨씬 더 작은 부분이 / 선택된다 / 책에 실리도록",
+     "ko": "어느 하루에 일어난 수많은 사건 가운데 아주 작은 일부만이 기록으로 살아남고, 그보다 훨씬 더 작은 부분이 책에 실리도록 선택된다.",
+     "grammar": [
+      "only a tiny fraction survives: 주어가 단수 fraction이므로 survives (survive ×)",
+      "an even smaller portion: even이 비교급 smaller를 강조"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "수의 일치",
+      "q": "Out of the countless events that occurred on any single day, only a tiny fraction ( survives / survive ) in records, and an even smaller portion is chosen to appear in a book.",
+      "a": "survives"
+     }
+    },
+    {
+     "n": 4,
+     "chunks": [
+      [
+       "Each choice",
+       "S"
+      ],
+      [
+       "reflects",
+       "V"
+      ],
+      [
+       "the questions of the person making it,",
+       "O"
+      ],
+      [
+       "and those questions",
+       "S"
+      ],
+      [
+       "change",
+       "V"
+      ],
+      [
+       "from one generation to the next.",
+       "M"
+      ]
+     ],
+     "lit": "각각의 선택은 / 반영한다 / 그것을 하는 사람의 질문을 / 그리고 그 질문들은 / 변한다 / 한 세대에서 다음 세대로",
+     "ko": "각각의 선택은 그것을 하는 사람의 질문을 반영하며, 그 질문들은 한 세대에서 다음 세대로 가면서 달라진다.",
+     "grammar": [
+      "Each choice reflects: each 뒤에는 단수 명사와 단수 동사 (reflect ×)",
+      "the person making it: 현재분사구가 person을 꾸밈"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "어법"
+     ],
+     "check": {
+      "ask": "수의 일치",
+      "q": "Each choice ( reflects / reflect ) the questions of the person making it, and those questions change from one generation to the next.",
+      "a": "reflects"
+     }
+    },
+    {
+     "n": 5,
+     "chunks": [
+      [
+       "A war once told as a story of heroic leaders",
+       "S"
+      ],
+      [
+       "may later be retold",
+       "V"
+      ],
+      [
+       "through the eyes of ordinary soldiers, farmers, and families",
+       "M"
+      ],
+      [
+       "who lived through it.",
+       "M"
+      ]
+     ],
+     "lit": "영웅적 지도자들의 이야기로 한때 전해진 전쟁은 / 나중에 다시 이야기될 수 있다 / 평범한 군인, 농부, 가족들의 눈을 통해 / 그것을 겪어 낸",
+     "ko": "한때 영웅적 지도자들의 이야기로 전해졌던 전쟁이 나중에는 그것을 겪어 낸 평범한 군인, 농부, 가족의 시선으로 다시 이야기될 수 있다.",
+     "grammar": [
+      "A war once told: 전쟁은 이야기되는 대상이므로 과거분사 (telling ×)",
+      "may later be retold: 조동사 뒤 be + 과거분사로 수동을 나타냄"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "분사의 꾸밈",
+      "q": "A war once ( told / telling ) as a story of heroic leaders may later be retold through the eyes of ordinary soldiers, farmers, and families who lived through it.",
+      "a": "told"
+     }
+    },
+    {
+     "n": 6,
+     "chunks": [
+      [
+       "Neither version",
+       "S"
+      ],
+      [
+       "is",
+       "V"
+      ],
+      [
+       "necessarily false,",
+       "C"
+      ],
+      [
+       "yet neither",
+       "S"
+      ],
+      [
+       "is",
+       "V"
+      ],
+      [
+       "complete.",
+       "C"
+      ]
+     ],
+     "lit": "어느 쪽 이야기도 / ~이다 / 반드시 거짓인 것은 아니지만 / 어느 쪽도 / ~이다 / 완전하지 않다",
+     "ko": "어느 쪽 이야기도 반드시 거짓인 것은 아니지만, 어느 쪽도 완전하지는 않다.",
+     "grammar": [
+      "Neither version is: neither는 단수로 받아 단수 동사 is (are ×)",
+      "necessarily false: neither가 이미 부정이므로 부정어를 또 쓰지 않는다"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "수의 일치",
+      "q": "Neither version ( is / are ) necessarily false, yet neither is complete.",
+      "a": "is"
+     }
+    },
+    {
+     "n": 7,
+     "chunks": [
+      [
+       "In this sense,",
+       "M"
+      ],
+      [
+       "history",
+       "S"
+      ],
+      [
+       "is",
+       "V"
+      ],
+      [
+       "less a mirror of the past than a dialogue",
+       "C"
+      ],
+      [
+       "in which today's questions decide",
+       "M"
+      ],
+      [
+       "what the past says.",
+       "O"
+      ]
+     ],
+     "lit": "이런 의미에서 / 역사는 / ~이다 / 과거의 거울이라기보다는 대화에 가깝다 / 오늘의 질문이 결정하는 / 과거가 무엇을 말하는지를",
+     "ko": "이런 의미에서 역사는 과거의 거울이라기보다, 오늘의 질문이 과거가 무엇을 말할지를 결정하는 대화이다.",
+     "grammar": [
+      "less a mirror than a dialogue: A라기보다 B (거울이라기보다 대화)",
+      "in which today's questions decide: 선행사 a dialogue 뒤의 전치사 + 관계대명사 (in what ×)",
+      "what the past says: 의문사 what이 이끄는 명사절이 decide의 목적어"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "주제문",
+      "빈칸"
+     ],
+     "check": {
+      "ask": "관계대명사",
+      "q": "In this sense, history is less a mirror of the past than a dialogue in ( which / what ) today's questions decide what the past says.",
+      "a": "which"
+     }
+    }
+   ],
+   "question": {
+    "ask": "다음 글의 요지로 가장 적절한 것은?",
+    "answer": "④",
+    "basis": "4번째와 7번째 문장이 질문에 따른 선택과 대화를 말한다.",
+    "choices": [
+     [
+      "The past can be recovered exactly if enough records survive.",
+      false,
+      "글은 기록의 한계를 말한다."
+     ],
+     [
+      "Ordinary people's stories are always more truthful than leaders' stories.",
+      false,
+      "어느 쪽이든 완전하지 않다고 했다."
+     ],
+     [
+      "Historians should avoid using any records written long ago.",
+      false,
+      "글에 없는 주장이다."
+     ],
+     [
+      "History is shaped by the selections and questions of those who write it.",
+      true,
+      "2~4번째와 7번째 문장의 내용이다."
+     ],
+     [
+      "Wars are retold more often than any other historical event.",
+      false,
+      "전쟁은 예시일 뿐이다."
+     ]
+    ],
+    "choices_ko": [
+     "충분한 기록이 남으면 과거를 정확히 되찾을 수 있다.",
+     "평범한 사람들의 이야기가 지도자의 이야기보다 늘 더 진실하다.",
+     "역사가는 오래전에 쓰인 기록을 쓰지 말아야 한다.",
+     "역사는 그것을 쓰는 사람들의 선택과 질문으로 만들어진다.",
+     "전쟁은 다른 어떤 사건보다 자주 다시 이야기된다."
+    ]
+   },
+   "types": [
+    "요지·주제·제목",
+    "어법",
+    "세부 내용"
+   ],
+   "vocab": [
+    [
+     "fossil",
+     "화석"
+    ],
+    [
+     "fraction",
+     "일부"
+    ],
+    [
+     "generation",
+     "세대"
+    ],
+    [
+     "heroic",
+     "영웅적인"
+    ],
+    [
+     "necessarily",
+     "반드시"
+    ],
+    [
+     "dialogue",
+     "대화"
+    ]
+   ],
+   "recap": {
+    "keywords": [
+     [
+      "사실",
+      "facts"
+     ],
+     [
+      "세대의 질문",
+      "questions"
+     ],
+     [
+      "대화",
+      "dialogue"
+     ]
+    ],
+    "quote": 7,
+    "bullets": [
+     "사실은 스스로 말하지 않는다.",
+     "기록과 서술은 선택의 결과이다.",
+     "역사는 오늘의 질문과 과거의 대화이다."
+    ],
+    "map": {
+     "center": "역사의 성격",
+     "branches": [
+      [
+       "사실은 스스로 말하나?",
+       [
+        "아니다, 선택된다"
+       ]
+      ],
+      [
+       "무엇이 달라지나?",
+       [
+        "세대마다의 질문"
+       ]
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

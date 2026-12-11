@@ -1,0 +1,464 @@
+{
+ "meta": {
+  "exam": "2028학년도 대비 실전 모의고사 영어",
+  "grade": "고3",
+  "copyright": "직접 지은 글",
+  "canvas_title": "영어 실전 모의고사 1회 (고3 샘플)",
+  "canvas_note": "직접 지은 글 10편",
+  "originals": "originals.json",
+  "source_text": "source.json",
+  "types": [
+   "요지·주제·제목",
+   "세부 내용",
+   "어법",
+   "어휘",
+   "빈칸",
+   "무관한 문장",
+   "순서",
+   "문장 삽입",
+   "요약"
+  ]
+ },
+ "passages": [
+  {
+   "id": "M3",
+   "no": 3,
+   "type": "주제",
+   "score": 2,
+   "title_en": "Intelligence Without a Brain",
+   "title_ko": "뇌 없는 지능",
+   "gist": "뇌가 없는 점균류는 국지적 되먹임만으로 최단 경로를 찾으므로, 지능적 해결책은 중앙 통제 없이 작은 반응에서 생겨날 수 있다.",
+   "summary": "점균류는 처음에 미로 전체로 퍼졌다가 효율이 낮은 관을 버리고 효율이 높은 관을 키워 최단 경로를 남긴다. 계산 없이 되먹임으로 조정하는 이 방식은 중앙 통제 없이도 지능적 해결책이 나올 수 있음을 보여 준다.",
+   "flow": [
+    [
+     "도입",
+     "1~2",
+     "점균류가 미로 전체로 퍼진다"
+    ],
+    [
+     "과정",
+     "3~4",
+     "효율 낮은 관은 사라지고 최단 경로가 남는다"
+    ],
+    [
+     "결론",
+     "5~7",
+     "국지적 되먹임이 중앙 통제 없는 해결책을 만든다"
+    ]
+   ],
+   "sentences": [
+    {
+     "n": 1,
+     "chunks": [
+      [
+       "Slime molds,",
+       "S"
+      ],
+      [
+       "single-celled organisms with no brain or nervous system,",
+       "M"
+      ],
+      [
+       "can nonetheless find",
+       "V"
+      ],
+      [
+       "the shortest path",
+       "O"
+      ],
+      [
+       "through a maze.",
+       "M"
+      ]
+     ],
+     "lit": "점균류는 / 뇌나 신경계가 없는 단세포 생물인데 / 그럼에도 찾아낼 수 있다 / 가장 짧은 길을 / 미로를 통과하는",
+     "ko": "점균류는 뇌나 신경계가 없는 단세포 생물이지만, 그럼에도 미로를 통과하는 가장 짧은 길을 찾아낼 수 있다.",
+     "grammar": [
+      "can nonetheless find: 조동사 can 뒤에는 동사원형 (finds ×)",
+      "single-celled organisms ~: Slime molds를 다시 설명하는 동격 어구"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "조동사 뒤 동사",
+      "q": "Slime molds, single-celled organisms with no brain or nervous system, can nonetheless ( find / finds ) the shortest path through a maze.",
+      "a": "find"
+     }
+    },
+    {
+     "n": 2,
+     "chunks": [
+      [
+       "When researchers place food at the maze's exits,",
+       "M"
+      ],
+      [
+       "the organism",
+       "S"
+      ],
+      [
+       "first spreads",
+       "V"
+      ],
+      [
+       "through every corridor.",
+       "M"
+      ]
+     ],
+     "lit": "연구자들이 미로의 출구에 먹이를 놓으면 / 그 생물은 / 먼저 퍼진다 / 모든 통로로",
+     "ko": "연구자들이 미로의 출구에 먹이를 놓으면, 그 생물은 처음에 모든 통로로 퍼져 나간다.",
+     "grammar": [
+      "every corridor: every 뒤에는 단수 명사 (corridors ×)",
+      "When researchers place ~: 시간을 나타내는 부사절, 현재시제로 반복되는 일을 표현"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "every 뒤 명사",
+      "q": "When researchers place food at the maze's exits, the organism first spreads through every ( corridor / corridors ).",
+      "a": "corridor"
+     }
+    },
+    {
+     "n": 3,
+     "chunks": [
+      [
+       "As time passes,",
+       "M"
+      ],
+      [
+       "however,",
+       "M"
+      ],
+      [
+       "the tubes that fail to carry nutrients efficiently",
+       "S"
+      ],
+      [
+       "are gradually abandoned,",
+       "V"
+      ],
+      [
+       "while those that carry more",
+       "S"
+      ],
+      [
+       "are reinforced.",
+       "V"
+      ]
+     ],
+     "lit": "시간이 지나면서 / 그러나 / 영양분을 효율적으로 나르지 못하는 관들은 / 점차 버려지고 / 반면 더 많이 나르는 것들은 / 강화된다",
+     "ko": "그러나 시간이 지나면서 영양분을 효율적으로 나르지 못하는 관은 점차 버려지고, 더 많이 나르는 관은 강화된다.",
+     "grammar": [
+      "the tubes ~ are abandoned: 주어가 복수 tubes이므로 복수 동사 are (is ×)",
+      "those that carry more: those는 the tubes를 대신하는 지시대명사"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "어법"
+     ],
+     "check": {
+      "ask": "수의 일치",
+      "q": "As time passes, however, the tubes that fail to carry nutrients efficiently ( are / is ) gradually abandoned, while those that carry more are reinforced.",
+      "a": "are"
+     }
+    },
+    {
+     "n": 4,
+     "chunks": [
+      [
+       "What remains",
+       "S"
+      ],
+      [
+       "is",
+       "V"
+      ],
+      [
+       "a single thick tube",
+       "C"
+      ],
+      [
+       "connecting the food sources",
+       "M"
+      ],
+      [
+       "by the shortest route.",
+       "M"
+      ]
+     ],
+     "lit": "남는 것은 / ~이다 / 하나의 굵은 관 / 먹이원들을 잇는 / 가장 짧은 경로로",
+     "ko": "남는 것은 가장 짧은 경로로 먹이원들을 잇는 하나의 굵은 관이다.",
+     "grammar": [
+      "What remains: 선행사를 포함한 관계대명사 what이 이끄는 명사절이 주어",
+      "a single thick tube connecting ~: tube를 꾸미는 현재분사 (connected ×)"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "분사의 꾸밈",
+      "q": "What remains is a single thick tube ( connecting / connected ) the food sources by the shortest route.",
+      "a": "connecting"
+     }
+    },
+    {
+     "n": 5,
+     "chunks": [
+      [
+       "Engineers who study this behavior",
+       "S"
+      ],
+      [
+       "have noticed",
+       "V"
+      ],
+      [
+       "that the organism never calculates anything",
+       "O"
+      ],
+      [
+       "in the way a computer does.",
+       "M"
+      ]
+     ],
+     "lit": "이 행동을 연구하는 공학자들은 / 알아차렸다 / 그 생물이 아무것도 계산하지 않는다는 것을 / 컴퓨터가 하는 방식으로",
+     "ko": "이 행동을 연구하는 공학자들은 그 생물이 컴퓨터가 하는 방식으로는 아무것도 계산하지 않는다는 것을 알아차렸다.",
+     "grammar": [
+      "Engineers ~ have noticed: 주어 Engineers가 복수이므로 have (has ×)",
+      "in the way a computer does: does는 calculates(계산한다)를 대신하는 대동사"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "어법"
+     ],
+     "check": {
+      "ask": "수의 일치",
+      "q": "Engineers who study this behavior ( have / has ) noticed that the organism never calculates anything in the way a computer does.",
+      "a": "have"
+     }
+    },
+    {
+     "n": 6,
+     "chunks": [
+      [
+       "Instead,",
+       "M"
+      ],
+      [
+       "the entire network",
+       "S"
+      ],
+      [
+       "adjusts",
+       "V"
+      ],
+      [
+       "itself",
+       "O"
+      ],
+      [
+       "through simple local feedback:",
+       "M"
+      ],
+      [
+       "the more fluid flows through a tube,",
+       "M"
+      ],
+      [
+       "the wider",
+       "C"
+      ],
+      [
+       "it",
+       "S"
+      ],
+      [
+       "grows.",
+       "V"
+      ]
+     ],
+     "lit": "대신 / 네트워크 전체가 / 조정한다 / 스스로를 / 단순한 국지적 되먹임을 통해 / 관을 통해 액체가 많이 흐를수록 / 더 넓게 / 그 관은 / 자란다",
+     "ko": "대신 네트워크 전체가 단순한 국지적 되먹임을 통해 스스로를 조정하는데, 관을 통해 액체가 많이 흐를수록 그 관은 더 넓어진다.",
+     "grammar": [
+      "adjusts itself: 주어와 목적어가 같으면 재귀대명사 (adjusts it ×)",
+      "the more ~, the wider ~: 비교급 ~할수록 더 …하다"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "어법"
+     ],
+     "check": {
+      "ask": "재귀대명사",
+      "q": "Instead, the entire network adjusts ( itself / it ) through simple local feedback: the more fluid flows through a tube, the wider it grows.",
+      "a": "itself"
+     }
+    },
+    {
+     "n": 7,
+     "chunks": [
+      [
+       "This",
+       "S"
+      ],
+      [
+       "suggests",
+       "V"
+      ],
+      [
+       "that intelligent solutions need not come from a central controller",
+       "O"
+      ],
+      [
+       "but can emerge from countless small responses",
+       "O"
+      ],
+      [
+       "that are constantly corrected by their results.",
+       "M"
+      ]
+     ],
+     "lit": "이것은 / 시사한다 / 지능적인 해결책이 중앙 통제자에게서 나올 필요는 없다는 것을 / 오히려 무수한 작은 반응에서 생겨날 수 있다는 것을 / 결과에 의해 끊임없이 수정되는",
+     "ko": "이는 지능적인 해결책이 중앙 통제자에게서 나올 필요는 없으며, 결과에 의해 끊임없이 수정되는 무수한 작은 반응에서 생겨날 수 있음을 시사한다.",
+     "grammar": [
+      "need not come: need가 조동사로 쓰인 부정형이라 뒤에 동사원형",
+      "responses that are constantly corrected: 반응은 수정되는 대상이므로 수동 (correcting ×)"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "주제문",
+      "요지·주제·제목",
+      "어법"
+     ],
+     "check": {
+      "ask": "수동의 분사",
+      "q": "This suggests that intelligent solutions need not come from a central controller but can emerge from countless small responses that are constantly ( corrected / correcting ) by their results.",
+      "a": "corrected"
+     }
+    }
+   ],
+   "question": {
+    "ask": "다음 글의 주제로 가장 적절한 것은?",
+    "answer": "③",
+    "basis": "5~7번째 문장이 계산 없는 되먹임과 중앙 통제 없는 해결책을 말한다.",
+    "choices": [
+     [
+      "why slime molds are hard to grow in a laboratory",
+      false,
+      "배양의 어려움은 나오지 않는다."
+     ],
+     [
+      "how computers copy the path-finding methods of living things",
+      false,
+      "공학자는 이 생물이 컴퓨터처럼 계산하지 않는다고 했다."
+     ],
+     [
+      "intelligent solutions arising from local feedback without central control",
+      true,
+      "7번째 문장의 결론이다."
+     ],
+     [
+      "the danger of trusting organisms that have no nervous system",
+      false,
+      "위험은 글에 없다."
+     ],
+     [
+      "the speed at which a single cell travels through a maze",
+      false,
+      "속도는 다루지 않는다."
+     ]
+    ],
+    "choices_ko": [
+     "점균류를 실험실에서 기르기 어려운 이유",
+     "컴퓨터가 생물의 경로 찾기 방법을 모방하는 방식",
+     "중앙 통제 없이 국지적 되먹임에서 생기는 지능적 해결책",
+     "신경계가 없는 생물을 믿는 일의 위험",
+     "단일 세포가 미로를 지나는 속도"
+    ]
+   },
+   "types": [
+    "요지·주제·제목",
+    "어법",
+    "세부 내용"
+   ],
+   "vocab": [
+    [
+     "nutrient",
+     "영양분"
+    ],
+    [
+     "efficiently",
+     "효율적으로"
+    ],
+    [
+     "abandon",
+     "버리다"
+    ],
+    [
+     "reinforce",
+     "강화하다"
+    ],
+    [
+     "calculate",
+     "계산하다"
+    ],
+    [
+     "emerge",
+     "생겨나다"
+    ]
+   ],
+   "recap": {
+    "keywords": [
+     [
+      "점균류",
+      "slime molds"
+     ],
+     [
+      "국지적 되먹임",
+      "local feedback"
+     ],
+     [
+      "중앙 통제자",
+      "central controller"
+     ]
+    ],
+    "quote": 7,
+    "bullets": [
+     "점균류는 뇌 없이 최단 경로를 찾는다.",
+     "효율 낮은 관은 버려지고 높은 관은 강화된다.",
+     "지능적 해결책은 중앙 통제 없이 나올 수 있다."
+    ],
+    "map": {
+     "center": "점균류의 길 찾기",
+     "branches": [
+      [
+       "어떻게 찾나?",
+       [
+        "먼저 퍼지고 효율 낮은 관을 버린다"
+       ]
+      ],
+      [
+       "무엇이 조정하나?",
+       [
+        "국지적 되먹임"
+       ]
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

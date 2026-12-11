@@ -1,0 +1,306 @@
+{
+ "1": {
+  "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+  "build": {
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "edit": [
+    {
+     "n": 7,
+     "find": "extend the reach of science far beyond what specialists could achieve alone",
+     "put": "______________________"
+    }
+   ]
+  },
+  "choices": [
+   "need constant supervision to keep their reports reliable",
+   "make formal scientific training unnecessary for future researchers",
+   "extend the reach of science far beyond what specialists could achieve alone",
+   "help researchers reduce the cost of laboratory equipment",
+   "repeat observations that experts have already confirmed"
+  ],
+  "footnotes": []
+ },
+ "2": {
+  "stem": "다음 글의 제목으로 가장 적절한 것은?",
+  "build": {
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "edit": [
+    {
+     "n": 4,
+     "find": "bogs",
+     "put": "bogs*"
+    }
+   ]
+  },
+  "choices": [
+   "How Trees Grow Taller in Wet Climates",
+   "Rings That Record Weather and Date Ancient Wood",
+   "The Hidden Dangers of Cutting Old Trees",
+   "Why Buildings Are Made of Wood",
+   "A New Method for Growing Forests"
+  ],
+  "footnotes": [
+   "*bog: 늪"
+  ]
+ },
+ "3": {
+  "stem": "다음 글의 주제로 가장 적절한 것은?",
+  "build": {
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "edit": [
+    {
+     "n": 1,
+     "find": "Slime molds",
+     "put": "Slime molds*"
+    }
+   ]
+  },
+  "choices": [
+   "why slime molds are hard to grow in a laboratory",
+   "how computers copy the path-finding methods of living things",
+   "intelligent solutions arising from local feedback without central control",
+   "the danger of trusting organisms that have no nervous system",
+   "the speed at which a single cell travels through a maze"
+  ],
+  "footnotes": [
+   "*slime mold: 점균류"
+  ]
+ },
+ "4": {
+  "stem": "다음 글의 요지로 가장 적절한 것은?",
+  "build": {
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "edit": [
+    {
+     "n": 3,
+     "find": "fallacy",
+     "put": "fallacy*"
+    }
+   ]
+  },
+  "choices": [
+   "Money that has already been spent should not decide what we do next.",
+   "Buying tickets in advance is always a wise financial habit.",
+   "People who feel tired should avoid attending concerts.",
+   "Economists agree that spending decisions are mostly emotional.",
+   "Past mistakes are easy to forget once they are recognized."
+  ],
+  "footnotes": [
+   "*fallacy: 오류"
+  ]
+ },
+ "5": {
+  "stem": "다음 글의 요지로 가장 적절한 것은?",
+  "build": {
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "edit": [
+    {
+     "n": 1,
+     "find": "fossils",
+     "put": "fossils*"
+    }
+   ]
+  },
+  "choices": [
+   "The past can be recovered exactly if enough records survive.",
+   "Ordinary people's stories are always more truthful than leaders' stories.",
+   "Historians should avoid using any records written long ago.",
+   "History is shaped by the selections and questions of those who write it.",
+   "Wars are retold more often than any other historical event."
+  ],
+  "footnotes": [
+   "*fossil: 화석"
+  ]
+ },
+ "6": {
+  "stem": "다음 글의 제목으로 가장 적절한 것은?",
+  "build": {
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "edit": [
+    {
+     "n": 4,
+     "find": "spacing",
+     "put": "spacing*"
+    }
+   ]
+  },
+  "choices": [
+   "Why Cramming Is the Best Way to Study",
+   "The Learning Power of Spaced Practice",
+   "Confidence: The Enemy of Good Grades",
+   "How to Rewrite Notes Faster",
+   "Reading Speed and Test Scores"
+  ],
+  "footnotes": [
+   "*spacing effect: 간격 효과"
+  ]
+ },
+ "7": {
+  "stem": "다음 글의 주제로 가장 적절한 것은?",
+  "build": {
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "edit": [
+    {
+     "n": 3,
+     "find": "loanword",
+     "put": "loanword*"
+    }
+   ]
+  },
+  "choices": [
+   "why some words disappear from a language entirely",
+   "the decline of spelling rules in modern English",
+   "borrowed words as traces of contact between peoples",
+   "methods for inventing completely new words",
+   "the dominance of English over other languages"
+  ],
+  "footnotes": [
+   "*loanword: 외래어"
+  ]
+ },
+ "8": {
+  "stem": "다음 글의 제목으로 가장 적절한 것은?",
+  "build": {
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "edit": [
+    {
+     "n": 5,
+     "find": "infrastructure",
+     "put": "infrastructure*"
+    }
+   ]
+  },
+  "choices": [
+   "Why Heat Waves Are Becoming Deadlier",
+   "Poverty and Disaster: A Hidden Link",
+   "Technology as a Shield Against Extreme Weather",
+   "Everyday Meeting Places That Quietly Save Lives",
+   "How Cities Can Replace Public Libraries"
+  ],
+  "footnotes": [
+   "*infrastructure: 기반 시설"
+  ]
+ },
+ "9": {
+  "stem": "다음 글의 요지로 가장 적절한 것은?",
+  "build": {
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "edit": [
+    {
+     "n": 3,
+     "find": "slow waves",
+     "put": "slow waves*"
+    }
+   ]
+  },
+  "choices": [
+   "Students should sleep more than ten hours every night.",
+   "Deep sleep is the only time when the brain is active.",
+   "Trivial details are the first memories to be strengthened.",
+   "Sleep actively supports learning by sorting and strengthening memories.",
+   "Athletes need less sleep than other people."
+  ],
+  "footnotes": [
+   "*slow wave: 느린 뇌파"
+  ]
+ },
+ "10": {
+  "stem": "다음 글의 주제로 가장 적절한 것은?",
+  "build": {
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "edit": [
+    {
+     "n": 5,
+     "find": "hue",
+     "put": "hue*"
+    }
+   ]
+  },
+  "choices": [
+   "the history of poetic forms across cultures",
+   "how strict limits can sharpen creative work",
+   "why beginners should avoid painting with few colors",
+   "the importance of copying famous works of art",
+   "ways to make poems longer and more complex"
+  ],
+  "footnotes": [
+   "*hue: 색조"
+  ]
+ }
+}

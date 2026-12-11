@@ -1,0 +1,477 @@
+{
+ "meta": {
+  "exam": "2028학년도 대비 실전 모의고사 영어",
+  "grade": "고3",
+  "copyright": "직접 지은 글",
+  "canvas_title": "영어 실전 모의고사 1회 (고3 샘플)",
+  "canvas_note": "직접 지은 글 10편",
+  "originals": "originals.json",
+  "source_text": "source.json",
+  "types": [
+   "요지·주제·제목",
+   "세부 내용",
+   "어법",
+   "어휘",
+   "빈칸",
+   "무관한 문장",
+   "순서",
+   "문장 삽입",
+   "요약"
+  ]
+ },
+ "passages": [
+  {
+   "id": "M1",
+   "no": 1,
+   "type": "빈칸",
+   "score": 2,
+   "title_en": "Many Eyes, Wider Science",
+   "title_ko": "많은 눈이 넓히는 과학",
+   "gist": "정식 훈련이 없는 평범한 관찰자들의 기록도 모이면 전문가만으로는 볼 수 없는 패턴을 드러내므로, 그들은 과학의 범위를 넓히는 동반자이다.",
+   "summary": "해마다 겨울 북아메리카의 자원봉사자 수만 명이 동네의 새를 세어 연구자에게 보낸다. 보고 하나하나는 틀릴 수 있지만 수백만 건이 모이면 오류가 상쇄되어 전문가 팀이 찾지 못할 패턴이 드러나므로, 평범한 관찰자는 과학의 범위를 넓히는 동반자이다.",
+   "flow": [
+    [
+     "도입",
+     "1~2",
+     "과학은 전문가의 일이라는 통념과 다른 사실"
+    ],
+    [
+     "사례",
+     "3~4",
+     "자원봉사자의 새 세기와 보고 하나의 한계"
+    ],
+    [
+     "결론",
+     "5~7",
+     "모인 기록이 패턴을 드러내니 관찰자는 과학의 동반자다"
+    ]
+   ],
+   "sentences": [
+    {
+     "n": 1,
+     "chunks": [
+      [
+       "We",
+       "S"
+      ],
+      [
+       "usually picture",
+       "V"
+      ],
+      [
+       "science",
+       "O"
+      ],
+      [
+       "as the work of trained specialists",
+       "C"
+      ],
+      [
+       "in laboratories and universities.",
+       "M"
+      ]
+     ],
+     "lit": "우리는 / 흔히 떠올린다 / 과학을 / 훈련받은 전문가들의 일로 / 실험실과 대학에 있는",
+     "ko": "우리는 흔히 과학을 실험실과 대학에 있는 훈련받은 전문가들의 일로 떠올린다.",
+     "grammar": [
+      "picture A as B: A를 B로 (마음속에) 그리다, 여기다",
+      "trained specialists: 과거분사 trained가 명사를 꾸밈(훈련받은) (training ×)"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "분사의 형태",
+      "q": "We usually picture science as the work of ( trained / training ) specialists in laboratories and universities.",
+      "a": "trained"
+     }
+    },
+    {
+     "n": 2,
+     "chunks": [
+      [
+       "Yet",
+       "M"
+      ],
+      [
+       "some of the most valuable records in ecology and astronomy",
+       "S"
+      ],
+      [
+       "have been collected",
+       "V"
+      ],
+      [
+       "by people with no formal training.",
+       "M"
+      ]
+     ],
+     "lit": "그러나 / 생태학과 천문학에서 가장 귀중한 기록 가운데 일부는 / 수집되어 왔다 / 정식 훈련을 받지 않은 사람들에 의해",
+     "ko": "그러나 생태학과 천문학에서 가장 귀중한 기록 가운데 일부는 정식 훈련을 받지 않은 사람들이 모은 것이다.",
+     "grammar": [
+      "some of the + 복수 명사(records): 동사는 복수 have (has ×)",
+      "have been collected: 현재완료 수동태 have been + p.p."
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "수의 일치",
+      "q": "Yet some of the most valuable records in ecology and astronomy ( have / has ) been collected by people with no formal training.",
+      "a": "have"
+     }
+    },
+    {
+     "n": 3,
+     "chunks": [
+      [
+       "Every winter,",
+       "M"
+      ],
+      [
+       "for example,",
+       "M"
+      ],
+      [
+       "tens of thousands of volunteers across North America",
+       "S"
+      ],
+      [
+       "count",
+       "V"
+      ],
+      [
+       "the birds that visit their neighborhoods",
+       "O"
+      ],
+      [
+       "and report",
+       "V"
+      ],
+      [
+       "the numbers",
+       "O"
+      ],
+      [
+       "to researchers.",
+       "M"
+      ]
+     ],
+     "lit": "해마다 겨울에 / 예를 들어 / 북아메리카 전역의 수만 명의 자원봉사자들이 / 센다 / 자기 동네를 찾아오는 새들을 / 그리고 알린다 / 그 수를 / 연구자들에게",
+     "ko": "예를 들어, 해마다 겨울이면 북아메리카 전역의 수만 명의 자원봉사자들이 자기 동네를 찾아오는 새들을 세어 그 수를 연구자들에게 알린다.",
+     "grammar": [
+      "count ~ and report ~: and로 이어진 두 동사는 같은 꼴(현재형) (reporting ×)",
+      "the birds that visit: 주격 관계대명사 that, 선행사 birds가 복수이므로 visit",
+      "tens of thousands of: 수만의"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "세부 내용"
+     ],
+     "check": {
+      "ask": "병렬 구조",
+      "q": "Every winter, for example, tens of thousands of volunteers across North America count the birds that visit their neighborhoods and ( report / reporting ) the numbers to researchers.",
+      "a": "report"
+     }
+    },
+    {
+     "n": 4,
+     "chunks": [
+      [
+       "Any single report",
+       "S"
+      ],
+      [
+       "may be",
+       "V"
+      ],
+      [
+       "unreliable,",
+       "C"
+      ],
+      [
+       "since an amateur can easily misidentify a species",
+       "M"
+      ],
+      [
+       "or overlook a rare one.",
+       "M"
+      ]
+     ],
+     "lit": "어떤 보고 하나는 / ~일 수 있다 / 믿을 만하지 않은 / 아마추어가 종을 쉽게 잘못 알아볼 수 있으므로 / 또는 드문 종을 놓칠 수 있으므로",
+     "ko": "아마추어는 종을 쉽게 잘못 알아보거나 드문 종을 놓칠 수 있으므로, 보고 하나하나는 믿을 만하지 않을 수 있다.",
+     "grammar": [
+      "may be unreliable: be동사 뒤 보어 자리에는 형용사 (unreliably ×)",
+      "a rare one: one은 앞의 a species를 대신함",
+      "since: 이유를 나타내는 접속사"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "보어 자리 형용사",
+      "q": "Any single report may be ( unreliable / unreliably ), since an amateur can easily misidentify a species or overlook a rare one.",
+      "a": "unreliable"
+     }
+    },
+    {
+     "n": 5,
+     "chunks": [
+      [
+       "When millions of such reports are combined,",
+       "M"
+      ],
+      [
+       "however,",
+       "M"
+      ],
+      [
+       "individual errors",
+       "S"
+      ],
+      [
+       "tend to cancel out,",
+       "V"
+      ],
+      [
+       "revealing patterns that no professional team could have detected,",
+       "M"
+      ],
+      [
+       "such as the gradual northward shift of many species' winter ranges.",
+       "M"
+      ]
+     ],
+     "lit": "수백만 건의 그런 보고가 합쳐지면 / 그러나 / 개별 오류들은 / 서로 상쇄되는 경향이 있다 / 그래서 어떤 전문가 팀도 찾아낼 수 없었을 패턴을 드러낸다 / 많은 종의 겨울 서식 범위가 점차 북쪽으로 옮겨 가는 것과 같은",
+     "ko": "그러나 수백만 건의 그런 보고가 합쳐지면 개별 오류는 서로 상쇄되는 경향이 있어서, 많은 종의 겨울 서식 범위가 점차 북쪽으로 옮겨 가는 것처럼 어떤 전문가 팀도 찾아내지 못했을 패턴이 드러난다.",
+     "grammar": [
+      "revealing ~: 결과를 나타내는 분사구문(그래서 ~을 드러낸다) (revealed ×)",
+      "could have detected: 과거에 할 수 있었을 일에 대한 추측 could have + p.p.",
+      "tend to cancel out: tend to + 동사원형(~하는 경향이 있다)"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "세부 내용"
+     ],
+     "check": {
+      "ask": "분사구문",
+      "q": "When millions of such reports are combined, however, individual errors tend to cancel out, ( revealing / revealed ) patterns that no professional team could have detected, such as the gradual northward shift of many species' winter ranges.",
+      "a": "revealing"
+     }
+    },
+    {
+     "n": 6,
+     "chunks": [
+      [
+       "After all,",
+       "M"
+      ],
+      [
+       "experts",
+       "S"
+      ],
+      [
+       "cannot be",
+       "V"
+      ],
+      [
+       "in enough places at enough times",
+       "M"
+      ],
+      [
+       "to keep watch over an entire continent.",
+       "M"
+      ]
+     ],
+     "lit": "따지고 보면 / 전문가들은 / 있을 수 없다 / 충분히 많은 곳에 충분히 많은 때에 / 대륙 전체를 지켜볼 만큼",
+     "ko": "따지고 보면, 전문가들이 대륙 전체를 지켜볼 만큼 충분히 많은 곳에 충분히 자주 있을 수는 없다.",
+     "grammar": [
+      "enough + 명사 ~ to부정사: ~할 만큼 충분한 … (keeping ×)",
+      "keep watch over: ~을 지켜보다, 감시하다"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "to부정사",
+      "q": "After all, experts cannot be in enough places at enough times ( to keep / keeping ) watch over an entire continent.",
+      "a": "to keep"
+     }
+    },
+    {
+     "n": 7,
+     "chunks": [
+      [
+       "Ordinary observers,",
+       "S"
+      ],
+      [
+       "therefore,",
+       "M"
+      ],
+      [
+       "are",
+       "V"
+      ],
+      [
+       "not mere helpers but genuine partners",
+       "C"
+      ],
+      [
+       "who extend the reach of science",
+       "M"
+      ],
+      [
+       "far beyond what specialists could achieve alone.",
+       "M"
+      ]
+     ],
+     "lit": "평범한 관찰자들은 / 따라서 / ~이다 / 단순한 조력자가 아니라 진정한 동반자 / 과학의 범위를 넓혀 주는 / 전문가들이 혼자서 해낼 수 있는 것을 훨씬 넘어서",
+     "ko": "따라서 평범한 관찰자들은 단순한 조력자가 아니라, 전문가들이 혼자서 해낼 수 있는 것을 훨씬 넘어서까지 과학의 범위를 넓혀 주는 진정한 동반자이다.",
+     "grammar": [
+      "what specialists could achieve: 선행사를 품은 관계대명사 what (that ×)",
+      "not A but B: A가 아니라 B",
+      "who extend: 선행사 partners가 복수이므로 extend (extends ×)"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "주제문",
+      "요지·주제·제목"
+     ],
+     "check": {
+      "ask": "관계대명사 what",
+      "q": "Ordinary observers, therefore, are not mere helpers but genuine partners who extend the reach of science far beyond ( what / that ) specialists could achieve alone.",
+      "a": "what"
+     }
+    }
+   ],
+   "question": {
+    "ask": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+    "answer": "③",
+    "basis": "5~6번째 문장이 모인 기록은 전문가 팀이 찾지 못할 패턴을 드러내고, 전문가는 대륙 전체를 지켜볼 수 없다고 했다.",
+    "choices": [
+     [
+      "need constant supervision to keep their reports reliable",
+      false,
+      "5번째 문장에서 오류는 감독이 아니라 보고가 합쳐지면서 상쇄된다고 했다."
+     ],
+     [
+      "make formal scientific training unnecessary for future researchers",
+      false,
+      "관찰자를 전문가와 함께하는 동반자라고 했을 뿐 훈련이 필요 없다고 하지 않았다."
+     ],
+     [
+      "extend the reach of science far beyond what specialists could achieve alone",
+      true,
+      "5~6번째 문장의 내용을 잇는다."
+     ],
+     [
+      "help researchers reduce the cost of laboratory equipment",
+      false,
+      "비용은 나오지 않는다."
+     ],
+     [
+      "repeat observations that experts have already confirmed",
+      false,
+      "5번째 문장에서 전문가 팀이 찾지 못할 패턴을 드러낸다고 했다."
+     ]
+    ],
+    "choices_ko": [
+     "보고를 믿을 만하게 하려면 끊임없는 감독이 필요하다",
+     "앞으로의 연구자에게 정식 과학 훈련을 필요 없게 만든다",
+     "전문가들이 혼자서 해낼 수 있는 것을 훨씬 넘어서까지 과학의 범위를 넓혀 준다",
+     "연구자들이 실험 장비 비용을 줄이도록 돕는다",
+     "전문가들이 이미 확인한 관찰을 되풀이한다"
+    ]
+   },
+   "types": [
+    "요지·주제·제목",
+    "어법",
+    "세부 내용"
+   ],
+   "vocab": [
+    [
+     "specialist",
+     "전문가"
+    ],
+    [
+     "astronomy",
+     "천문학"
+    ],
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "misidentify",
+     "잘못 알아보다"
+    ],
+    [
+     "unreliable",
+     "믿을 만하지 않은"
+    ],
+    [
+     "cancel out",
+     "상쇄되다"
+    ],
+    [
+     "range",
+     "(생물의) 서식 범위"
+    ],
+    [
+     "genuine",
+     "진정한"
+    ]
+   ],
+   "recap": {
+    "keywords": [
+     [
+      "평범한 관찰자",
+      "ordinary observers"
+     ],
+     [
+      "보고의 결합",
+      "reports are combined"
+     ],
+     [
+      "과학의 범위",
+      "the reach of science"
+     ]
+    ],
+    "quote": 7,
+    "bullets": [
+     "과학은 흔히 전문가만의 일로 여겨진다.",
+     "보고 하나는 틀릴 수 있지만 모이면 오류가 상쇄된다.",
+     "평범한 관찰자는 과학의 범위를 넓히는 동반자다."
+    ],
+    "map": {
+     "center": "아마추어 관찰자와 과학",
+     "branches": [
+      [
+       "무엇을 하나?",
+       [
+        "새를 세어 연구자에게 알린다"
+       ]
+      ],
+      [
+       "왜 귀중한가?",
+       [
+        "모인 기록이 전문가도 못 본 패턴을 드러낸다"
+       ]
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

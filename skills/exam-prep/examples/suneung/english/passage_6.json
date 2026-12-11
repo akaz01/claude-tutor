@@ -1,0 +1,443 @@
+{
+ "meta": {
+  "exam": "2028학년도 대비 실전 모의고사 영어",
+  "grade": "고3",
+  "copyright": "직접 지은 글",
+  "canvas_title": "영어 실전 모의고사 1회 (고3 샘플)",
+  "canvas_note": "직접 지은 글 10편",
+  "originals": "originals.json",
+  "source_text": "source.json",
+  "types": [
+   "요지·주제·제목",
+   "세부 내용",
+   "어법",
+   "어휘",
+   "빈칸",
+   "무관한 문장",
+   "순서",
+   "문장 삽입",
+   "요약"
+  ]
+ },
+ "passages": [
+  {
+   "id": "M6",
+   "no": 6,
+   "type": "제목",
+   "score": 2,
+   "title_en": "The Gift of Forgetting",
+   "title_ko": "망각이라는 선물",
+   "gist": "공부 사이의 일시적 망각은 떠올리는 노력을 키워 기억을 오래가게 하므로, 간격을 둔 공부가 효과적이다.",
+   "summary": "벼락치기는 금세 사라지지만 여러 날에 나눈 공부는 오래 남는다. 기억이 흐려질수록 떠올리는 노력이 커지고 그 노력이 더 깊은 흔적을 남기므로, 망각은 학습의 장애물이 아니라 조건이다.",
+   "flow": [
+    [
+     "대조",
+     "1~3",
+     "벼락치기와 나눈 공부의 차이"
+    ],
+    [
+     "설명",
+     "4~6",
+     "흐려진 기억을 떠올리는 노력의 효과"
+    ],
+    [
+     "결론",
+     "7",
+     "망각은 기억을 오래가게 한다"
+    ]
+   ],
+   "sentences": [
+    {
+     "n": 1,
+     "chunks": [
+      [
+       "Students who cram the night before an exam",
+       "S"
+      ],
+      [
+       "often feel",
+       "V"
+      ],
+      [
+       "confident,",
+       "C"
+      ],
+      [
+       "because the material is still fresh in their minds.",
+       "M"
+      ]
+     ],
+     "lit": "시험 전날 밤에 벼락치기를 하는 학생들은 / 흔히 느낀다 / 자신감을 / 자료가 아직 머릿속에 생생하기 때문에",
+     "ko": "시험 전날 밤에 벼락치기를 하는 학생들은 자료가 아직 머릿속에 생생하기 때문에 흔히 자신감을 느낀다.",
+     "grammar": [
+      "Students who cram ~ feel: 주어 Students가 복수이므로 feel (feels ×)",
+      "because the material is ~: 이유의 부사절"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "수의 일치",
+      "q": "Students who cram the night before an exam often ( feel / feels ) confident, because the material is still fresh in their minds.",
+      "a": "feel"
+     }
+    },
+    {
+     "n": 2,
+     "chunks": [
+      [
+       "A few weeks later,",
+       "M"
+      ],
+      [
+       "however,",
+       "M"
+      ],
+      [
+       "most of what they studied",
+       "S"
+      ],
+      [
+       "has vanished.",
+       "V"
+      ]
+     ],
+     "lit": "몇 주 뒤에는 / 그러나 / 그들이 공부한 것의 대부분이 / 사라져 버렸다",
+     "ko": "그러나 몇 주 뒤에는 그들이 공부한 것의 대부분이 사라져 버렸다.",
+     "grammar": [
+      "most of what they studied: 선행사를 포함한 관계대명사 what절 (that ×)",
+      "has vanished: 현재완료"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "관계대명사",
+      "q": "A few weeks later, however, most of ( what / that ) they studied has vanished.",
+      "a": "what"
+     }
+    },
+    {
+     "n": 3,
+     "chunks": [
+      [
+       "In contrast,",
+       "M"
+      ],
+      [
+       "learners who spread the same hours over several days",
+       "S"
+      ],
+      [
+       "remember",
+       "V"
+      ],
+      [
+       "far more",
+       "O"
+      ],
+      [
+       "for far longer.",
+       "M"
+      ]
+     ],
+     "lit": "대조적으로 / 같은 시간을 여러 날에 걸쳐 나누는 학습자들은 / 기억한다 / 훨씬 더 많이 / 훨씬 더 오래",
+     "ko": "대조적으로, 같은 시간을 여러 날에 걸쳐 나누어 공부하는 학습자들은 훨씬 더 많이, 훨씬 더 오래 기억한다.",
+     "grammar": [
+      "learners who spread ~ remember: 주어가 복수이므로 remember (remembers ×)",
+      "far more, far longer: far가 비교급을 강조"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "주제문"
+     ],
+     "check": {
+      "ask": "수의 일치",
+      "q": "In contrast, learners who spread the same hours over several days ( remember / remembers ) far more for far longer.",
+      "a": "remember"
+     }
+    },
+    {
+     "n": 4,
+     "chunks": [
+      [
+       "This advantage,",
+       "S"
+      ],
+      [
+       "known as the spacing effect,",
+       "M"
+      ],
+      [
+       "puzzles",
+       "V"
+      ],
+      [
+       "many people,",
+       "O"
+      ],
+      [
+       "since it seems to reward doing less at one time.",
+       "M"
+      ]
+     ],
+     "lit": "이 이점은 / 간격 효과라고 알려진 / 당황하게 한다 / 많은 사람들을 / 한 번에 더 적게 하는 것에 보상을 주는 것처럼 보이기 때문에",
+     "ko": "간격 효과라고 알려진 이 이점은 한 번에 더 적게 하는 것에 보상을 주는 듯 보이기 때문에 많은 사람을 당혹스럽게 한다.",
+     "grammar": [
+      "known as the spacing effect: 과거분사구가 advantage를 꾸밈 (knowing ×)",
+      "reward doing less: reward의 목적어로 동명사"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "분사의 꾸밈",
+      "q": "This advantage, ( known / knowing ) as the spacing effect, puzzles many people, since it seems to reward doing less at one time.",
+      "a": "known"
+     }
+    },
+    {
+     "n": 5,
+     "chunks": [
+      [
+       "The explanation",
+       "S"
+      ],
+      [
+       "lies in",
+       "V"
+      ],
+      [
+       "what happens between study sessions:",
+       "O"
+      ],
+      [
+       "as memories begin to fade,",
+       "M"
+      ],
+      [
+       "the effort required to retrieve them",
+       "S"
+      ],
+      [
+       "increases.",
+       "V"
+      ]
+     ],
+     "lit": "그 설명은 / 있다 / 공부 시간 사이에 일어나는 일에 / 기억이 흐려지기 시작하면서 / 그것들을 떠올리는 데 필요한 노력이 / 커진다",
+     "ko": "그 설명은 공부 시간 사이에 일어나는 일에 있는데, 기억이 흐려지기 시작하면 그것을 떠올리는 데 필요한 노력이 커진다.",
+     "grammar": [
+      "what happens: 선행사를 포함한 관계대명사 what이 이끄는 명사절 (that happens ×)",
+      "the effort required to retrieve: 과거분사구가 effort를 꾸밈"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "관계대명사",
+      "q": "The explanation lies in ( what / that ) happens between study sessions: as memories begin to fade, the effort required to retrieve them increases.",
+      "a": "what"
+     }
+    },
+    {
+     "n": 6,
+     "chunks": [
+      [
+       "Struggling to recall a half-forgotten fact,",
+       "S"
+      ],
+      [
+       "rather than rereading it,",
+       "M"
+      ],
+      [
+       "leaves",
+       "V"
+      ],
+      [
+       "a deeper trace",
+       "O"
+      ],
+      [
+       "in the brain.",
+       "M"
+      ]
+     ],
+     "lit": "반쯤 잊은 사실을 떠올리려고 애쓰는 것은 / 그것을 다시 읽기보다는 / 남긴다 / 더 깊은 흔적을 / 뇌에",
+     "ko": "반쯤 잊은 사실을 다시 읽기보다 떠올리려고 애쓰는 일이 뇌에 더 깊은 흔적을 남긴다.",
+     "grammar": [
+      "Struggling to recall ~ leaves: 동명사구 주어는 단수 취급 (leave ×)",
+      "rather than rereading: rather than 뒤에 동명사"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "동명사 주어",
+      "q": "Struggling to recall a half-forgotten fact, rather than rereading it, ( leaves / leave ) a deeper trace in the brain.",
+      "a": "leaves"
+     }
+    },
+    {
+     "n": 7,
+     "chunks": [
+      [
+       "In other words,",
+       "M"
+      ],
+      [
+       "the temporary forgetting between sessions",
+       "S"
+      ],
+      [
+       "is not",
+       "V"
+      ],
+      [
+       "an obstacle to learning",
+       "C"
+      ],
+      [
+       "but the very thing that makes memories last.",
+       "C"
+      ]
+     ],
+     "lit": "다시 말해 / 공부 시간 사이의 일시적인 망각은 / 아니다 / 배움의 장애물이 / 오히려 기억이 오래가게 하는 바로 그것이다",
+     "ko": "다시 말해 공부 시간 사이의 일시적인 망각은 배움의 장애물이 아니라 기억이 오래 남게 하는 바로 그것이다.",
+     "grammar": [
+      "not A but B: A가 아니라 B (not A and B ×)",
+      "makes memories last: 사역동사 make + 목적어 + 동사원형"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "주제문",
+      "빈칸"
+     ],
+     "check": {
+      "ask": "상관 접속사",
+      "q": "In other words, the temporary forgetting between sessions is not an obstacle to learning ( but / and ) the very thing that makes memories last.",
+      "a": "but"
+     }
+    }
+   ],
+   "question": {
+    "ask": "다음 글의 제목으로 가장 적절한 것은?",
+    "answer": "②",
+    "basis": "3번째와 7번째 문장이 간격을 둔 공부의 이점을 말한다.",
+    "choices": [
+     [
+      "Why Cramming Is the Best Way to Study",
+      false,
+      "글은 반대로 말한다."
+     ],
+     [
+      "The Learning Power of Spaced Practice",
+      true,
+      "글 전체의 내용이다."
+     ],
+     [
+      "Confidence: The Enemy of Good Grades",
+      false,
+      "자신감이 주제가 아니다."
+     ],
+     [
+      "How to Rewrite Notes Faster",
+      false,
+      "노트는 나오지 않는다."
+     ],
+     [
+      "Reading Speed and Test Scores",
+      false,
+      "읽기 속도는 나오지 않는다."
+     ]
+    ],
+    "choices_ko": [
+     "벼락치기가 최선의 공부법인 이유",
+     "간격을 둔 연습의 학습 효과",
+     "자신감: 좋은 성적의 적",
+     "노트를 더 빨리 다시 쓰는 법",
+     "읽기 속도와 시험 점수"
+    ]
+   },
+   "types": [
+    "요지·주제·제목",
+    "어법",
+    "세부 내용"
+   ],
+   "vocab": [
+    [
+     "cram",
+     "벼락치기하다"
+    ],
+    [
+     "vanish",
+     "사라지다"
+    ],
+    [
+     "retrieve",
+     "떠올리다"
+    ],
+    [
+     "fade",
+     "흐려지다"
+    ],
+    [
+     "obstacle",
+     "장애물"
+    ],
+    [
+     "temporary",
+     "일시적인"
+    ]
+   ],
+   "recap": {
+    "keywords": [
+     [
+      "벼락치기",
+      "cram"
+     ],
+     [
+      "간격 효과",
+      "spacing effect"
+     ],
+     [
+      "망각",
+      "forgetting"
+     ]
+    ],
+    "quote": 7,
+    "bullets": [
+     "벼락치기한 내용은 금방 사라진다.",
+     "나눈 공부는 훨씬 오래 기억된다.",
+     "망각은 기억을 오래가게 하는 조건이다."
+    ],
+    "map": {
+     "center": "간격 효과",
+     "branches": [
+      [
+       "왜 효과적인가?",
+       [
+        "흐려진 기억을 떠올리는 노력"
+       ]
+      ],
+      [
+       "그 결과는?",
+       [
+        "더 깊은 흔적"
+       ]
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

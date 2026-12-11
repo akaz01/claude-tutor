@@ -1,0 +1,589 @@
+{
+ "title": "2028학년도 대비 실전 모의고사 영어 제1회",
+ "canvas_title": "영어 실전 모의고사 1회 (고3 샘플)",
+ "round": 1,
+ "area": "영어 영역",
+ "subtitle": "2028학년도 대비 · 고3 실전 모의(직접 지은 글)",
+ "counts": "선택형 10문항",
+ "points_note": "[3점] 표시가 없는 문항은 2점",
+ "ratio": {
+  "A": 60,
+  "B": 30,
+  "C": 10
+ },
+ "items": [
+  {
+   "no": 1,
+   "passage": "passage_1.json",
+   "type": "요지·주제·제목",
+   "label": "주제",
+   "anchors": [
+    5,
+    7
+   ],
+   "target": "7번째 문장의 주제문(평범한 관찰자는 과학의 범위를 넓히는 동반자다)과 5번째 문장의 근거",
+   "stem": "다음 글의 주제로 가장 적절한 것은?",
+   "build": {
+    "order": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "choices": [
+    "the value of amateur observations in broadening scientific research",
+    "the difficulty of training volunteers to identify bird species correctly",
+    "why scientists should rely less on experiments conducted in laboratories",
+    "the risks that unreliable data from amateurs pose to scientific research",
+    "the effect of a warming climate on the winter ranges of birds"
+   ],
+   "answer": 1,
+   "explain": {
+    "key": "7번째 문장이 주제문이다. 정식 훈련이 없는 평범한 관찰자들의 기록도 모이면 오류가 상쇄되어 전문가 팀이 찾지 못할 패턴을 드러내므로(5번째 문장), 그들은 과학의 범위를 넓히는 진정한 동반자라는 것이 글 전체의 주제이다.",
+    "evidence": "Ordinary observers, therefore, are not mere helpers but genuine partners who extend the reach of science far beyond what specialists could achieve alone",
+    "wrong": {
+     "2": "4번째 문장은 아마추어가 종을 잘못 알아볼 수 있다는 한계를 말할 뿐, 훈련의 어려움은 다루지 않음",
+     "3": "실험실은 1번째 문장의 통념에 나올 뿐, 실험에 덜 기대야 한다는 주장은 없음",
+     "4": "5번째 문장에서 보고가 합쳐지면 오류가 상쇄된다고 했으므로 글의 흐름과 반대임",
+     "5": "겨울 서식 범위의 이동은 5번째 문장의 한 예일 뿐이고, 기후 온난화라는 원인은 나오지 않음"
+    }
+   }
+  },
+  {
+   "no": 2,
+   "passage": "passage_2.json",
+   "type": "세부 내용",
+   "label": "내용 일치",
+   "anchors": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "target": "선지 다섯을 1·2·3·5·6번째 문장과 견주는 내용 불일치",
+   "stem": "tree rings에 관한 다음 글의 내용과 일치하지 않는 것은?",
+   "build": {
+    "order": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "choices": [
+    "나무는 몇 년에 한 번씩 껍질 아래에 새로운 목재 층을 더한다.",
+    "건조한 해에는 나이테가 좁게 나타난다.",
+    "같은 지역의 나무들은 나이테 무늬가 서로 일치하는 경향이 있다.",
+    "나이테의 연결은 살아 있는 나무의 나이보다 훨씬 이전까지 거슬러 올라갈 수 있다.",
+    "나이테로 과거의 가뭄을 알 수 있다."
+   ],
+   "answer": 1,
+   "explain": {
+    "key": "1번째 문장에서 자라는 나무는 해마다(Each year) 새로운 목재 층을 더한다고 했으므로 '몇 년에 한 번씩'이라고 한 ①이 일치하지 않는다.",
+    "evidence": "Each year, a growing tree adds a new layer of wood beneath its bark",
+    "wrong": {
+     "2": "건조한 해에는 나이테가 좁다고 했음(2번째 문장)",
+     "3": "같은 날씨를 겪어 무늬가 서로 일치하는 경향이 있다고 했음(3번째 문장)",
+     "4": "살아 있는 어떤 나무의 나이보다도 훨씬 앞선 수천 년 전까지 연장된다고 했음(5번째 문장)",
+     "5": "과거의 가뭄도 기록한다고 했음(6번째 문장)"
+    }
+   }
+  },
+  {
+   "no": 3,
+   "passage": "passage_3.json",
+   "type": "어법",
+   "label": "어법",
+   "anchors": [
+    3,
+    5,
+    7
+   ],
+   "target": "5곳 밑줄(부사, 수 일치, 대동사, 조동사 need 뒤 원형) 가운데 5번째 문장의 주어와 동사의 수 일치(have noticed)를 틀리게 바꿈",
+   "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+   "build": {
+    "order": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "edit": [
+     {
+      "n": 1,
+      "find": "Slime molds",
+      "put": "Slime molds*"
+     },
+     {
+      "n": 3,
+      "find": "efficiently",
+      "put": "①__efficiently__"
+     },
+     {
+      "n": 3,
+      "find": "are gradually",
+      "put": "②__are__ gradually"
+     },
+     {
+      "n": 5,
+      "find": "have noticed",
+      "put": "③__has__ noticed"
+     },
+     {
+      "n": 5,
+      "find": "does",
+      "put": "④__does__"
+     },
+     {
+      "n": 7,
+      "find": "come",
+      "put": "⑤__come__"
+     }
+    ]
+   },
+   "footnotes": [
+    "*slime mold: 점균류"
+   ],
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 3,
+   "explain": {
+    "key": "③은 주어가 복수형 Engineers이므로(who study는 이를 꾸미는 관계절) has가 아니라 have noticed가 되어야 한다.",
+    "evidence": "Engineers who study this behavior",
+    "wrong": {
+     "1": "efficiently는 동사 carry를 꾸미는 부사이므로 맞음(명사 nutrients 뒤에 있어도 형용사 efficient를 쓰지 않음)",
+     "2": "주어 the tubes가 복수이므로 are가 맞음",
+     "4": "does는 앞의 calculates를 대신하는 대동사이므로 맞음(일반동사를 받으므로 is는 안 되고, 주어 a computer가 단수라 do도 안 됨)",
+     "5": "need not은 조동사 need의 부정이라 뒤에 동사원형 come이 맞음(to come ×), 뒤의 can emerge와도 나란함"
+    }
+   }
+  },
+  {
+   "no": 4,
+   "passage": "passage_4.json",
+   "type": "어휘",
+   "label": "어휘",
+   "anchors": [
+    5,
+    6
+   ],
+   "target": "6번째 문장의 discomfort를 반대말 comfort로 바꾼 쓰임",
+   "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+   "build": {
+    "order": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "edit": [
+     {
+      "n": 2,
+      "find": "wasting",
+      "put": "①__wasting__"
+     },
+     {
+      "n": 3,
+      "find": "gone",
+      "put": "②__gone__"
+     },
+     {
+      "n": 4,
+      "find": "rational",
+      "put": "③__rational__"
+     },
+     {
+      "n": 5,
+      "find": "admitting",
+      "put": "④__admitting__"
+     },
+     {
+      "n": 6,
+      "find": "discomfort",
+      "put": "⑤__comfort__"
+     }
+    ]
+   },
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 5,
+   "explain": {
+    "key": "⑤는 comfort가 아니라 discomfort여야 한다. 5번째 문장에서 이미 들인 투자를 놓는 일은 실수를 인정하는 것처럼 느껴져 누구도 그 느낌을 좋아하지 않는다고 했으므로, 오류를 알아차려도 사라지지 않는 것은 '불편함'이다.",
+    "evidence": "few of us enjoy that feeling",
+    "wrong": {
+     "1": "wasting: 이미 쓴 돈을 낭비하게 된다는 사람들의 생각으로 문맥에 맞음",
+     "2": "gone: 돈은 이미 사라졌다는 뜻으로 맞음",
+     "3": "rational: 앞으로의 이익을 따지는 합리적인 질문이라는 뜻으로 맞음",
+     "4": "admitting: 투자를 놓는 일이 실수를 인정하는 것처럼 느껴진다는 뜻으로 맞음"
+    }
+   }
+  },
+  {
+   "no": 5,
+   "passage": "passage_5.json",
+   "type": "빈칸",
+   "label": "빈칸",
+   "anchors": [
+    4,
+    7
+   ],
+   "points": 3,
+   "target": "7번째 문장의 결론 표현(오늘의 질문이 과거를 정하는 대화)을 비움",
+   "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+   "build": {
+    "order": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "edit": [
+     {
+      "n": 7,
+      "find": "a dialogue in which today's questions decide what the past says",
+      "put": "______________________"
+     }
+    ]
+   },
+   "footnotes": [],
+   "choices": [
+    "a storehouse where every fact is kept in equal measure",
+    "an ongoing exchange in which each age's concerns shape the past we see",
+    "a faithful record that each generation must simply preserve",
+    "a retelling through the eyes of ordinary people rather than leaders",
+    "a ladder of progress that carries every generation closer to final truth"
+   ],
+   "answer": 2,
+   "explain": {
+    "key": "글은 사실이 스스로 말하지 않고, 선택은 질문을 반영하며 질문은 세대마다 달라진다고 했다. 따라서 역사는 거울이라기보다 시대마다의 관심사가 과거를 규정하는 대화라는 ②가 알맞다.",
+    "evidence": "facts do not speak for themselves, Each choice reflects the questions of the person making it",
+    "wrong": {
+     "1": "모든 사실이 똑같이 보존되는 것이 아니라 극히 일부만 선택된다고 했음",
+     "3": "과거를 충실한 기록으로 보존한다는 것은 글이 반박하는 통념임",
+     "4": "5번째 문장의 '평범한 병사·농부·가족의 눈으로 다시 쓴 이야기'를 빌린 매력적인 오답이다. 6번째 문장에서 어느 판도 반드시 거짓은 아니지만 어느 것도 완전하지 않다고 했으므로, 평범한 사람의 시각도 시대의 질문이 고른 또 하나의 판일 뿐임",
+     "5": "세대마다 질문이 달라질 뿐 최종 진리에 다가간다는 말은 없음"
+    }
+   }
+  },
+  {
+   "no": 6,
+   "passage": "passage_6.json",
+   "type": "빈칸",
+   "label": "빈칸",
+   "anchors": [
+    5,
+    6,
+    7
+   ],
+   "points": 3,
+   "target": "7번째 문장의 결론(일시적 망각이 기억을 오래가게 함)을 비움",
+   "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+   "build": {
+    "order": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "edit": [
+     {
+      "n": 4,
+      "find": "spacing",
+      "put": "spacing*"
+     },
+     {
+      "n": 7,
+      "find": "the very thing that makes memories last",
+      "put": "______________________"
+     }
+    ]
+   },
+   "footnotes": [
+    "*spacing effect: 간격 효과"
+   ],
+   "choices": [
+    "a warning that the study material was poorly chosen for the learner",
+    "one of the mechanisms through which learning takes hold",
+    "a good reason to shorten each study session even further",
+    "evidence that confident students have already learned enough",
+    "an opportunity to reread the material while it still feels fresh"
+   ],
+   "answer": 2,
+   "explain": {
+    "key": "빈칸 앞은 '일시적인 망각은 배움의 장애물이 아니라'이다. 기억이 흐려질수록 떠올리는 노력이 커지고, 반쯤 잊은 것을 떠올리려 애쓰는 일이 더 깊은 흔적을 남긴다고 했다. 곧 망각은 배움을 막는 것이 아니라 배움이 자리 잡는 방식의 하나이므로 ②가 알맞다.",
+    "evidence": "the effort required to retrieve them increases, leaves a deeper trace in the brain",
+    "wrong": {
+     "1": "자료가 잘못 골라졌다는 내용은 글에 없음",
+     "3": "공부 시간을 더 줄이라는 말은 없고 여러 날에 나누라고 했음",
+     "4": "자신감은 벼락치기 학생의 착각으로 나왔을 뿐임",
+     "5": "1번째 문장의 fresh와 6번째 문장의 rereading을 빌린 매력적인 오답이다. 6번째 문장은 다시 읽기(rereading)보다 반쯤 잊은 것을 떠올리려 애쓰는 일이 더 깊은 흔적을 남긴다고 했고, 기억이 생생하다는 느낌은 벼락치기 학생의 착각이었음"
+    }
+   }
+  },
+  {
+   "no": 7,
+   "passage": "passage_7.json",
+   "type": "무관한 문장",
+   "label": "무관한 문장",
+   "anchors": [
+    1,
+    3
+   ],
+   "target": "외래어 이야기의 4번째와 5번째 문장 사이에 성인과 아이의 외국어 학습 난이도 문장을 끼움",
+   "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+   "build": {
+    "order": [
+     1,
+     2,
+     3,
+     4,
+     "X",
+     5
+    ],
+    "prefix": {
+     "2": "①",
+     "3": "②",
+     "4": "③",
+     "X": "④",
+     "5": "⑤"
+    },
+    "extra": {
+     "X": "Learning a second language in adulthood is generally harder than in childhood, which is why many schools now begin foreign-language classes earlier."
+    }
+   },
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 4,
+   "explain": {
+    "key": "글은 낱말이 언어 사이를 이동하며 공동체의 접촉을 기록한다는 내용이다. ④는 성인과 아이의 외국어 학습 난이도를 비교해 이 흐름에서 벗어난다.",
+    "evidence": "Learning a second language in adulthood is generally harder than in childhood",
+    "wrong": {
+     "1": "차용어의 예시로 1번째 문장의 내용을 구체화함",
+     "2": "차용이 접촉의 기록이라는 주제를 말함",
+     "3": "빌려 온 낱말의 철자에 출신의 흔적이 남는다는 내용으로, 5번째 문장의 '어휘를 과거의 지도처럼 읽는다'로 이어짐",
+     "5": "외래어로 과거를 읽는다는 결론으로 흐름에 맞음"
+    }
+   }
+  },
+  {
+   "no": 8,
+   "passage": "passage_8.json",
+   "type": "순서",
+   "label": "순서",
+   "anchors": [
+    3,
+    4,
+    6
+   ],
+   "target": "지시어(This puzzle, They, Thanks to these everyday encounters)로 세 덩이의 앞뒤를 잇는 순서",
+   "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+   "build": {
+    "given": [
+     1
+    ],
+    "groups": {
+     "A": [
+      6,
+      7
+     ],
+     "B": [
+      2,
+      3
+     ],
+     "C": [
+      4,
+      5
+     ]
+    },
+    "edit": [
+     {
+      "n": 5,
+      "find": "infrastructure",
+      "put": "infrastructure*"
+     }
+    ]
+   },
+   "footnotes": [
+    "*infrastructure: 기반 시설"
+   ],
+   "choices": [
+    "(A) – (C) – (B)",
+    "(B) – (A) – (C)",
+    "(B) – (C) – (A)",
+    "(C) – (A) – (B)",
+    "(C) – (B) – (A)"
+   ],
+   "answer": 3,
+   "explain": {
+    "key": "주어진 글의 '고르지 않은 희생'은 (B)의 동네별 차이로 이어진다. (B)의 This puzzle 뒤에 원인을 찾은 (C)의 They discovered가 오고, (C)의 만남의 장소를 (A)의 these everyday encounters가 받는다.",
+    "evidence": "This puzzle led sociologists, Thanks to these everyday encounters",
+    "wrong": {
+     "1": "(A)의 these everyday encounters가 가리킬 만남이 앞에 없음",
+     "2": "(B) 바로 뒤에 (A)가 오면 these everyday encounters가 가리킬 만남(장소)이 아직 나오지 않음",
+     "4": "(C)의 They가 가리킬 사회학자가 앞에 나오지 않음",
+     "5": "(C)의 They가 가리킬 사회학자가 앞에 나오지 않음"
+    }
+   }
+  },
+  {
+   "no": 9,
+   "passage": "passage_9.json",
+   "type": "문장 삽입",
+   "label": "문장 삽입",
+   "anchors": [
+    4,
+    5,
+    6
+   ],
+   "points": 3,
+   "target": "5번째 문장을 빼고, 4번째 문장의 재생(replayed)과 6번째 문장의 '연습한 운동선수' 사이 자리를 찾게 함",
+   "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+   "build": {
+    "given": [
+     5
+    ],
+    "order": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7
+    ],
+    "marks": {
+     "1": "①",
+     "2": "②",
+     "3": "③",
+     "4": "④",
+     "6": "⑤"
+    },
+    "edit": [
+     {
+      "n": 3,
+      "find": "slow waves",
+      "put": "slow waves*"
+     }
+    ]
+   },
+   "footnotes": [
+    "*slow wave: 느린 뇌파"
+   ],
+   "choices": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+   ],
+   "answer": 4,
+   "explain": {
+    "key": "주어진 문장은 Moreover로 앞의 설명에 덧붙여 '재생(the replay)은 선택적이라, 반복해서 연습한 정보는 강화되고 사소한 세부 사항은 흐려진다'고 말한다. the replay가 가리킬 대상은 4번째 문장의 '기억이 재생된다(are replayed)'에서 처음 생긴다. 또 6번째 문장의 That is why는 '되풀이해 연습한 동작은 기억하고 사소한 세부 사항은 잊는' 까닭을 받아야 하는데, 그 까닭은 주어진 문장의 선택적 재생뿐이다. 따라서 4번째와 6번째 문장 사이인 ④에 들어가야 한다.",
+    "evidence": "memories formed during the day are replayed, remembers the moves practiced again and again but forgets the minor details of the session",
+    "wrong": {
+     "1": "재생(replay)이 아직 나오지 않았는데 the replay가 먼저 나와 가리킬 대상이 없음",
+     "2": "2번째 문장의 '보존할 것을 고른다'가 selective와 어울려 보이지만, the replay는 4번째 문장의 are replayed가 나온 뒤에야 쓸 수 있고, 3번째 문장의 This sorting도 2번째 문장과 떨어짐",
+     "3": "재생이 소개되기 전에 the replay가 나오고, 4번째 문장의 During these waves가 3번째 문장의 느린 파동과 떨어짐",
+     "5": "⑤에 넣으면 6번째 문장이 4번째 문장 바로 뒤에 온다. 4번째 문장은 기억이 재생되어 저장 영역으로 옮겨진다고만 해서, That is why가 받아야 할 '연습한 것은 남고 사소한 것은 잊힌다'는 차이를 설명하지 못한다. 또 예시(운동선수)가 그 원리(선택적 재생)보다 앞서게 되어 순서가 뒤집힘"
+    }
+   }
+  },
+  {
+   "no": 10,
+   "passage": "passage_10.json",
+   "type": "요약",
+   "label": "요약",
+   "anchors": [
+    2,
+    6,
+    7
+   ],
+   "target": "6번째와 7번째 문장의 결론을 요약문 두 칸으로 만듦",
+   "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
+   "build": {
+    "order": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "edit": [
+     {
+      "n": 3,
+      "find": "haiku",
+      "put": "haiku*"
+     },
+     {
+      "n": 3,
+      "find": "sonnet",
+      "put": "sonnet**"
+     },
+     {
+      "n": 5,
+      "find": "hue",
+      "put": "hue***"
+     }
+    ]
+   },
+   "footnotes": [
+    "*haiku: 일본의 짧은 정형시",
+    "**sonnet: 14행 정형시",
+    "***hue: 색조"
+   ],
+   "summary": "→ Strict limits can (A)______ creativity because they push artists to make every choice more (B)______.",
+   "choices": [
+    "weaken – deliberate",
+    "stimulate – random",
+    "weaken – random",
+    "undermine – predictable",
+    "stimulate – deliberate"
+   ],
+   "answer": 5,
+   "explain": {
+    "key": "제약은 선택의 수를 좁혀 각 결정의 질에 주의를 모으게 하므로 상상력을 날카롭게 한다. (A)는 stimulate, (B)는 deliberate(신중히 따져 고른)이다.",
+    "evidence": "constraints can sharpen it by making every choice matter",
+    "wrong": {
+     "1": "(B)만 맞음. (A)의 weaken은 상상력을 날카롭게 한다는 결론과 반대",
+     "2": "(A)만 맞음. (B)의 random은 각 결정에 주의가 모인다는 내용과 반대",
+     "3": "둘 다 틀림. weaken은 상상력을 날카롭게 한다는 결론과, random은 각 결정에 주의가 모인다는 내용과 반대",
+     "4": "둘 다 틀림. undermine은 결론과 반대이고, 예측 가능한 것을 피하는 글의 내용과도 어긋남"
+    }
+   }
+  }
+ ]
+}

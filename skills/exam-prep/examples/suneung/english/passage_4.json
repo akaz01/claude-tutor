@@ -1,0 +1,445 @@
+{
+ "meta": {
+  "exam": "2028학년도 대비 실전 모의고사 영어",
+  "grade": "고3",
+  "copyright": "직접 지은 글",
+  "canvas_title": "영어 실전 모의고사 1회 (고3 샘플)",
+  "canvas_note": "직접 지은 글 10편",
+  "originals": "originals.json",
+  "source_text": "source.json",
+  "types": [
+   "요지·주제·제목",
+   "세부 내용",
+   "어법",
+   "어휘",
+   "빈칸",
+   "무관한 문장",
+   "순서",
+   "문장 삽입",
+   "요약"
+  ]
+ },
+ "passages": [
+  {
+   "id": "M4",
+   "no": 4,
+   "type": "요지",
+   "score": 2,
+   "title_en": "The Trap of Sunk Costs",
+   "title_ko": "매몰 비용의 함정",
+   "gist": "이미 쓴 돈은 앞으로의 선택을 정해서는 안 되며, 지금부터의 이익만으로 판단해야 한다.",
+   "summary": "이미 표 값을 냈다는 이유로 가는 것은 매몰 비용의 오류이다. 합리적 질문은 지금부터 어느 선택이 이익인가이며, 오류를 알아도 불편함은 남지만 미래 가치로 판단할 수 있다.",
+   "flow": [
+    [
+     "사례",
+     "1~2",
+     "표 값을 냈으니 간다는 생각"
+    ],
+    [
+     "개념",
+     "3~4",
+     "매몰 비용의 오류와 합리적 질문"
+    ],
+    [
+     "결론",
+     "5~6",
+     "과거가 아니라 미래의 가치로 판단"
+    ]
+   ],
+   "sentences": [
+    {
+     "n": 1,
+     "chunks": [
+      [
+       "Imagine",
+       "V"
+      ],
+      [
+       "that you have paid for a ticket to a concert,",
+       "O"
+      ],
+      [
+       "but on the day itself",
+       "M"
+      ],
+      [
+       "you",
+       "S"
+      ],
+      [
+       "feel",
+       "V"
+      ],
+      [
+       "tired",
+       "C"
+      ],
+      [
+       "and the weather turns stormy.",
+       "M"
+      ]
+     ],
+     "lit": "상상해 보라 / 당신이 콘서트 표 값을 이미 냈다고 / 그러나 바로 그날에는 / 당신이 / 느낀다 / 피곤하다고 / 그리고 날씨가 험악해진다고",
+     "ko": "당신이 콘서트 표 값을 이미 냈는데, 정작 그날에는 피곤하고 날씨까지 험악해진다고 상상해 보라.",
+     "grammar": [
+      "have paid for: 현재완료 have + p.p. (has ×)",
+      "turns stormy: turn + 형용사는 ~해지다"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "현재완료",
+      "q": "Imagine that you ( have / has ) paid for a ticket to a concert, but on the day itself you feel tired and the weather turns stormy.",
+      "a": "have"
+     }
+    },
+    {
+     "n": 2,
+     "chunks": [
+      [
+       "Many people",
+       "S"
+      ],
+      [
+       "go",
+       "V"
+      ],
+      [
+       "anyway,",
+       "M"
+      ],
+      [
+       "reasoning",
+       "M"
+      ],
+      [
+       "that they would otherwise be wasting the money they have already spent.",
+       "O"
+      ]
+     ],
+     "lit": "많은 사람들은 / 간다 / 어쨌든 / 이렇게 생각하며 / 그렇지 않으면 이미 쓴 돈을 낭비하는 셈이 된다고",
+     "ko": "많은 사람들은 그렇지 않으면 이미 쓴 돈을 낭비하게 된다고 생각하며 어쨌든 간다.",
+     "grammar": [
+      "reasoning that ~: 동시 상황을 나타내는 분사구문 (reasoned ×)",
+      "the money they have already spent: 목적격 관계대명사가 생략된 절이 money를 꾸밈"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "어휘"
+     ],
+     "check": {
+      "ask": "분사구문",
+      "q": "Many people go anyway, ( reasoning / reasoned ) that they would otherwise be wasting the money they have already spent.",
+      "a": "reasoning"
+     }
+    },
+    {
+     "n": 3,
+     "chunks": [
+      [
+       "Economists",
+       "S"
+      ],
+      [
+       "call",
+       "V"
+      ],
+      [
+       "this reasoning",
+       "O"
+      ],
+      [
+       "the sunk-cost fallacy,",
+       "C"
+      ],
+      [
+       "because the money is gone",
+       "M"
+      ],
+      [
+       "whether or not you attend.",
+       "M"
+      ]
+     ],
+     "lit": "경제학자들은 / 부른다 / 이런 추론을 / 매몰 비용의 오류라고 / 돈은 사라졌기 때문에 / 당신이 참석하든 말든",
+     "ko": "경제학자들은 이런 추론을 매몰 비용의 오류라고 부르는데, 참석하든 하지 않든 그 돈은 이미 사라졌기 때문이다.",
+     "grammar": [
+      "the sunk-cost fallacy: call + 목적어 + 목적격보어, 보어 앞에 as를 쓰지 않는다 (as the sunk-cost fallacy ×)",
+      "whether or not: ~이든 아니든"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "어휘"
+     ],
+     "check": {
+      "ask": "5형식 동사",
+      "q": "Economists call this reasoning ( the sunk-cost fallacy / as the sunk-cost fallacy ), because the money is gone whether or not you attend.",
+      "a": "the sunk-cost fallacy"
+     }
+    },
+    {
+     "n": 4,
+     "chunks": [
+      [
+       "The only rational question",
+       "S"
+      ],
+      [
+       "is",
+       "V"
+      ],
+      [
+       "which choice will bring more benefit",
+       "C"
+      ],
+      [
+       "from now on.",
+       "M"
+      ]
+     ],
+     "lit": "유일하게 합리적인 질문은 / ~이다 / 어느 선택이 더 많은 이익을 가져올 것인가 / 지금부터",
+     "ko": "유일하게 합리적인 질문은 지금부터 어느 선택이 더 많은 이익을 가져올 것인가이다.",
+     "grammar": [
+      "which choice will bring ~: 의문사 which가 이끄는 명사절은 평서문 어순 (which will choice bring ×)",
+      "more benefit: 비교급 more + 명사"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "어휘"
+     ],
+     "check": {
+      "ask": "간접의문문",
+      "q": "The only rational question is ( which choice will bring / which will choice bring ) more benefit from now on.",
+      "a": "which choice will bring"
+     }
+    },
+    {
+     "n": 5,
+     "chunks": [
+      [
+       "Yet",
+       "M"
+      ],
+      [
+       "letting go of a past investment",
+       "S"
+      ],
+      [
+       "feels like",
+       "V"
+      ],
+      [
+       "admitting a mistake,",
+       "C"
+      ],
+      [
+       "and few of us",
+       "S"
+      ],
+      [
+       "enjoy",
+       "V"
+      ],
+      [
+       "that feeling.",
+       "O"
+      ]
+     ],
+     "lit": "그러나 / 과거의 투자를 놓아 주는 것은 / ~처럼 느껴진다 / 실수를 인정하는 것처럼 / 그리고 우리 중 거의 누구도 / 즐기지 않는다 / 그런 느낌을",
+     "ko": "그러나 과거의 투자를 놓아 주는 것은 실수를 인정하는 것처럼 느껴지고, 우리 중 그런 느낌을 즐기는 사람은 거의 없다.",
+     "grammar": [
+      "letting go ~ feels: 동명사구 주어는 단수 취급 (feel ×)",
+      "few of us enjoy: few는 거의 없다는 부정적 의미"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "어휘"
+     ],
+     "check": {
+      "ask": "동명사 주어",
+      "q": "Yet letting go of a past investment ( feels / feel ) like admitting a mistake, and few of us enjoy that feeling.",
+      "a": "feels"
+     }
+    },
+    {
+     "n": 6,
+     "chunks": [
+      [
+       "Recognizing the fallacy",
+       "S"
+      ],
+      [
+       "does not make",
+       "V"
+      ],
+      [
+       "the discomfort",
+       "O"
+      ],
+      [
+       "disappear,",
+       "C"
+      ],
+      [
+       "but it",
+       "S"
+      ],
+      [
+       "does allow",
+       "V"
+      ],
+      [
+       "us",
+       "O"
+      ],
+      [
+       "to judge the present situation by its future value",
+       "C"
+      ],
+      [
+       "rather than by its past cost.",
+       "M"
+      ]
+     ],
+     "lit": "그 오류를 인식하는 것이 / ~하게 하지는 않는다 / 불편함이 / 사라지게 / 그러나 그것은 / 분명히 허용한다 / 우리가 / 현재 상황을 미래 가치로 판단하도록 / 과거 비용으로가 아니라",
+     "ko": "그 오류를 인식한다고 해서 불편함이 사라지는 것은 아니지만, 과거의 비용이 아니라 미래의 가치로 현재 상황을 판단할 수 있게 해 준다.",
+     "grammar": [
+      "make the discomfort disappear: 사역동사 make + 목적어 + 동사원형 (to disappear ×)",
+      "allow us to judge: allow + 목적어 + to부정사"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "어휘",
+      "주제문"
+     ],
+     "check": {
+      "ask": "사역동사",
+      "q": "Recognizing the fallacy does not make the discomfort ( disappear / to disappear ), but it does allow us to judge the present situation by its future value rather than by its past cost.",
+      "a": "disappear"
+     }
+    }
+   ],
+   "question": {
+    "ask": "다음 글의 요지로 가장 적절한 것은?",
+    "answer": "①",
+    "basis": "3~4번째 문장이 오류와 합리적 질문을, 6번째 문장이 결론을 말한다.",
+    "choices": [
+     [
+      "Money that has already been spent should not decide what we do next.",
+      true,
+      "2~6번째 문장의 내용이다."
+     ],
+     [
+      "Buying tickets in advance is always a wise financial habit.",
+      false,
+      "글에 없다."
+     ],
+     [
+      "People who feel tired should avoid attending concerts.",
+      false,
+      "예시일 뿐이다."
+     ],
+     [
+      "Economists agree that spending decisions are mostly emotional.",
+      false,
+      "글에 없다."
+     ],
+     [
+      "Past mistakes are easy to forget once they are recognized.",
+      false,
+      "불편함은 남는다고 했다."
+     ]
+    ],
+    "choices_ko": [
+     "이미 쓴 돈이 앞으로의 선택을 정해서는 안 된다.",
+     "표를 미리 사는 것은 늘 현명한 재정 습관이다.",
+     "피곤한 사람은 콘서트에 가지 말아야 한다.",
+     "경제학자들은 지출 결정이 대개 감정적이라는 데 동의한다.",
+     "과거의 실수는 인식하면 쉽게 잊힌다."
+    ]
+   },
+   "types": [
+    "요지·주제·제목",
+    "어법",
+    "세부 내용"
+   ],
+   "vocab": [
+    [
+     "fallacy",
+     "오류"
+    ],
+    [
+     "sunk cost",
+     "매몰 비용"
+    ],
+    [
+     "rational",
+     "합리적인"
+    ],
+    [
+     "benefit",
+     "이익"
+    ],
+    [
+     "investment",
+     "투자"
+    ],
+    [
+     "discomfort",
+     "불편함"
+    ]
+   ],
+   "recap": {
+    "keywords": [
+     [
+      "매몰 비용",
+      "sunk cost"
+     ],
+     [
+      "합리적 질문",
+      "rational question"
+     ],
+     [
+      "미래 가치",
+      "future value"
+     ]
+    ],
+    "quote": 4,
+    "bullets": [
+     "표 값을 냈다는 이유로 가는 것은 오류이다.",
+     "합리적 질문은 지금부터의 이익이다.",
+     "과거 비용이 아니라 미래 가치로 판단한다."
+    ],
+    "map": {
+     "center": "매몰 비용",
+     "branches": [
+      [
+       "왜 오류인가?",
+       [
+        "돈은 이미 사라졌다"
+       ]
+      ],
+      [
+       "무엇으로 판단하나?",
+       [
+        "미래의 가치"
+       ]
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

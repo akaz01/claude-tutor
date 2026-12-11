@@ -1,0 +1,52 @@
+{
+ "1": {
+  "type": "빈칸",
+  "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것은?",
+  "text": "We usually picture science as the work of trained specialists in laboratories and universities. Yet some of the most valuable records in ecology and astronomy have been collected by people with no formal training. Every winter, for example, tens of thousands of volunteers across North America count the birds that visit their neighborhoods and report the numbers to researchers. Any single report may be unreliable, since an amateur can easily misidentify a species or overlook a rare one. When millions of such reports are combined, however, individual errors tend to cancel out, revealing patterns that no professional team could have detected, such as the gradual northward shift of many species' winter ranges. After all, experts cannot be in enough places at enough times to keep watch over an entire continent. Ordinary observers, therefore, are not mere helpers but genuine partners who extend the reach of science far beyond what specialists could achieve alone."
+ },
+ "2": {
+  "type": "제목",
+  "stem": "다음 글의 제목으로 가장 적절한 것은?",
+  "text": "Each year, a growing tree adds a new layer of wood beneath its bark, and the layers appear as rings when the trunk is cut. In a wet year with plentiful water, the ring is usually wide, whereas in a dry year it is narrow. Because every tree in a region experiences the same weather, their ring patterns tend to match one another. Scientists exploit this fact by comparing a living tree with older timber found in buildings and bogs, and by overlapping the patterns they share. In this way, a single chain of rings can be extended back thousands of years, far beyond the age of any living tree. The result is a calendar that dates ancient wooden structures to the exact year and that also records past droughts."
+ },
+ "3": {
+  "type": "주제",
+  "stem": "다음 글의 주제로 가장 적절한 것은?",
+  "text": "Slime molds, single-celled organisms with no brain or nervous system, can nonetheless find the shortest path through a maze. When researchers place food at the maze's exits, the organism first spreads through every corridor. As time passes, however, the tubes that fail to carry nutrients efficiently are gradually abandoned, while those that carry more are reinforced. What remains is a single thick tube connecting the food sources by the shortest route. Engineers who study this behavior have noticed that the organism never calculates anything in the way a computer does. Instead, the entire network adjusts itself through simple local feedback: the more fluid flows through a tube, the wider it grows. This suggests that intelligent solutions need not come from a central controller but can emerge from countless small responses that are constantly corrected by their results."
+ },
+ "4": {
+  "type": "요지",
+  "stem": "다음 글의 요지로 가장 적절한 것은?",
+  "text": "Imagine that you have paid for a ticket to a concert, but on the day itself you feel tired and the weather turns stormy. Many people go anyway, reasoning that they would otherwise be wasting the money they have already spent. Economists call this reasoning the sunk-cost fallacy, because the money is gone whether or not you attend. The only rational question is which choice will bring more benefit from now on. Yet letting go of a past investment feels like admitting a mistake, and few of us enjoy that feeling. Recognizing the fallacy does not make the discomfort disappear, but it does allow us to judge the present situation by its future value rather than by its past cost."
+ },
+ "5": {
+  "type": "요지",
+  "stem": "다음 글의 요지로 가장 적절한 것은?",
+  "text": "We often imagine that the past is a fixed collection of facts waiting to be discovered, like fossils buried beneath the ground. Historians, however, know that facts do not speak for themselves. Out of the countless events that occurred on any single day, only a tiny fraction survives in records, and an even smaller portion is chosen to appear in a book. Each choice reflects the questions of the person making it, and those questions change from one generation to the next. A war once told as a story of heroic leaders may later be retold through the eyes of ordinary soldiers, farmers, and families who lived through it. Neither version is necessarily false, yet neither is complete. In this sense, history is less a mirror of the past than a dialogue in which today's questions decide what the past says."
+ },
+ "6": {
+  "type": "제목",
+  "stem": "다음 글의 제목으로 가장 적절한 것은?",
+  "text": "Students who cram the night before an exam often feel confident, because the material is still fresh in their minds. A few weeks later, however, most of what they studied has vanished. In contrast, learners who spread the same hours over several days remember far more for far longer. This advantage, known as the spacing effect, puzzles many people, since it seems to reward doing less at one time. The explanation lies in what happens between study sessions: as memories begin to fade, the effort required to retrieve them increases. Struggling to recall a half-forgotten fact, rather than rereading it, leaves a deeper trace in the brain. In other words, the temporary forgetting between sessions is not an obstacle to learning but the very thing that makes memories last."
+ },
+ "7": {
+  "type": "주제",
+  "stem": "다음 글의 주제로 가장 적절한 것은?",
+  "text": "Languages rarely develop in isolation, and one of the clearest signs of this is the way that words travel from one tongue to another. English, for example, has borrowed piano from Italian, kindergarten from German, and tsunami from Japanese, usually along with the objects or ideas that those words describe. Such borrowing is not a sign of weakness but a record of contact, because a loanword marks the moment when two communities first traded goods, beliefs, or technologies. Even after a borrowed word is fully absorbed, its spelling often keeps traces of where it came from. A linguist can therefore read a vocabulary like a map of the past, tracing each foreign word back to the encounter that brought it in."
+ },
+ "8": {
+  "type": "제목",
+  "stem": "다음 글의 제목으로 가장 적절한 것은?",
+  "text": "In July 1995, a deadly heat wave struck Chicago, but its victims were not spread evenly across the city. Some poor neighborhoods lost very few residents, while others with nearly identical incomes and housing suffered terribly. This puzzle led sociologists to look beyond the usual explanations of money and air conditioning. They discovered that the safer areas had lively sidewalks, small shops, and public libraries where residents regularly met and talked. Such places, the researchers argued, form a kind of social infrastructure that is as important as roads or power lines in a crisis. Thanks to these everyday encounters, neighbors knew who lived alone, who was ill, and who might need help. When the temperature rose, they simply knocked on those doors and checked, long before any official service arrived."
+ },
+ "9": {
+  "type": "요지",
+  "stem": "다음 글의 요지로 가장 적절한 것은?",
+  "text": "Most people think of sleep as a time when the brain simply switches off to rest. In fact, the sleeping brain is busy sorting the day's experiences, deciding which ones deserve to be kept. This sorting appears to take place mainly during deep sleep, when slow waves sweep across the brain at regular intervals. During these waves, memories formed during the day are replayed and gradually transferred to more stable storage areas. Moreover, the replay is selective: emotionally important or repeatedly practiced information is strengthened, while trivial details fade away. That is why an athlete who sleeps after training remembers the moves practiced again and again but forgets the minor details of the session. Sleep, then, plays an active role in shaping what we learn."
+ },
+ "10": {
+  "type": "주제",
+  "stem": "다음 글의 주제로 가장 적절한 것은?",
+  "text": "Beginners often assume that creative freedom means having no rules at all. Yet many celebrated works of art were born from strict limits. The traditional haiku allows only seventeen syllables, and the sonnet demands fourteen lines with a fixed pattern of rhyme. Poets who work within these forms cannot rely on easy phrases; they must search for the one word that carries the most meaning in the smallest space. A similar process occurs in painting, where an artist who is given only three colors is forced to notice how a single hue changes when placed beside another. Limits narrow the number of available choices, and this narrowing directs attention to the quality of each decision. Rather than blocking imagination, then, constraints can sharpen it by making every choice matter."
+ }
+}

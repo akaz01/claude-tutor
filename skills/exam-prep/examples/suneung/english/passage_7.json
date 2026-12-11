@@ -1,0 +1,377 @@
+{
+ "meta": {
+  "exam": "2028학년도 대비 실전 모의고사 영어",
+  "grade": "고3",
+  "copyright": "직접 지은 글",
+  "canvas_title": "영어 실전 모의고사 1회 (고3 샘플)",
+  "canvas_note": "직접 지은 글 10편",
+  "originals": "originals.json",
+  "source_text": "source.json",
+  "types": [
+   "요지·주제·제목",
+   "세부 내용",
+   "어법",
+   "어휘",
+   "빈칸",
+   "무관한 문장",
+   "순서",
+   "문장 삽입",
+   "요약"
+  ]
+ },
+ "passages": [
+  {
+   "id": "M7",
+   "no": 7,
+   "type": "주제",
+   "score": 2,
+   "title_en": "Words on the Move",
+   "title_ko": "떠도는 낱말들",
+   "gist": "외래어는 약함의 징표가 아니라 공동체 사이의 접촉을 기록하는 흔적이다.",
+   "summary": "언어는 서로 낱말을 주고받는다. 영어도 여러 언어에서 낱말을 들여왔으며, 외래어는 두 공동체가 만난 순간을 표시한다. 그래서 언어학자는 어휘를 과거의 지도처럼 읽을 수 있다.",
+   "flow": [
+    [
+     "도입",
+     "1",
+     "낱말은 언어 사이를 이동한다"
+    ],
+    [
+     "예시",
+     "2",
+     "영어가 빌려 온 낱말들"
+    ],
+    [
+     "의미",
+     "3~5",
+     "외래어는 접촉의 기록이다"
+    ]
+   ],
+   "sentences": [
+    {
+     "n": 1,
+     "chunks": [
+      [
+       "Languages",
+       "S"
+      ],
+      [
+       "rarely develop",
+       "V"
+      ],
+      [
+       "in isolation,",
+       "M"
+      ],
+      [
+       "and one of the clearest signs of this",
+       "S"
+      ],
+      [
+       "is",
+       "V"
+      ],
+      [
+       "the way that words travel from one tongue to another.",
+       "C"
+      ]
+     ],
+     "lit": "언어는 / 좀처럼 발달하지 않는다 / 고립된 채로 / 그리고 이것의 가장 분명한 징후 중 하나는 / ~이다 / 낱말이 한 언어에서 다른 언어로 건너가는 방식",
+     "ko": "언어는 좀처럼 고립된 채로 발달하지 않으며, 이를 보여 주는 가장 분명한 징후 중 하나는 낱말이 한 언어에서 다른 언어로 건너가는 방식이다.",
+     "grammar": [
+      "one of the clearest signs: one of the + 최상급 + 복수 명사 (sign ×)",
+      "the way that words travel: the way 뒤 관계절"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "주제문"
+     ],
+     "check": {
+      "ask": "최상급 표현",
+      "q": "Languages rarely develop in isolation, and one of the clearest ( signs / sign ) of this is the way that words travel from one tongue to another.",
+      "a": "signs"
+     }
+    },
+    {
+     "n": 2,
+     "chunks": [
+      [
+       "English,",
+       "S"
+      ],
+      [
+       "for example,",
+       "M"
+      ],
+      [
+       "has borrowed",
+       "V"
+      ],
+      [
+       "piano from Italian, kindergarten from German, and tsunami from Japanese,",
+       "O"
+      ],
+      [
+       "usually along with the objects or ideas that those words describe.",
+       "M"
+      ]
+     ],
+     "lit": "영어는 / 예를 들어 / 빌려 왔다 / 이탈리아어에서 피아노를, 독일어에서 유치원을, 일본어에서 쓰나미를 / 대개 그 낱말이 설명하는 사물이나 생각과 함께",
+     "ko": "예를 들어 영어는 이탈리아어에서 피아노를, 독일어에서 유치원을, 일본어에서 쓰나미를 빌려 왔는데, 대개 그 낱말이 가리키는 사물이나 생각과 함께 들여왔다.",
+     "grammar": [
+      "has borrowed: 현재완료 has + p.p. (have borrowed ×)",
+      "the objects or ideas that those words describe: 목적격 관계대명사 that절"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "현재완료",
+      "q": "English, for example, ( has borrowed / have borrowed ) piano from Italian, kindergarten from German, and tsunami from Japanese, usually along with the objects or ideas that those words describe.",
+      "a": "has borrowed"
+     }
+    },
+    {
+     "n": 3,
+     "chunks": [
+      [
+       "Such borrowing",
+       "S"
+      ],
+      [
+       "is not",
+       "V"
+      ],
+      [
+       "a sign of weakness",
+       "C"
+      ],
+      [
+       "but a record of contact,",
+       "C"
+      ],
+      [
+       "because a loanword marks the moment",
+       "M"
+      ],
+      [
+       "when two communities first traded goods, beliefs, or technologies.",
+       "M"
+      ]
+     ],
+     "lit": "이런 차용은 / 아니다 / 약함의 징표가 / 오히려 접촉의 기록이다 / 외래어가 그 순간을 표시하기 때문에 / 두 공동체가 처음으로 물건, 믿음, 기술을 교환한",
+     "ko": "이런 차용은 약함의 징표가 아니라 접촉의 기록인데, 외래어는 두 공동체가 처음으로 물건과 믿음, 기술을 교환한 순간을 표시하기 때문이다.",
+     "grammar": [
+      "the moment when ~: 시간 선행사 뒤 관계부사 when (which ×)",
+      "not A but B: A가 아니라 B"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "지칭"
+     ],
+     "check": {
+      "ask": "관계부사",
+      "q": "Such borrowing is not a sign of weakness but a record of contact, because a loanword marks the moment ( when / which ) two communities first traded goods, beliefs, or technologies.",
+      "a": "when"
+     }
+    },
+    {
+     "n": 4,
+     "chunks": [
+      [
+       "Even after a borrowed word is fully absorbed,",
+       "M"
+      ],
+      [
+       "its spelling",
+       "S"
+      ],
+      [
+       "often keeps",
+       "V"
+      ],
+      [
+       "traces of where it came from.",
+       "O"
+      ]
+     ],
+     "lit": "빌려 온 낱말이 완전히 흡수된 뒤에도 / 그 철자는 / 흔히 간직한다 / 그것이 어디에서 왔는지의 흔적을",
+     "ko": "빌려 온 낱말이 완전히 흡수된 뒤에도, 그 철자에는 흔히 그 낱말이 어디에서 왔는지의 흔적이 남아 있다.",
+     "grammar": [
+      "a borrowed word: 과거분사 borrowed가 word를 꾸밈 (borrowing ×)",
+      "where it came from: 전치사 of의 목적어로 쓰인 간접의문문(의문사 + 주어 + 동사)",
+      "is fully absorbed: 낱말은 흡수되는 대상이므로 수동태"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "분사의 꾸밈",
+      "q": "Even after a ( borrowed / borrowing ) word is fully absorbed, its spelling often keeps traces of where it came from.",
+      "a": "borrowed"
+     }
+    },
+    {
+     "n": 5,
+     "chunks": [
+      [
+       "A linguist",
+       "S"
+      ],
+      [
+       "can therefore read",
+       "V"
+      ],
+      [
+       "a vocabulary",
+       "O"
+      ],
+      [
+       "like a map of the past,",
+       "M"
+      ],
+      [
+       "tracing each foreign word back",
+       "M"
+      ],
+      [
+       "to the encounter that brought it in.",
+       "M"
+      ]
+     ],
+     "lit": "언어학자는 / 그러므로 읽을 수 있다 / 어휘를 / 과거의 지도처럼 / 각각의 외래어를 거슬러 추적하며 / 그것을 들여온 만남까지",
+     "ko": "그러므로 언어학자는 각각의 외래어를 그것을 들여온 만남까지 거슬러 추적하며 어휘를 과거의 지도처럼 읽을 수 있다.",
+     "grammar": [
+      "can therefore read: 조동사 can 뒤에는 동사원형 (reads ×)",
+      "tracing ~: 동시동작을 나타내는 분사구문"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "주제문"
+     ],
+     "check": {
+      "ask": "조동사 뒤 동사",
+      "q": "A linguist can therefore ( read / reads ) a vocabulary like a map of the past, tracing each foreign word back to the encounter that brought it in.",
+      "a": "read"
+     }
+    }
+   ],
+   "question": {
+    "ask": "다음 글의 주제로 가장 적절한 것은?",
+    "answer": "③",
+    "basis": "3번째와 5번째 문장이 외래어를 접촉의 기록으로 본다.",
+    "choices": [
+     [
+      "why some words disappear from a language entirely",
+      false,
+      "글에 없다."
+     ],
+     [
+      "the decline of spelling rules in modern English",
+      false,
+      "나오지 않는다."
+     ],
+     [
+      "borrowed words as traces of contact between peoples",
+      true,
+      "글 전체의 내용이다."
+     ],
+     [
+      "methods for inventing completely new words",
+      false,
+      "나오지 않는다."
+     ],
+     [
+      "the dominance of English over other languages",
+      false,
+      "다루지 않는다."
+     ]
+    ],
+    "choices_ko": [
+     "어떤 낱말이 언어에서 완전히 사라지는 이유",
+     "현대 영어에서 철자 규칙이 쇠퇴하는 일",
+     "민족 사이 접촉의 흔적으로서의 외래어",
+     "완전히 새로운 낱말을 만드는 방법",
+     "영어가 다른 언어보다 우세한 현실"
+    ]
+   },
+   "types": [
+    "요지·주제·제목",
+    "어법",
+    "세부 내용"
+   ],
+   "vocab": [
+    [
+     "isolation",
+     "고립"
+    ],
+    [
+     "borrow",
+     "빌리다"
+    ],
+    [
+     "loanword",
+     "외래어"
+    ],
+    [
+     "community",
+     "공동체"
+    ],
+    [
+     "absorb",
+     "흡수하다"
+    ],
+    [
+     "linguist",
+     "언어학자"
+    ]
+   ],
+   "recap": {
+    "keywords": [
+     [
+      "외래어",
+      "loanword"
+     ],
+     [
+      "접촉",
+      "contact"
+     ],
+     [
+      "어휘의 지도",
+      "map of the past"
+     ]
+    ],
+    "quote": 3,
+    "bullets": [
+     "언어는 고립되어 발달하지 않는다.",
+     "영어는 여러 언어의 낱말을 빌려 왔다.",
+     "외래어는 접촉의 기록이다."
+    ],
+    "map": {
+     "center": "외래어",
+     "branches": [
+      [
+       "무엇을 보여 주나?",
+       [
+        "공동체의 접촉"
+       ]
+      ],
+      [
+       "누가 읽나?",
+       [
+        "언어학자"
+       ]
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

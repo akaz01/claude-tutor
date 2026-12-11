@@ -1,0 +1,428 @@
+{
+ "meta": {
+  "exam": "2028학년도 대비 실전 모의고사 영어",
+  "grade": "고3",
+  "copyright": "직접 지은 글",
+  "canvas_title": "영어 실전 모의고사 1회 (고3 샘플)",
+  "canvas_note": "직접 지은 글 10편",
+  "originals": "originals.json",
+  "source_text": "source.json",
+  "types": [
+   "요지·주제·제목",
+   "세부 내용",
+   "어법",
+   "어휘",
+   "빈칸",
+   "무관한 문장",
+   "순서",
+   "문장 삽입",
+   "요약"
+  ]
+ },
+ "passages": [
+  {
+   "id": "M2",
+   "no": 2,
+   "type": "제목",
+   "score": 2,
+   "title_en": "Reading the Rings",
+   "title_ko": "나이테 읽기",
+   "gist": "나이테는 날씨를 기록하며, 겹쳐 비교하면 고대 목재의 연대까지 정확히 알려 준다.",
+   "summary": "나무는 해마다 나이테를 하나씩 더하고, 비가 많은 해에는 넓고 가문 해에는 좁다. 같은 지역 나무의 무늬가 일치하므로 오래된 목재와 겹쳐 비교해 수천 년 전까지 연대표를 이을 수 있다.",
+   "flow": [
+    [
+     "원리",
+     "1~3",
+     "나이테는 날씨를 따라 달라진다"
+    ],
+    [
+     "방법",
+     "4~5",
+     "무늬를 겹쳐 연대표를 늘린다"
+    ],
+    [
+     "결과",
+     "6",
+     "정확한 연대와 가뭄 기록"
+    ]
+   ],
+   "sentences": [
+    {
+     "n": 1,
+     "chunks": [
+      [
+       "Each year,",
+       "M"
+      ],
+      [
+       "a growing tree",
+       "S"
+      ],
+      [
+       "adds",
+       "V"
+      ],
+      [
+       "a new layer of wood beneath its bark,",
+       "O"
+      ],
+      [
+       "and the layers",
+       "S"
+      ],
+      [
+       "appear",
+       "V"
+      ],
+      [
+       "as rings when the trunk is cut.",
+       "M"
+      ]
+     ],
+     "lit": "해마다 / 자라는 나무는 / 더한다 / 껍질 아래에 새로운 목재 층을 / 그리고 그 층들은 / 나타난다 / 줄기를 자르면 나이테로",
+     "ko": "해마다 자라는 나무는 껍질 아래에 새로운 목재 층을 더하고, 줄기를 자르면 그 층들이 나이테로 나타난다.",
+     "grammar": [
+      "Each year: each 뒤에는 단수 명사 (years ×)",
+      "when the trunk is cut: 시간 부사절 안의 수동태"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "each 뒤 명사",
+      "q": "Each ( year / years ), a growing tree adds a new layer of wood beneath its bark, and the layers appear as rings when the trunk is cut.",
+      "a": "year"
+     }
+    },
+    {
+     "n": 2,
+     "chunks": [
+      [
+       "In a wet year with plentiful water,",
+       "M"
+      ],
+      [
+       "the ring",
+       "S"
+      ],
+      [
+       "is",
+       "V"
+      ],
+      [
+       "usually wide,",
+       "C"
+      ],
+      [
+       "whereas in a dry year",
+       "M"
+      ],
+      [
+       "it",
+       "S"
+      ],
+      [
+       "is",
+       "V"
+      ],
+      [
+       "narrow.",
+       "C"
+      ]
+     ],
+     "lit": "물이 풍부한 습한 해에는 / 나이테가 / ~이다 / 대개 넓고 / 반면 건조한 해에는 / 그것이 / ~이다 / 좁다",
+     "ko": "물이 풍부한 습한 해에는 나이테가 대개 넓은 반면, 건조한 해에는 좁다.",
+     "grammar": [
+      "whereas: 대조를 나타내는 접속사 (because ×)",
+      "plentiful water: water는 셀 수 없는 명사"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "세부 내용"
+     ],
+     "check": {
+      "ask": "대조 접속사",
+      "q": "In a wet year with plentiful water, the ring is usually wide, ( whereas / because ) in a dry year it is narrow.",
+      "a": "whereas"
+     }
+    },
+    {
+     "n": 3,
+     "chunks": [
+      [
+       "Because every tree in a region experiences the same weather,",
+       "M"
+      ],
+      [
+       "their ring patterns",
+       "S"
+      ],
+      [
+       "tend to match",
+       "V"
+      ],
+      [
+       "one another.",
+       "O"
+      ]
+     ],
+     "lit": "한 지역의 모든 나무가 같은 날씨를 겪기 때문에 / 그들의 나이테 무늬는 / 일치하는 경향이 있다 / 서로",
+     "ko": "한 지역의 모든 나무가 같은 날씨를 겪기 때문에, 그 나무들의 나이테 무늬는 서로 일치하는 경향이 있다.",
+     "grammar": [
+      "every tree ~ experiences: every 뒤에는 단수 명사와 단수 동사 (experience ×)",
+      "tend to match: tend + to부정사"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "세부 내용"
+     ],
+     "check": {
+      "ask": "수의 일치",
+      "q": "Because every tree in a region ( experiences / experience ) the same weather, their ring patterns tend to match one another.",
+      "a": "experiences"
+     }
+    },
+    {
+     "n": 4,
+     "chunks": [
+      [
+       "Scientists",
+       "S"
+      ],
+      [
+       "exploit",
+       "V"
+      ],
+      [
+       "this fact",
+       "O"
+      ],
+      [
+       "by comparing a living tree with older timber found in buildings and bogs,",
+       "M"
+      ],
+      [
+       "and by overlapping the patterns they share.",
+       "M"
+      ]
+     ],
+     "lit": "과학자들은 / 이용한다 / 이 사실을 / 살아 있는 나무를 건물과 늪에서 발견된 더 오래된 목재와 비교함으로써 / 그리고 둘이 공유하는 무늬를 겹쳐 봄으로써",
+     "ko": "과학자들은 살아 있는 나무를 건물과 늪에서 발견된 더 오래된 목재와 비교하고 둘이 공유하는 무늬를 겹쳐 봄으로써 이 사실을 이용한다.",
+     "grammar": [
+      "by comparing ~: 전치사 by 뒤에는 동명사 (compare ×)",
+      "timber found in ~: 과거분사구가 timber를 꾸밈"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "세부 내용"
+     ],
+     "check": {
+      "ask": "전치사 뒤 동명사",
+      "q": "Scientists exploit this fact by ( comparing / compare ) a living tree with older timber found in buildings and bogs, and by overlapping the patterns they share.",
+      "a": "comparing"
+     }
+    },
+    {
+     "n": 5,
+     "chunks": [
+      [
+       "In this way,",
+       "M"
+      ],
+      [
+       "a single chain of rings",
+       "S"
+      ],
+      [
+       "can be extended",
+       "V"
+      ],
+      [
+       "back thousands of years,",
+       "M"
+      ],
+      [
+       "far beyond the age of any living tree.",
+       "M"
+      ]
+     ],
+     "lit": "이런 방식으로 / 하나의 나이테 연쇄는 / 연장될 수 있다 / 수천 년 전까지 / 살아 있는 어떤 나무의 나이도 훨씬 넘어",
+     "ko": "이런 방식으로 하나의 나이테 연쇄는 살아 있는 어떤 나무의 나이보다도 훨씬 앞선 수천 년 전까지 연장될 수 있다.",
+     "grammar": [
+      "can be extended: 조동사 + be + 과거분사의 수동 (extend ×)",
+      "a single chain: single 뒤에는 단수 명사"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "세부 내용"
+     ],
+     "check": {
+      "ask": "수동태",
+      "q": "In this way, a single chain of rings can be ( extended / extend ) back thousands of years, far beyond the age of any living tree.",
+      "a": "extended"
+     }
+    },
+    {
+     "n": 6,
+     "chunks": [
+      [
+       "The result",
+       "S"
+      ],
+      [
+       "is",
+       "V"
+      ],
+      [
+       "a calendar",
+       "C"
+      ],
+      [
+       "that dates ancient wooden structures to the exact year",
+       "M"
+      ],
+      [
+       "and that also records past droughts.",
+       "M"
+      ]
+     ],
+     "lit": "그 결과는 / ~이다 / 달력 / 고대 목조 구조물의 연대를 정확한 해까지 알려 주는 / 그리고 과거의 가뭄도 기록하는",
+     "ko": "그 결과는 고대 목조 구조물의 연대를 정확한 해까지 알려 주고 과거의 가뭄도 기록하는 달력이다.",
+     "grammar": [
+      "a calendar that dates ~: 선행사 calendar가 단수이므로 dates (date ×)",
+      "droughts: 가뭄"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "세부 내용"
+     ],
+     "check": {
+      "ask": "수의 일치",
+      "q": "The result is a calendar that ( dates / date ) ancient wooden structures to the exact year and that also records past droughts.",
+      "a": "dates"
+     }
+    }
+   ],
+   "question": {
+    "ask": "다음 글의 제목으로 가장 적절한 것은?",
+    "answer": "②",
+    "basis": "1~3번째 문장이 원리를, 4~6번째 문장이 활용을 말한다.",
+    "choices": [
+     [
+      "How Trees Grow Taller in Wet Climates",
+      false,
+      "키는 다루지 않는다."
+     ],
+     [
+      "Rings That Record Weather and Date Ancient Wood",
+      true,
+      "글 전체의 내용이다."
+     ],
+     [
+      "The Hidden Dangers of Cutting Old Trees",
+      false,
+      "벌목의 위험은 없다."
+     ],
+     [
+      "Why Buildings Are Made of Wood",
+      false,
+      "건축 이유는 나오지 않는다."
+     ],
+     [
+      "A New Method for Growing Forests",
+      false,
+      "재배는 다루지 않는다."
+     ]
+    ],
+    "choices_ko": [
+     "습한 기후에서 나무가 더 크게 자라는 방법",
+     "날씨를 기록하고 고대 목재의 연대를 알려 주는 나이테",
+     "오래된 나무를 베는 일의 숨은 위험",
+     "건물이 목재로 지어지는 이유",
+     "숲을 키우는 새로운 방법"
+    ]
+   },
+   "types": [
+    "요지·주제·제목",
+    "어법",
+    "세부 내용"
+   ],
+   "vocab": [
+    [
+     "layer",
+     "층"
+    ],
+    [
+     "bark",
+     "껍질"
+    ],
+    [
+     "plentiful",
+     "풍부한"
+    ],
+    [
+     "timber",
+     "목재"
+    ],
+    [
+     "overlap",
+     "겹치다"
+    ],
+    [
+     "drought",
+     "가뭄"
+    ]
+   ],
+   "recap": {
+    "keywords": [
+     [
+      "나이테",
+      "rings"
+     ],
+     [
+      "날씨",
+      "weather"
+     ],
+     [
+      "가뭄",
+      "droughts"
+     ]
+    ],
+    "quote": 5,
+    "bullets": [
+     "나이테는 해마다 하나씩 생긴다.",
+     "같은 지역 나무의 무늬는 비슷하다.",
+     "무늬를 겹쳐 수천 년의 연대표를 만든다."
+    ],
+    "map": {
+     "center": "나이테",
+     "branches": [
+      [
+       "무엇을 기록하나?",
+       [
+        "날씨와 가뭄"
+       ]
+      ],
+      [
+       "어떻게 쓰나?",
+       [
+        "목재의 연대 측정"
+       ]
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

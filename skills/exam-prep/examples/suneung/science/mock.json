@@ -1,0 +1,988 @@
+{
+ "meta": {
+  "exam": "2028학년도 대비 실전 모의고사 통합과학",
+  "grade": "고3",
+  "copyright": "직접 만든 문항",
+  "canvas_title": "통합과학 실전 모의고사 1회 (고3 샘플)",
+  "canvas_note": "직접 만든 문항"
+ },
+ "items": [
+  {
+   "no": 1,
+   "score": 2,
+   "type": "통합과학1 물질과 규칙성(원소의 생성 · 스펙트럼)",
+   "stem": [
+    {
+     "t": "그림은 수소와 헬륨 기체의 방출 스펙트럼과 별 S의 흡수 스펙트럼을 파장에 따라 나타낸 것이다."
+    },
+    {
+     "fig": "<svg width=\"267\" height=\"100\" viewBox=\"0 0 310 116\" role=\"img\" aria-label=\"수소와 헬륨의 방출 스펙트럼, 별 S의 흡수 스펙트럼\" style=\"display: block; margin: 0 auto\"><text x=\"20.0\" y=\"16.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; \">수소</text><rect x=\"70.0\" y=\"7.0\" width=\"230.0\" height=\"18.0\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"1\"></rect><line x1=\"77.7\" y1=\"8\" x2=\"77.7\" y2=\"24\" stroke=\"#FFFFFF\" stroke-width=\"2\"></line><line x1=\"96.1\" y1=\"8\" x2=\"96.1\" y2=\"24\" stroke=\"#FFFFFF\" stroke-width=\"2\"></line><line x1=\"135.9\" y1=\"8\" x2=\"135.9\" y2=\"24\" stroke=\"#FFFFFF\" stroke-width=\"2\"></line><line x1=\"266.3\" y1=\"8\" x2=\"266.3\" y2=\"24\" stroke=\"#FFFFFF\" stroke-width=\"2\"></line><text x=\"20.0\" y=\"44.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; \">헬륨</text><rect x=\"70.0\" y=\"35.0\" width=\"230.0\" height=\"18.0\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"1\"></rect><line x1=\"106.0\" y1=\"36\" x2=\"106.0\" y2=\"52\" stroke=\"#FFFFFF\" stroke-width=\"2\"></line><line x1=\"124.4\" y1=\"36\" x2=\"124.4\" y2=\"52\" stroke=\"#FFFFFF\" stroke-width=\"2\"></line><line x1=\"140.5\" y1=\"36\" x2=\"140.5\" y2=\"52\" stroke=\"#FFFFFF\" stroke-width=\"2\"></line><line x1=\"148.2\" y1=\"36\" x2=\"148.2\" y2=\"52\" stroke=\"#FFFFFF\" stroke-width=\"2\"></line><line x1=\"214.1\" y1=\"36\" x2=\"214.1\" y2=\"52\" stroke=\"#FFFFFF\" stroke-width=\"2\"></line><line x1=\"275.5\" y1=\"36\" x2=\"275.5\" y2=\"52\" stroke=\"#FFFFFF\" stroke-width=\"2\"></line><text x=\"20.0\" y=\"72.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; \">별 S</text><rect x=\"70.0\" y=\"63.0\" width=\"230.0\" height=\"18.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"></rect><line x1=\"77.7\" y1=\"64\" x2=\"77.7\" y2=\"80\" stroke=\"#000000\" stroke-width=\"2\"></line><line x1=\"96.1\" y1=\"64\" x2=\"96.1\" y2=\"80\" stroke=\"#000000\" stroke-width=\"2\"></line><line x1=\"135.9\" y1=\"64\" x2=\"135.9\" y2=\"80\" stroke=\"#000000\" stroke-width=\"2\"></line><line x1=\"177.3\" y1=\"64\" x2=\"177.3\" y2=\"80\" stroke=\"#000000\" stroke-width=\"2\"></line><line x1=\"266.3\" y1=\"64\" x2=\"266.3\" y2=\"80\" stroke=\"#000000\" stroke-width=\"2\"></line><line x1=\"70.0\" y1=\"81.0\" x2=\"70.0\" y2=\"85.0\" stroke=\"#000000\" stroke-width=\"1\"></line><text x=\"70.0\" y=\"94.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">400</text><line x1=\"146.7\" y1=\"81.0\" x2=\"146.7\" y2=\"85.0\" stroke=\"#000000\" stroke-width=\"1\"></line><text x=\"146.7\" y=\"94.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">500</text><line x1=\"223.3\" y1=\"81.0\" x2=\"223.3\" y2=\"85.0\" stroke=\"#000000\" stroke-width=\"1\"></line><text x=\"223.3\" y=\"94.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">600</text><line x1=\"300.0\" y1=\"81.0\" x2=\"300.0\" y2=\"85.0\" stroke=\"#000000\" stroke-width=\"1\"></line><text x=\"300.0\" y=\"94.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">700</text><line x1=\"108.3\" y1=\"81.0\" x2=\"108.3\" y2=\"83.5\" stroke=\"#000000\" stroke-width=\"1\"></line><line x1=\"185.0\" y1=\"81.0\" x2=\"185.0\" y2=\"83.5\" stroke=\"#000000\" stroke-width=\"1\"></line><line x1=\"261.7\" y1=\"81.0\" x2=\"261.7\" y2=\"83.5\" stroke=\"#000000\" stroke-width=\"1\"></line><text x=\"300.0\" y=\"109.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">파장(nm)</text></svg>"
+    },
+    {
+     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+    },
+    {
+     "t": "ㄱ. 별 S의 대기에는 수소가 있다."
+    },
+    {
+     "t": "ㄴ. 별 S의 흡수 스펙트럼에는 헬륨에 의한 흡수선이 나타난다."
+    },
+    {
+     "t": "ㄷ. 별 S의 대기에는 수소와 헬륨 이외의 원소가 있다."
+    }
+   ],
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": "③",
+   "solution": [
+    "ㄱ. 별 S의 흡수선 가운데 $410$, $434$, $486$, $656\\,\\mathrm{nm}$의 선은 수소의 방출선과 위치가 같다. 원소는 방출하는 빛과 같은 파장의 빛을 흡수하므로 S의 대기에는 수소가 있다. (옳음)",
+    "ㄴ. 헬륨의 방출선($447$, $471$, $492$, $502$, $588$, $668\\,\\mathrm{nm}$)과 같은 위치에 있는 흡수선이 S의 스펙트럼에 없다. (옳지 않음)",
+    "ㄷ. $540\\,\\mathrm{nm}$의 흡수선은 수소의 선도 헬륨의 선도 아니므로 다른 원소에 의한 것이다. (옳음)"
+   ],
+   "why": [
+    "① ㄷ의 $540\\,\\mathrm{nm}$ 흡수선이 수소·헬륨 어느 쪽과도 맞지 않는다는 것을 놓침",
+    "② 흡수선과 방출선의 위치를 견주지 않고 헬륨이 별의 주성분이라는 지식만으로 판단함",
+    "④ 흡수 스펙트럼의 검은 선을 '없는 원소'의 표시로 거꾸로 읽음",
+    "⑤ S의 $486\\,\\mathrm{nm}$ 흡수선을 헬륨의 방출선 $492\\,\\mathrm{nm}$와 같은 선으로 봄"
+   ],
+   "facts": {
+    "H": [
+     410,
+     434,
+     486,
+     656
+    ],
+    "He": [
+     447,
+     471,
+     492,
+     502,
+     588,
+     668
+    ],
+    "S": [
+     410,
+     434,
+     486,
+     540,
+     656
+    ]
+   }
+  },
+  {
+   "no": 2,
+   "score": 2,
+   "type": "통합과학1 물질과 규칙성(주기율 · 화학 결합)",
+   "stem": [
+    {
+     "t": "그림은 원자 A~D의 전자 배치를 모형으로 나타낸 것이다."
+    },
+    {
+     "fig": "<svg width=\"263\" height=\"76\" viewBox=\"0 0 306 88\" role=\"img\" aria-label=\"원자 A~D의 전자 배치 모형\" style=\"display: block; margin: 0 auto\"><circle cx=\"40.0\" cy=\"36.0\" r=\"4.5\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"40.0\" cy=\"36.0\" r=\"11.0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"0.8\"></circle><circle cx=\"40.0\" cy=\"25.0\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"40.0\" cy=\"47.0\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"40.0\" cy=\"36.0\" r=\"20.0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"0.8\"></circle><circle cx=\"46.9\" cy=\"17.2\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><text x=\"40.0\" y=\"78.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; \">A</text><circle cx=\"116.0\" cy=\"36.0\" r=\"4.5\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"116.0\" cy=\"36.0\" r=\"11.0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"0.8\"></circle><circle cx=\"116.0\" cy=\"25.0\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"116.0\" cy=\"47.0\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"116.0\" cy=\"36.0\" r=\"20.0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"0.8\"></circle><circle cx=\"122.9\" cy=\"17.2\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"135.7\" cy=\"32.5\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"128.8\" cy=\"51.3\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"109.1\" cy=\"54.8\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"96.3\" cy=\"39.5\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"103.2\" cy=\"20.7\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><text x=\"116.0\" y=\"78.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; \">B</text><circle cx=\"192.0\" cy=\"36.0\" r=\"4.5\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"192.0\" cy=\"36.0\" r=\"11.0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"0.8\"></circle><circle cx=\"192.0\" cy=\"25.0\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"192.0\" cy=\"47.0\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"192.0\" cy=\"36.0\" r=\"20.0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"0.8\"></circle><circle cx=\"198.9\" cy=\"17.2\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"210.1\" cy=\"27.6\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"210.8\" cy=\"42.9\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"200.4\" cy=\"54.1\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"185.1\" cy=\"54.8\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"173.9\" cy=\"44.4\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"173.2\" cy=\"29.1\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"183.6\" cy=\"17.9\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"192.0\" cy=\"36.0\" r=\"29.0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"0.8\"></circle><circle cx=\"192.0\" cy=\"7.0\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><text x=\"192.0\" y=\"78.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; \">C</text><circle cx=\"268.0\" cy=\"36.0\" r=\"4.5\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"268.0\" cy=\"36.0\" r=\"11.0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"0.8\"></circle><circle cx=\"268.0\" cy=\"25.0\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"268.0\" cy=\"47.0\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"268.0\" cy=\"36.0\" r=\"20.0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"0.8\"></circle><circle cx=\"274.9\" cy=\"17.2\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"286.1\" cy=\"27.6\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"286.8\" cy=\"42.9\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"276.4\" cy=\"54.1\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"261.1\" cy=\"54.8\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"249.9\" cy=\"44.4\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"249.2\" cy=\"29.1\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"259.6\" cy=\"17.9\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"268.0\" cy=\"36.0\" r=\"29.0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"0.8\"></circle><circle cx=\"268.0\" cy=\"7.0\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"290.7\" cy=\"17.9\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"296.3\" cy=\"42.5\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"280.6\" cy=\"62.1\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"255.4\" cy=\"62.1\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"239.7\" cy=\"42.5\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><circle cx=\"245.3\" cy=\"17.9\" r=\"3.2\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><text x=\"268.0\" y=\"78.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; \">D</text></svg>"
+    },
+    {
+     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, A~D는 임의의 원소 기호이다.)"
+    },
+    {
+     "t": "ㄱ. A와 C는 같은 족 원소이다."
+    },
+    {
+     "t": "ㄴ. 원자가 전자 수는 D가 B보다 크다."
+    },
+    {
+     "t": "ㄷ. C와 D는 $1:1$의 개수 비로 결합하여 이온 결합 물질을 만든다."
+    }
+   ],
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": "⑤",
+   "solution": [
+    "A는 전자 배치가 $2,1$, B는 $2,6$, C는 $2,8,1$, D는 $2,8,7$이다.",
+    "ㄱ. A와 C는 원자가 전자가 $1$개로 같으므로 같은 족(1족) 원소이다. (옳음)",
+    "ㄴ. 원자가 전자 수는 D가 $7$, B가 $6$이다. (옳음)",
+    "ㄷ. C는 전자 $1$개를 잃어 $\\mathrm{C}^{+}$, D는 전자 $1$개를 얻어 $\\mathrm{D}^{-}$이 되므로 $1:1$로 결합한 이온 결합 물질 CD를 만든다. (옳음)"
+   ],
+   "why": [
+    "① 바깥 껍질 전자 수가 원자가 전자 수라는 것은 알았으나 ㄴ에서 B와 D의 전자 수를 잘못 셈",
+    "② 같은 족을 같은 전자 껍질 수로 혼동해 ㄱ을 틀렸다고 봄",
+    "③ C와 D가 모두 3주기라 공유 결합을 한다고 봄",
+    "④ ㄱ에서 껍질 수가 다르면 족이 다르다고 혼동함"
+   ],
+   "facts": {
+    "atoms": {
+     "A": [
+      2,
+      1
+     ],
+     "B": [
+      2,
+      6
+     ],
+     "C": [
+      2,
+      8,
+      1
+     ],
+     "D": [
+      2,
+      8,
+      7
+     ]
+    }
+   }
+  },
+  {
+   "no": 3,
+   "score": 2,
+   "type": "통합과학1 물질과 규칙성(물질의 전기적 성질)",
+   "stem": [
+    {
+     "t": "표는 물질 X~Z를 고체 상태와 액체 상태로 하여 전기 전도성을 조사한 결과이다. X~Z는 각각 염화 나트륨, 구리, 물 중 하나이다."
+    },
+    {
+     "grid": {
+      "cols": [
+       70,
+       92,
+       92
+      ],
+      "head": 1,
+      "rows": [
+       [
+        "물질",
+        "고체 상태",
+        "액체 상태"
+       ],
+       [
+        "X",
+        "×",
+        "○"
+       ],
+       [
+        "Y",
+        "×",
+        "×"
+       ],
+       [
+        "Z",
+        "○",
+        "○"
+       ]
+      ]
+     },
+     "note": "(○: 전류가 흐름, ×: 전류가 거의 흐르지 않음)"
+    },
+    {
+     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 물은 불순물이 없는 순수한 물이다.)"
+    },
+    {
+     "t": "ㄱ. X는 염화 나트륨이다."
+    },
+    {
+     "t": "ㄴ. Z는 외부에서 힘을 가하면 쉽게 부서진다."
+    },
+    {
+     "t": "ㄷ. Y에 X를 녹인 수용액은 전기 전도성이 없다."
+    }
+   ],
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": "①",
+   "solution": [
+    "고체에서는 흐르지 않고 액체에서 흐르는 X는 이온 결합 물질인 염화 나트륨, 두 상태 모두 흐르는 Z는 금속인 구리, 두 상태 모두 흐르지 않는 Y는 공유 결합 물질인 물이다.",
+    "ㄱ. X는 염화 나트륨이다. (옳음)",
+    "ㄴ. 구리는 자유 전자가 있어 힘을 가하면 부서지지 않고 얇게 펴지거나 늘어난다. 쉽게 부서지는 것은 이온 결합 물질의 성질이다. (옳지 않음)",
+    "ㄷ. 염화 나트륨을 물에 녹이면 $\\mathrm{Na}^{+}$과 $\\mathrm{Cl}^{-}$으로 나누어져 자유롭게 움직이므로 수용액은 전기 전도성이 있다. (옳지 않음)"
+   ],
+   "why": [
+    "② 고체에서 전류가 흐르지 않는 X를 이온 결합 물질로 알아보지 못하고, 염화 나트륨 수용액에서도 이온이 움직이지 못한다고 봄",
+    "③ 쉽게 부서지는 이온 결합 물질의 성질을 금속인 Z에 붙임",
+    "④ ㄱ을 놓치고, 이온 결합 물질의 성질을 Z에 붙이며 염화 나트륨 수용액의 전기 전도성을 부정함",
+    "⑤ 세 보기를 모두 옳다고 봄: Z는 금속이라 펴지고, 염화 나트륨 수용액은 전류가 흐름"
+   ],
+   "facts": {
+    "rows": [
+     [
+      "물질",
+      "고체 상태",
+      "액체 상태"
+     ],
+     [
+      "X",
+      "×",
+      "○"
+     ],
+     [
+      "Y",
+      "×",
+      "×"
+     ],
+     [
+      "Z",
+      "○",
+      "○"
+     ]
+    ]
+   }
+  },
+  {
+   "no": 4,
+   "score": 3,
+   "type": "통합과학1 시스템과 상호작용(역학 시스템 · 충격량)",
+   "stem": [
+    {
+     "t": "그림은 질량이 $0.1\\,\\mathrm{kg}$으로 같은 공 A, B를 같은 높이에서 가만히 놓았을 때, A는 단단한 바닥에, B는 푹신한 방석에 충돌하여 정지하는 동안 A, B가 받은 힘의 크기를 시간에 따라 나타낸 것이다."
+    },
+    {
+     "fig": "<svg width=\"258\" height=\"148\" viewBox=\"0 0 300 172\" role=\"img\" aria-label=\"A, B가 받은 힘의 크기를 시간에 따라 나타낸 그래프\" style=\"display: block; margin: 0 auto\"><defs><marker id=\"ah\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L8 4L0 8z\" fill=\"#000000\"></path></marker></defs><line x1=\"40.0\" y1=\"150.0\" x2=\"290.0\" y2=\"150.0\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#ah)\"></line><line x1=\"40.0\" y1=\"150.0\" x2=\"40.0\" y2=\"10.0\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#ah)\"></line><text x=\"34.0\" y=\"158.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">0</text><text x=\"290.0\" y=\"141.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">시간(s)</text><text x=\"44.0\" y=\"4.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">힘(N)</text><polyline points=\"40.0,150.0 65.0,30.0 90.0,150.0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.4\"></polyline><polyline points=\"40.0,150.0 140.0,120.0 240.0,150.0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\"></polyline><line x1=\"40.0\" y1=\"30.0\" x2=\"65.0\" y2=\"30.0\" stroke=\"#000000\" stroke-width=\"0.8\" stroke-dasharray=\"2 2\"></line><line x1=\"40.0\" y1=\"120.0\" x2=\"140.0\" y2=\"120.0\" stroke=\"#000000\" stroke-width=\"0.8\" stroke-dasharray=\"2 2\"></line><text x=\"31.0\" y=\"30.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">40</text><text x=\"31.0\" y=\"120.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">10</text><text x=\"90.0\" y=\"161.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">0.01</text><text x=\"240.0\" y=\"161.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">0.04</text><text x=\"74.0\" y=\"28.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; \">A</text><text x=\"152.0\" y=\"112.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; \">B</text></svg>"
+    },
+    {
+     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 충돌하는 동안 중력과 공기 저항은 무시한다.) [3점]"
+    },
+    {
+     "t": "ㄱ. 충돌 직전 A의 속력은 $2\\,\\mathrm{m/s}$이다."
+    },
+    {
+     "t": "ㄴ. 충돌하는 동안 받은 충격량의 크기는 A와 B가 같다."
+    },
+    {
+     "t": "ㄷ. 충돌하는 동안 A가 받은 평균 힘의 크기는 $20\\,\\mathrm{N}$이다."
+    }
+   ],
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": "⑤",
+   "solution": [
+    "충격량의 크기는 힘-시간 그래프 아래 넓이이다. A: $\\frac{1}{2}\\times0.01\\times40=0.2\\,\\mathrm{N·s}$, B: $\\frac{1}{2}\\times0.04\\times10=0.2\\,\\mathrm{N·s}$",
+    "ㄱ. 공이 정지하므로 충격량의 크기 $0.2$는 운동량의 변화량 $0.1\\times v$와 같다. $v=2\\,\\mathrm{m/s}$ (옳음)",
+    "ㄴ. 두 충격량은 모두 $0.2\\,\\mathrm{N·s}$이다. (옳음)",
+    "ㄷ. 평균 힘은 A가 $\\frac{0.2}{0.01}=20\\,\\mathrm{N}$, B가 $\\frac{0.2}{0.04}=5\\,\\mathrm{N}$이므로 A가 받은 평균 힘의 크기는 $20\\,\\mathrm{N}$이다. (옳음)"
+   ],
+   "why": [
+    "① 넓이 대신 최대 힘으로 충격량을 견줘 ㄴ을 버리고, 평균 힘을 최대 힘 $40\\,\\mathrm{N}$으로 봐 ㄷ도 버림",
+    "② 운동량 변화량과 충격량의 관계를 쓰지 못해 ㄱ을 버리고, 최대 힘의 차이만 보고 ㄴ을 버림",
+    "③ 평균 힘을 충격량÷시간으로 구하지 않고 최대 힘 $40\\,\\mathrm{N}$으로 봐 ㄷ을 버림",
+    "④ 삼각형 넓이에서 $\\frac{1}{2}$을 빼먹어 ㄱ에서 $4\\,\\mathrm{m/s}$를 얻음"
+   ],
+   "facts": {
+    "mass_kg": 0.1,
+    "A": [
+     [
+      0,
+      0
+     ],
+     [
+      0.005,
+      40
+     ],
+     [
+      0.01,
+      0
+     ]
+    ],
+    "B": [
+     [
+      0,
+      0
+     ],
+     [
+      0.02,
+      10
+     ],
+     [
+      0.04,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "no": 5,
+   "score": 3,
+   "type": "통합과학1 시스템과 상호작용(지구 시스템 · 물의 순환)",
+   "stem": [
+    {
+     "t": "그림은 지구에서 일어나는 물의 순환을 나타낸 것이다. 숫자는 $1$년 동안 이동하는 물의 양(단위: $10^{3}\\,\\mathrm{km}^{3}$)이고, A는 육지에서 해양으로 흘러가는 물의 양, B는 해양 상공에서 육지 상공으로 이동하는 수증기의 양이다. 육지, 해양, 육지 상공의 대기, 해양 상공의 대기에 있는 물의 양은 각각 일정하게 유지된다."
+    },
+    {
+     "fig": "<svg width=\"265\" height=\"175\" viewBox=\"0 0 308 204\" role=\"img\" aria-label=\"물의 순환 모식도\" style=\"display: block; margin: 0 auto\"><defs><marker id=\"ah\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L8 4L0 8z\" fill=\"#000000\"></path></marker></defs><rect x=\"8.0\" y=\"6.0\" width=\"292.0\" height=\"50.0\" fill=\"#EFEFEF\" stroke=\"#000000\" stroke-width=\"1\"></rect><line x1=\"154.0\" y1=\"6.0\" x2=\"154.0\" y2=\"56.0\" stroke=\"#000000\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></line><text x=\"76.0\" y=\"20.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; font-weight: 700; \">육지 상공의 대기</text><text x=\"232.0\" y=\"20.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; font-weight: 700; \">해양 상공의 대기</text><line x1=\"190.0\" y1=\"43.0\" x2=\"118.0\" y2=\"43.0\" stroke=\"#000000\" stroke-width=\"1.2\" marker-end=\"url(#ah)\"></line><text x=\"172.0\" y=\"35.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; font-style: italic; \">B</text><rect x=\"8.0\" y=\"128.0\" width=\"136.0\" height=\"38.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"></rect><text x=\"76.0\" y=\"147.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">육지</text><rect x=\"164.0\" y=\"128.0\" width=\"136.0\" height=\"38.0\" fill=\"#E2E2E2\" stroke=\"#000000\" stroke-width=\"1\"></rect><text x=\"232.0\" y=\"147.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">해양</text><line x1=\"30.0\" y1=\"58.0\" x2=\"30.0\" y2=\"126.0\" stroke=\"#000000\" stroke-width=\"1.2\" marker-end=\"url(#ah)\"></line><text x=\"36.0\" y=\"86.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">강수</text><text x=\"36.0\" y=\"101.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">111</text><line x1=\"120.0\" y1=\"126.0\" x2=\"120.0\" y2=\"58.0\" stroke=\"#000000\" stroke-width=\"1.2\" marker-end=\"url(#ah)\"></line><text x=\"114.0\" y=\"86.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">증발산</text><text x=\"114.0\" y=\"101.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">71</text><line x1=\"188.0\" y1=\"58.0\" x2=\"188.0\" y2=\"126.0\" stroke=\"#000000\" stroke-width=\"1.2\" marker-end=\"url(#ah)\"></line><text x=\"194.0\" y=\"86.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">강수</text><text x=\"194.0\" y=\"101.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">385</text><line x1=\"280.0\" y1=\"126.0\" x2=\"280.0\" y2=\"58.0\" stroke=\"#000000\" stroke-width=\"1.2\" marker-end=\"url(#ah)\"></line><text x=\"274.0\" y=\"86.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">증발</text><text x=\"274.0\" y=\"101.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">425</text><line x1=\"96.0\" y1=\"184.0\" x2=\"212.0\" y2=\"184.0\" stroke=\"#000000\" stroke-width=\"1.2\" marker-end=\"url(#ah)\"></line><text x=\"154.0\" y=\"196.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; font-style: italic; \">A</text></svg>"
+    },
+    {
+     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점]"
+    },
+    {
+     "t": "ㄱ. A는 $50$이다."
+    },
+    {
+     "t": "ㄴ. 육지에서는 강수량이 증발산량보다 많다."
+    },
+    {
+     "t": "ㄷ. B는 A와 같다."
+    }
+   ],
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": "④",
+   "solution": [
+    "육지의 물의 양이 일정하므로 들어오는 양(강수 $111$)과 나가는 양(증발산 $71$ + 유출 A)이 같다. A $=111-71=40$",
+    "해양 상공의 대기에서도 들어오는 양(증발 $425$)과 나가는 양(강수 $385$ + 수증기 이동 B)이 같다. B $=425-385=40$",
+    "ㄱ. A는 $40$이다. (옳지 않음)",
+    "ㄴ. 육지에서 강수량 $111$은 증발산량 $71$보다 많다. (옳음)",
+    "ㄷ. A와 B는 모두 $40$이다. (옳음)"
+   ],
+   "why": [
+    "① 해양 쪽 수치($425-385$)와 육지 쪽 수치를 섞어 A를 잘못 셈",
+    "② ㄴ의 강수량과 증발산량을 바꿔 읽음",
+    "③ 해양에서 '증발 − 강수'와 육지의 유출이 같아야 한다는 균형을 쓰지 않아 ㄷ을 버림",
+    "⑤ A를 해양의 강수와 증발의 차를 반올림한 값으로 어림함"
+   ],
+   "facts": {
+    "land_rain": 111,
+    "land_evap": 71,
+    "sea_rain": 385,
+    "sea_evap": 425
+   }
+  },
+  {
+   "no": 6,
+   "score": 2,
+   "type": "통합과학1 시스템과 상호작용(생명 시스템 · 효소)",
+   "stem": [
+    {
+     "t": "그림은 어떤 물질대사에서 효소 X가 있을 때와 없을 때 반응의 진행에 따른 에너지 변화를 나타낸 것이다. (가)와 (나)는 각각 효소 X가 있을 때와 없을 때 중 하나이다."
+    },
+    {
+     "fig": "<svg width=\"258\" height=\"167\" viewBox=\"0 0 300 194\" role=\"img\" aria-label=\"효소 X가 있을 때와 없을 때의 에너지 변화\" style=\"display: block; margin: 0 auto\"><defs><marker id=\"ah\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L8 4L0 8z\" fill=\"#000000\"></path></marker></defs><line x1=\"30.0\" y1=\"170.0\" x2=\"292.0\" y2=\"170.0\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#ah)\"></line><line x1=\"30.0\" y1=\"170.0\" x2=\"30.0\" y2=\"20.0\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#ah)\"></line><text x=\"24.0\" y=\"178.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">0</text><text x=\"290.0\" y=\"184.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">반응 경로</text><text x=\"34.0\" y=\"14.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">에너지</text><path d=\"M38,100 L88,100 C122,100 134,28 160,28 C186,28 198,140 232,140 L280,140\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\"></path><path d=\"M88,100 C122,100 134,66 160,66 C186,66 198,140 232,140\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.4\"></path><line x1=\"38.0\" y1=\"100.0\" x2=\"280.0\" y2=\"100.0\" stroke=\"#000000\" stroke-width=\"0.7\" stroke-dasharray=\"2 2\"></line><line x1=\"160.0\" y1=\"28.0\" x2=\"48.0\" y2=\"28.0\" stroke=\"#000000\" stroke-width=\"0.7\" stroke-dasharray=\"2 2\"></line><line x1=\"160.0\" y1=\"66.0\" x2=\"74.0\" y2=\"66.0\" stroke=\"#000000\" stroke-width=\"0.7\" stroke-dasharray=\"2 2\"></line><line x1=\"52.0\" y1=\"100.0\" x2=\"52.0\" y2=\"29.0\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#ah)\" marker-start=\"url(#ah)\"></line><text x=\"47.0\" y=\"64.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; \"><tspan font-style=\"italic\">E</tspan><tspan dy=\"3\" font-size=\"0.72em\">2</tspan><tspan dy=\"-3\"> </tspan></text><line x1=\"78.0\" y1=\"100.0\" x2=\"78.0\" y2=\"67.0\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#ah)\" marker-start=\"url(#ah)\"></line><text x=\"83.0\" y=\"83.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; \"><tspan font-style=\"italic\">E</tspan><tspan dy=\"3\" font-size=\"0.72em\">1</tspan><tspan dy=\"-3\"> </tspan></text><line x1=\"262.0\" y1=\"100.0\" x2=\"262.0\" y2=\"139.0\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#ah)\" marker-start=\"url(#ah)\"></line><text x=\"268.0\" y=\"120.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; \"><tspan font-style=\"italic\">E</tspan><tspan dy=\"3\" font-size=\"0.72em\">3</tspan><tspan dy=\"-3\"> </tspan></text><text x=\"198.0\" y=\"30.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.6px; \">(가)</text><text x=\"160.0\" y=\"79.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.6px; \">(나)</text></svg>"
+    },
+    {
+     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+    },
+    {
+     "t": "ㄱ. (가)는 효소 X가 있을 때이다."
+    },
+    {
+     "t": "ㄴ. 효소 X가 있을 때 이 반응의 활성화 에너지는 $E_2-E_1$이다."
+    },
+    {
+     "t": "ㄷ. 이 반응이 일어날 때 에너지가 방출된다."
+    }
+   ],
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": "②",
+   "solution": [
+    "효소는 활성화 에너지를 낮추므로 꼭대기가 낮은 (나)가 효소 X가 있을 때, (가)가 없을 때이다.",
+    "ㄱ. (가)는 효소 X가 없을 때이다. (옳지 않음)",
+    "ㄴ. 효소 X가 있을 때의 활성화 에너지는 $E_1$이고, $E_2-E_1$은 효소가 낮춘 만큼이다. (옳지 않음)",
+    "ㄷ. 생성물의 에너지가 반응물보다 $E_3$만큼 낮으므로 반응이 일어날 때 에너지가 방출된다. (옳음)"
+   ],
+   "why": [
+    "① 꼭대기가 높은 곡선을 효소가 있을 때로 거꾸로 봄",
+    "③ (가)를 효소가 있을 때로 보고, 효소가 낮춘 양을 활성화 에너지로 봄",
+    "④ 효소가 낮춘 에너지 $E_2-E_1$을 효소가 있을 때의 활성화 에너지로 혼동함",
+    "⑤ 효소가 반응열까지 바꾼다고 봄"
+   ],
+   "facts": {
+    "reactant_y": 100,
+    "product_y": 140,
+    "released": "E3",
+    "curves": {
+     "(가)": {
+      "peak_y": 28,
+      "ea": "E2"
+     },
+     "(나)": {
+      "peak_y": 66,
+      "ea": "E1"
+     }
+    }
+   }
+  },
+  {
+   "no": 7,
+   "score": 3,
+   "type": "통합과학2 변화와 다양성(지질 시대)",
+   "stem": [
+    {
+     "t": "그림 (가)는 어느 지역의 지층 단면을, (나)는 (가)의 지층에서 산출되는 화석의 생존 시기를 나타낸 것이다. A~D는 퇴적층이고, E는 화성암이다."
+    },
+    {
+     "pair": [
+      [
+       {
+        "fig": "<svg width=\"114\" height=\"134\" viewBox=\"0 0 132 156\" role=\"img\" aria-label=\"지층 단면\" style=\"display: block; margin: 0 auto\"><rect x=\"4.0\" y=\"6.0\" width=\"124.0\" height=\"30.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"></rect><text x=\"18.0\" y=\"21.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">A</text><text x=\"98.0\" y=\"21.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">화폐석</text><rect x=\"4.0\" y=\"36.0\" width=\"124.0\" height=\"34.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"></rect><text x=\"18.0\" y=\"53.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">B</text><text x=\"98.0\" y=\"53.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">암모나이트</text><rect x=\"4.0\" y=\"70.0\" width=\"124.0\" height=\"38.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"></rect><text x=\"18.0\" y=\"89.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">C</text><text x=\"98.0\" y=\"89.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">삼엽충</text><rect x=\"4.0\" y=\"108.0\" width=\"124.0\" height=\"42.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"></rect><text x=\"18.0\" y=\"129.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">D</text><text x=\"98.0\" y=\"129.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">삼엽충</text><path d=\"M34,150 L38,122 L32,98 L42,80 L45,70 L53,70 L59,86 L55,108 L62,130 L60,150 Z\" fill=\"#C8C8C8\" stroke=\"#000000\" stroke-width=\"1.2\"></path><text x=\"47.0\" y=\"112.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">E</text><rect x=\"4.6\" y=\"68.4\" width=\"122.8\" height=\"3.2\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"0\"></rect><path d=\"M4,70 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.2\"></path></svg>"
+       }
+      ],
+      [
+       {
+        "fig": "<svg width=\"179\" height=\"103\" viewBox=\"0 0 208 120\" role=\"img\" aria-label=\"화석의 생존 시기\" style=\"display: block; margin: 0 auto\"><rect x=\"2.0\" y=\"2.0\" width=\"202.0\" height=\"24.0\" fill=\"#E6E6E6\" stroke=\"#000000\" stroke-width=\"0\"></rect><text x=\"37.0\" y=\"14.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">화석</text><text x=\"94.0\" y=\"14.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">고생대</text><text x=\"138.0\" y=\"14.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">중생대</text><text x=\"182.0\" y=\"14.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">신생대</text><text x=\"37.0\" y=\"38.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">삼엽충</text><rect x=\"89.0\" y=\"33.0\" width=\"10.0\" height=\"10.0\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></rect><text x=\"37.0\" y=\"62.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">암모나이트</text><rect x=\"133.0\" y=\"57.0\" width=\"10.0\" height=\"10.0\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></rect><text x=\"37.0\" y=\"86.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">화폐석</text><rect x=\"177.0\" y=\"81.0\" width=\"10.0\" height=\"10.0\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></rect><line x1=\"2.0\" y1=\"2.0\" x2=\"2.0\" y2=\"98.0\" stroke=\"#000000\" stroke-width=\"1\"></line><line x1=\"72.0\" y1=\"2.0\" x2=\"72.0\" y2=\"98.0\" stroke=\"#000000\" stroke-width=\"1\"></line><line x1=\"116.0\" y1=\"2.0\" x2=\"116.0\" y2=\"98.0\" stroke=\"#000000\" stroke-width=\"1\"></line><line x1=\"160.0\" y1=\"2.0\" x2=\"160.0\" y2=\"98.0\" stroke=\"#000000\" stroke-width=\"1\"></line><line x1=\"204.0\" y1=\"2.0\" x2=\"204.0\" y2=\"98.0\" stroke=\"#000000\" stroke-width=\"1\"></line><line x1=\"2.0\" y1=\"2.0\" x2=\"204.0\" y2=\"2.0\" stroke=\"#000000\" stroke-width=\"1\"></line><line x1=\"2.0\" y1=\"26.0\" x2=\"204.0\" y2=\"26.0\" stroke=\"#000000\" stroke-width=\"1\"></line><line x1=\"2.0\" y1=\"50.0\" x2=\"204.0\" y2=\"50.0\" stroke=\"#000000\" stroke-width=\"1\"></line><line x1=\"2.0\" y1=\"74.0\" x2=\"204.0\" y2=\"74.0\" stroke=\"#000000\" stroke-width=\"1\"></line><line x1=\"2.0\" y1=\"98.0\" x2=\"204.0\" y2=\"98.0\" stroke=\"#000000\" stroke-width=\"1\"></line><text x=\"204.0\" y=\"111.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">(■: 생존 시기)</text></svg>"
+       }
+      ]
+     ],
+     "caps": [
+      "(가)",
+      "(나)"
+     ]
+    },
+    {
+     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점]"
+    },
+    {
+     "t": "ㄱ. B는 중생대에 퇴적되었다."
+    },
+    {
+     "t": "ㄴ. C가 퇴적된 후 B가 퇴적되기 전까지의 기간에 생물의 대멸종이 있었다."
+    },
+    {
+     "t": "ㄷ. E는 C보다 먼저 형성되었다."
+    }
+   ],
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": "③",
+   "solution": [
+    "(나)에서 삼엽충은 고생대, 암모나이트는 중생대, 화폐석은 신생대에만 살았다.",
+    "ㄱ. B에서 암모나이트 화석이 나오므로 B는 중생대에 퇴적되었다. (옳음)",
+    "ㄴ. C는 고생대, B는 중생대 지층이므로 그 사이에 고생대 말의 대멸종이 있었다. (옳음)",
+    "ㄷ. E는 D와 C를 뚫고 들어간 화성암이므로 C가 퇴적된 뒤에 형성되었다. 또 B와 C 사이의 부정합면(침식면)에서 잘려 B에 덮여 있으므로 B가 퇴적되기 전에 형성되었다. (옳지 않음)"
+   ],
+   "why": [
+    "① 고생대에서 중생대로 넘어갈 때의 대멸종을 지층 경계와 잇지 못해 ㄴ을 버림",
+    "② 암모나이트의 생존 시기를 잘못 읽어 ㄱ을 버리고, 관입암이 뚫은 지층보다 먼저 생겼다고 거꾸로 봄",
+    "④ ㄱ의 화석과 시대를 잘못 짝짓고, 관입암이 뚫은 지층보다 먼저 생겼다고 거꾸로 봄",
+    "⑤ 아래에 있는 관입암 E가 C보다 먼저 생겼다고 봄(관입한 암석은 뚫은 지층보다 나중에 생김)"
+   ],
+   "facts": {
+    "layers": [
+     {
+      "name": "A",
+      "y": [
+       6,
+       36
+      ],
+      "fossil": "화폐석"
+     },
+     {
+      "name": "B",
+      "y": [
+       36,
+       70
+      ],
+      "fossil": "암모나이트"
+     },
+     {
+      "name": "C",
+      "y": [
+       70,
+       108
+      ],
+      "fossil": "삼엽충"
+     },
+     {
+      "name": "D",
+      "y": [
+       108,
+       150
+      ],
+      "fossil": "삼엽충"
+     }
+    ],
+    "unconformity": [
+     "B",
+     "C"
+    ],
+    "intrusion": {
+     "name": "E",
+     "cuts": [
+      "D",
+      "C"
+     ],
+     "cut_off_by": "unconformity"
+    },
+    "eras": [
+     "고생대",
+     "중생대",
+     "신생대"
+    ],
+    "fossil_era": {
+     "삼엽충": "고생대",
+     "암모나이트": "중생대",
+     "화폐석": "신생대"
+    }
+   }
+  },
+  {
+   "no": 8,
+   "score": 2,
+   "type": "통합과학2 변화와 다양성(진화와 생물 다양성 · 자연 선택)",
+   "stem": [
+    {
+     "t": "그림은 어떤 세균 집단에 항생제를 처리하였을 때 시간에 따른 내성 세균과 비내성 세균의 개체 수를, 아래는 이에 대해 학생 A~C가 나눈 대화를 나타낸 것이다."
+    },
+    {
+     "fig": "<svg width=\"258\" height=\"151\" viewBox=\"0 0 300 176\" role=\"img\" aria-label=\"항생제 처리 후 내성 세균과 비내성 세균의 개체 수 변화\" style=\"display: block; margin: 0 auto\"><defs><marker id=\"ah\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L8 4L0 8z\" fill=\"#000000\"></path></marker></defs><line x1=\"30.0\" y1=\"154.0\" x2=\"292.0\" y2=\"154.0\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#ah)\"></line><line x1=\"30.0\" y1=\"154.0\" x2=\"30.0\" y2=\"14.0\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#ah)\"></line><text x=\"24.0\" y=\"162.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">0</text><text x=\"290.0\" y=\"168.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">시간</text><text x=\"34.0\" y=\"8.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">개체 수</text><path d=\"M30,50 L120,50 C150,54 160,140 200,146 L280,147\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.4\"></path><path d=\"M30,132 L120,132 C160,130 180,70 230,62 L280,60\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\"></path><line x1=\"120.0\" y1=\"154.0\" x2=\"120.0\" y2=\"26.0\" stroke=\"#000000\" stroke-width=\"0.8\" stroke-dasharray=\"2 2\"></line><line x1=\"230.0\" y1=\"154.0\" x2=\"230.0\" y2=\"26.0\" stroke=\"#000000\" stroke-width=\"0.8\" stroke-dasharray=\"2 2\"></line><text x=\"120.0\" y=\"166.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; \"><tspan font-style=\"italic\">t</tspan><tspan dy=\"3\" font-size=\"0.72em\">1</tspan><tspan dy=\"-3\"> </tspan></text><text x=\"230.0\" y=\"166.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; \"><tspan font-style=\"italic\">t</tspan><tspan dy=\"3\" font-size=\"0.72em\">2</tspan><tspan dy=\"-3\"> </tspan></text><text x=\"120.0\" y=\"20.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">항생제 처리</text><text x=\"70.0\" y=\"40.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">비내성 세균</text><text x=\"266.0\" y=\"50.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">내성 세균</text></svg>"
+    },
+    {
+     "talk": [
+      [
+       "학생 A",
+       "항생제를 처리하기 전에도 집단에 내성 세균이 있었어."
+      ],
+      [
+       "학생 B",
+       "항생제가 비내성 세균을 내성 세균으로 변하게 했어."
+      ],
+      [
+       "학생 C",
+       "집단에서 내성 세균이 차지하는 비율은 $t_2$일 때가 $t_1$일 때보다 높아."
+      ]
+     ]
+    },
+    {
+     "t": "제시한 내용이 옳은 학생만을 있는 대로 고른 것은?"
+    }
+   ],
+   "choices": [
+    "A",
+    "B",
+    "A, B",
+    "A, C",
+    "B, C"
+   ],
+   "answer": "④",
+   "solution": [
+    "A: 항생제를 처리하기 전(0~$t_1$)에도 내성 세균의 개체 수가 0보다 크다. (옳음)",
+    "B: 항생제는 내성을 만들지 않는다. 이미 있던 내성 세균이 살아남아 번식하고 비내성 세균이 죽는 자연 선택이 일어났다. (옳지 않음)",
+    "C: $t_1$일 때는 비내성 세균이 대부분이고, $t_2$일 때는 내성 세균이 대부분이다. (옳음)"
+   ],
+   "why": [
+    "① 그래프에서 $t_2$ 이후 두 집단의 크기를 견주지 않음",
+    "② 항생제가 변이를 일으킨다는 오개념(용불용설식 설명)",
+    "③ B의 오개념을 받아들임",
+    "⑤ 처리 전 내성 세균의 개체 수가 작아 0으로 읽음"
+   ],
+   "facts": {
+    "t1_x": 90,
+    "t2_x": 200,
+    "non": {
+     "pts": [
+      [
+       0,
+       104
+      ],
+      [
+       90,
+       104
+      ],
+      [
+       170,
+       8
+      ],
+      [
+       250,
+       7
+      ]
+     ],
+     "ctrl": [
+      [
+       120,
+       100
+      ],
+      [
+       130,
+       14
+      ]
+     ]
+    },
+    "res": {
+     "pts": [
+      [
+       0,
+       22
+      ],
+      [
+       90,
+       22
+      ],
+      [
+       200,
+       92
+      ],
+      [
+       250,
+       94
+      ]
+     ],
+     "ctrl": [
+      [
+       130,
+       24
+      ],
+      [
+       150,
+       84
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "no": 9,
+   "score": 3,
+   "type": "통합과학2 변화와 다양성(화학 변화 · 산과 염기의 중화 반응)",
+   "stem": [
+    {
+     "t": "다음은 $\\mathrm{HCl}(aq)$과 $\\mathrm{NaOH}(aq)$을 이용한 중화 반응 실험이다."
+    },
+    {
+     "box": [
+      {
+       "t": "[실험 과정]"
+      },
+      {
+       "t": "(가) $\\mathrm{HCl}(aq)$ $20\\,\\mathrm{mL}$에 $\\mathrm{NaOH}(aq)$ $10\\,\\mathrm{mL}$를 넣어 혼합 용액 Ⅰ을 만든다."
+      },
+      {
+       "t": "(나) $\\mathrm{HCl}(aq)$ $20\\,\\mathrm{mL}$에 $\\mathrm{NaOH}(aq)$ $30\\,\\mathrm{mL}$를 넣어 혼합 용액 Ⅱ를 만든다."
+      },
+      {
+       "t": "(다) Ⅰ과 Ⅱ에 들어 있는 이온을 모형으로 나타낸다."
+      },
+      {
+       "t": "[실험 결과]"
+      },
+      {
+       "fig": "<svg width=\"255\" height=\"107\" viewBox=\"0 0 296 124\" role=\"img\" aria-label=\"혼합 용액 Ⅰ과 Ⅱ에 들어 있는 이온 모형\" style=\"display: block; margin: 0 auto\"><path d=\"M14,8 L18,96 Q19,102 25,102 L123,102 Q129,102 130,96 L134,8\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.2\"></path><line x1=\"16.0\" y1=\"30.0\" x2=\"132.0\" y2=\"30.0\" stroke=\"#000000\" stroke-width=\"0.8\"></line><circle cx=\"36.0\" cy=\"50.0\" r=\"5.0\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><polygon points=\"64.0,38.0 70.0,48.5 58.0,48.5\" fill=\"#000000\"></polygon><rect x=\"89.5\" y=\"47.5\" width=\"9.0\" height=\"9.0\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></rect><polygon points=\"116.0,66.0 122.0,76.5 110.0,76.5\" fill=\"#000000\"></polygon><circle cx=\"46.0\" cy=\"82.0\" r=\"5.0\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></circle><polygon points=\"78.0,70.0 84.0,80.5 72.0,80.5\" fill=\"#000000\"></polygon><rect x=\"97.5\" y=\"83.5\" width=\"9.0\" height=\"9.0\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></rect><polygon points=\"32.0,60.0 38.0,70.5 26.0,70.5\" fill=\"#000000\"></polygon><text x=\"74.0\" y=\"116.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; font-weight: 700; \">Ⅰ</text><path d=\"M162,8 L166,96 Q167,102 173,102 L271,102 Q277,102 278,96 L282,8\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.2\"></path><line x1=\"164.0\" y1=\"30.0\" x2=\"280.0\" y2=\"30.0\" stroke=\"#000000\" stroke-width=\"0.8\"></line><rect x=\"175.5\" y=\"41.5\" width=\"9.0\" height=\"9.0\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></rect><polygon points=\"206.0,46.0 212.0,56.5 200.0,56.5\" fill=\"#000000\"></polygon><rect x=\"229.5\" y=\"37.5\" width=\"9.0\" height=\"9.0\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></rect><polygon points=\"262.0,44.0 268.0,50.0 262.0,56.0 256.0,50.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1.3\"></polygon><polygon points=\"188.0,68.0 194.0,78.5 182.0,78.5\" fill=\"#000000\"></polygon><rect x=\"211.5\" y=\"79.5\" width=\"9.0\" height=\"9.0\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></rect><rect x=\"239.5\" y=\"63.5\" width=\"9.0\" height=\"9.0\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></rect><polygon points=\"266.0,78.0 272.0,88.5 260.0,88.5\" fill=\"#000000\"></polygon><polygon points=\"202.0,86.0 208.0,92.0 202.0,98.0 196.0,92.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1.3\"></polygon><rect x=\"249.5\" y=\"87.5\" width=\"9.0\" height=\"9.0\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></rect><polygon points=\"226.0,56.0 232.0,66.5 220.0,66.5\" fill=\"#000000\"></polygon><rect x=\"171.5\" y=\"85.5\" width=\"9.0\" height=\"9.0\" fill=\"#000000\" stroke=\"#000000\" stroke-width=\"0\"></rect><text x=\"222.0\" y=\"116.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; font-weight: 700; \">Ⅱ</text></svg>"
+      }
+     ]
+    },
+    {
+     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 혼합 전과 후 온도는 같고, 물의 자동 이온화는 무시한다.) [3점]"
+    },
+    {
+     "t": "ㄱ. Ⅰ은 산성이다."
+    },
+    {
+     "t": "ㄴ. 단위 부피당 전체 이온 수는 $\\mathrm{HCl}(aq)$이 $\\mathrm{NaOH}(aq)$의 $2$배이다."
+    },
+    {
+     "t": "ㄷ. Ⅰ과 Ⅱ를 모두 섞은 용액은 염기성이다."
+    }
+   ],
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": "①",
+   "solution": [
+    "Ⅰ과 Ⅱ에서 $\\mathrm{HCl}(aq)$의 부피가 같으므로 수가 $4$개로 같은 ▲가 $\\mathrm{Cl}^{-}$이다. $\\mathrm{NaOH}(aq)$을 더 넣은 Ⅱ에서 $2$개 → $6$개로 늘어난 ■는 $\\mathrm{Na}^{+}$, Ⅰ에만 있는 ●는 $\\mathrm{H}^{+}$, Ⅱ에만 있는 ◇는 $\\mathrm{OH}^{-}$이다.",
+    "$\\mathrm{HCl}(aq)$ $20\\,\\mathrm{mL}$에는 $\\mathrm{H}^{+}$ $4$개, $\\mathrm{Cl}^{-}$ $4$개가, $\\mathrm{NaOH}(aq)$ $10\\,\\mathrm{mL}$에는 $\\mathrm{Na}^{+}$ $2$개, $\\mathrm{OH}^{-}$ $2$개가 들어 있다.",
+    "ㄱ. Ⅰ에는 반응하지 않은 $\\mathrm{H}^{+}$이 $2$개 남아 있으므로 산성이다. (옳음)",
+    "ㄴ. $10\\,\\mathrm{mL}$당 전체 이온 수는 $\\mathrm{HCl}(aq)$이 $4$개, $\\mathrm{NaOH}(aq)$이 $4$개로 같다. (옳지 않음)",
+    "ㄷ. 모두 섞으면 $\\mathrm{HCl}(aq)$ $40\\,\\mathrm{mL}$($\\mathrm{H}^{+}$ $8$개)와 $\\mathrm{NaOH}(aq)$ $40\\,\\mathrm{mL}$($\\mathrm{OH}^{-}$ $8$개)이므로 중성이다. (옳지 않음)"
+   ],
+   "why": [
+    "② ㄷ에서 $\\mathrm{NaOH}(aq)$을 더 많이 넣은 Ⅱ만 보고 섞은 용액도 염기성이라고 어림함",
+    "③ $\\mathrm{HCl}(aq)$ $20\\,\\mathrm{mL}$와 $\\mathrm{NaOH}(aq)$ $10\\,\\mathrm{mL}$의 부피 비만 보고 농도가 $2$배라고 봄",
+    "④ ●와 ◇를 바꿔 읽어 Ⅰ을 염기성으로 봄",
+    "⑤ 이온 모형의 기호를 하나도 정하지 않고 부피만으로 판단함"
+   ],
+   "facts": {
+    "Ⅰ": [
+     [
+      "●",
+      22,
+      50
+     ],
+     [
+      "▲",
+      50,
+      44
+     ],
+     [
+      "■",
+      80,
+      52
+     ],
+     [
+      "▲",
+      102,
+      72
+     ],
+     [
+      "●",
+      32,
+      82
+     ],
+     [
+      "▲",
+      64,
+      76
+     ],
+     [
+      "■",
+      88,
+      88
+     ],
+     [
+      "▲",
+      18,
+      66
+     ]
+    ],
+    "Ⅱ": [
+     [
+      "■",
+      18,
+      46
+     ],
+     [
+      "▲",
+      44,
+      52
+     ],
+     [
+      "■",
+      72,
+      42
+     ],
+     [
+      "◇",
+      100,
+      50
+     ],
+     [
+      "▲",
+      26,
+      74
+     ],
+     [
+      "■",
+      54,
+      84
+     ],
+     [
+      "■",
+      82,
+      68
+     ],
+     [
+      "▲",
+      104,
+      84
+     ],
+     [
+      "◇",
+      40,
+      92
+     ],
+     [
+      "■",
+      92,
+      92
+     ],
+     [
+      "▲",
+      64,
+      62
+     ],
+     [
+      "■",
+      14,
+      90
+     ]
+    ]
+   }
+  },
+  {
+   "no": 10,
+   "score": 2,
+   "type": "통합과학2 환경과 에너지(발전과 전자기 유도)",
+   "stem": [
+    {
+     "t": "다음은 전자기 유도에 대한 실험이다."
+    },
+    {
+     "box": [
+      {
+       "t": "[실험 과정]"
+      },
+      {
+       "t": "(가) 그림과 같이 코일에 검류계를 연결한다."
+      },
+      {
+       "fig": "<svg width=\"258\" height=\"138\" viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"코일과 검류계, 막대자석\" style=\"display: block; margin: 0 auto\"><defs><marker id=\"ah\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L8 4L0 8z\" fill=\"#000000\"></path></marker></defs><rect x=\"83.0\" y=\"6.0\" width=\"18.0\" height=\"40.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1.2\"></rect><line x1=\"83.0\" y1=\"26.0\" x2=\"101.0\" y2=\"26.0\" stroke=\"#000000\" stroke-width=\"1\"></line><text x=\"92.0\" y=\"16.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; font-weight: 700; \">S</text><text x=\"92.0\" y=\"36.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; font-weight: 700; \">N</text><line x1=\"101.0\" y1=\"46.0\" x2=\"120.0\" y2=\"46.0\" stroke=\"#000000\" stroke-width=\"0.6\" stroke-dasharray=\"2 2\"></line><line x1=\"114\" y1=\"47\" x2=\"114\" y2=\"69\" stroke=\"#000000\" stroke-width=\"0.8\" marker-end=\"url(#ah)\" marker-start=\"url(#ah)\"></line><text x=\"122.0\" y=\"58.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">높이</text><rect x=\"66.0\" y=\"70.0\" width=\"52.0\" height=\"80.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"0.8\"></rect><path d=\"M64,76.0 Q92,81.0 120,76.0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\"></path><path d=\"M64,84.4 Q92,89.4 120,84.4\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\"></path><path d=\"M64,92.8 Q92,97.8 120,92.8\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\"></path><path d=\"M64,101.2 Q92,106.2 120,101.2\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\"></path><path d=\"M64,109.6 Q92,114.6 120,109.6\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\"></path><path d=\"M64,118.0 Q92,123.0 120,118.0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\"></path><path d=\"M64,126.4 Q92,131.4 120,126.4\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\"></path><path d=\"M64,134.8 Q92,139.8 120,134.8\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\"></path><path d=\"M64,143.2 Q92,148.2 120,143.2\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\"></path><line x1=\"120.0\" y1=\"76.0\" x2=\"220.0\" y2=\"76.0\" stroke=\"#000000\" stroke-width=\"1\"></line><line x1=\"120.0\" y1=\"143.2\" x2=\"220.0\" y2=\"143.2\" stroke=\"#000000\" stroke-width=\"1\"></line><line x1=\"220.0\" y1=\"76.0\" x2=\"220.0\" y2=\"96.0\" stroke=\"#000000\" stroke-width=\"1\"></line><line x1=\"220.0\" y1=\"143.2\" x2=\"220.0\" y2=\"126.0\" stroke=\"#000000\" stroke-width=\"1\"></line><circle cx=\"220.0\" cy=\"111.0\" r=\"15.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1.2\"></circle><text x=\"220.0\" y=\"111.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">G</text><text x=\"248.0\" y=\"111.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">검류계</text><text x=\"58.0\" y=\"110.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">코일</text></svg>"
+      },
+      {
+       "t": "(나) 막대자석을 코일 위의 높이 $h$에서 가만히 놓아 코일을 통과하게 하고, 검류계 바늘이 움직인 최대 눈금을 측정한다."
+      },
+      {
+       "t": "(다) 코일의 감은 수, 막대자석의 종류, 자석을 놓는 높이를 바꾸어 (나)를 반복한다."
+      },
+      {
+       "t": "[실험 결과]"
+      },
+      {
+       "grid": {
+        "cols": [
+         40,
+         66,
+         58,
+         54,
+         58
+        ],
+        "head": 1,
+        "rows": [
+         [
+          "실험",
+          "코일의 감은 수",
+          "막대자석",
+          "놓는 높이",
+          "최대 눈금"
+         ],
+         [
+          "Ⅰ",
+          "100",
+          "A",
+          "$h$",
+          "2"
+         ],
+         [
+          "Ⅱ",
+          "200",
+          "A",
+          "$h$",
+          "3"
+         ],
+         [
+          "Ⅲ",
+          "100",
+          "A",
+          "$4h$",
+          "㉠"
+         ],
+         [
+          "Ⅳ",
+          "100",
+          "B",
+          "$h$",
+          "3"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 막대자석 A와 B는 세기만 다르고 모양과 크기, 질량은 같다.)"
+    },
+    {
+     "t": "ㄱ. ㉠은 $2$보다 작다."
+    },
+    {
+     "t": "ㄴ. Ⅰ과 Ⅳ의 결과를 비교하면 유도 전류의 세기와 코일의 감은 수의 관계를 알 수 있다."
+    },
+    {
+     "t": "ㄷ. 막대자석의 세기는 B가 A보다 세다."
+    }
+   ],
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": "②",
+   "solution": [
+    "코일을 지나는 자기 선속이 빠르게 변할수록, 코일의 감은 수가 많을수록, 자석이 셀수록 유도 전류가 세다.",
+    "ㄱ. Ⅲ은 Ⅰ보다 높은 곳에서 놓아 자석이 더 빠르게 코일을 지나므로 자기 선속이 더 빠르게 변한다. ㉠은 $2$보다 크다. (옳지 않음)",
+    "ㄴ. Ⅰ과 Ⅳ는 감은 수가 같고 막대자석만 다르므로 감은 수와의 관계는 알 수 없다. 감은 수의 효과는 Ⅰ과 Ⅱ를 비교해야 한다. (옳지 않음)",
+    "ㄷ. 감은 수와 높이가 같은 Ⅰ과 Ⅳ에서 B를 쓴 Ⅳ의 최대 눈금이 더 크므로 B가 A보다 세다. (옳음)"
+   ],
+   "why": [
+    "① 높이를 바꿔도 자석이 같으면 전류가 같다고 봄",
+    "③ 바꾼 조건이 하나뿐인 실험끼리 비교해야 한다는 것(변인 통제)을 놓침",
+    "④ Ⅰ과 Ⅳ의 차이를 감은 수의 차이로 잘못 읽음",
+    "⑤ ㄱ, ㄴ을 모두 비교 대상 확인 없이 받아들임"
+   ],
+   "facts": {
+    "rows": [
+     [
+      "실험",
+      "코일의 감은 수",
+      "막대자석",
+      "놓는 높이",
+      "최대 눈금"
+     ],
+     [
+      "Ⅰ",
+      "100",
+      "A",
+      "$h$",
+      "2"
+     ],
+     [
+      "Ⅱ",
+      "200",
+      "A",
+      "$h$",
+      "3"
+     ],
+     [
+      "Ⅲ",
+      "100",
+      "A",
+      "$4h$",
+      "㉠"
+     ],
+     [
+      "Ⅳ",
+      "100",
+      "B",
+      "$h$",
+      "3"
+     ]
+    ]
+   }
+  }
+ ]
+}

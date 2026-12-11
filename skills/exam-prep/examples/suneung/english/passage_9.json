@@ -1,0 +1,450 @@
+{
+ "meta": {
+  "exam": "2028학년도 대비 실전 모의고사 영어",
+  "grade": "고3",
+  "copyright": "직접 지은 글",
+  "canvas_title": "영어 실전 모의고사 1회 (고3 샘플)",
+  "canvas_note": "직접 지은 글 10편",
+  "originals": "originals.json",
+  "source_text": "source.json",
+  "types": [
+   "요지·주제·제목",
+   "세부 내용",
+   "어법",
+   "어휘",
+   "빈칸",
+   "무관한 문장",
+   "순서",
+   "문장 삽입",
+   "요약"
+  ]
+ },
+ "passages": [
+  {
+   "id": "M9",
+   "no": 9,
+   "type": "요지",
+   "score": 2,
+   "title_en": "Sleep as Work",
+   "title_ko": "일하는 잠",
+   "gist": "잠은 쉬는 시간이 아니라 뇌가 기억을 골라 분류하고 강화하며 배움에 적극적으로 참여하는 시간이다.",
+   "summary": "잠자는 뇌는 하루의 경험을 분류한다. 깊은 잠에서 느린 파동이 일 때 기억이 재생되어 안정적인 저장 영역으로 옮겨지며, 되풀이해 연습한 정보는 강화되고 사소한 세부 사항은 흐려진다. 따라서 잠은 배움에 적극적인 역할을 한다.",
+   "flow": [
+    [
+     "통념",
+     "1",
+     "잠은 뇌가 꺼지는 시간이라는 생각"
+    ],
+    [
+     "과정",
+     "2~5",
+     "경험을 분류하고 기억을 옮긴다"
+    ],
+    [
+     "결론",
+     "6~7",
+     "잠은 배움에 적극적인 역할을 한다"
+    ]
+   ],
+   "sentences": [
+    {
+     "n": 1,
+     "chunks": [
+      [
+       "Most people",
+       "S"
+      ],
+      [
+       "think of",
+       "V"
+      ],
+      [
+       "sleep",
+       "O"
+      ],
+      [
+       "as a time when the brain simply switches off to rest.",
+       "M"
+      ]
+     ],
+     "lit": "대부분의 사람들은 / 생각한다 / 잠을 / 뇌가 단지 쉬려고 꺼지는 시간으로",
+     "ko": "대부분의 사람들은 잠을 뇌가 단지 쉬려고 꺼지는 시간으로 생각한다.",
+     "grammar": [
+      "a time when ~: 시간 선행사 뒤 관계부사 when (which ×)",
+      "think of A as B: A를 B로 여기다"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "관계부사",
+      "q": "Most people think of sleep as a time ( when / which ) the brain simply switches off to rest.",
+      "a": "when"
+     }
+    },
+    {
+     "n": 2,
+     "chunks": [
+      [
+       "In fact,",
+       "M"
+      ],
+      [
+       "the sleeping brain",
+       "S"
+      ],
+      [
+       "is",
+       "V"
+      ],
+      [
+       "busy sorting the day's experiences,",
+       "C"
+      ],
+      [
+       "deciding which ones deserve to be kept.",
+       "M"
+      ]
+     ],
+     "lit": "사실 / 잠자는 뇌는 / ~이다 / 하루의 경험들을 분류하느라 바쁜 / 어느 것이 보존될 만한지 결정하며",
+     "ko": "사실 잠자는 뇌는 하루의 경험을 분류하느라 바쁘며, 어느 것이 보존될 만한지 결정한다.",
+     "grammar": [
+      "busy sorting: be busy + 동명사 (to sort ×)",
+      "deserve to be kept: deserve + to부정사의 수동"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "문장 삽입"
+     ],
+     "check": {
+      "ask": "be busy -ing",
+      "q": "In fact, the sleeping brain is busy ( sorting / to sort ) the day's experiences, deciding which ones deserve to be kept.",
+      "a": "sorting"
+     }
+    },
+    {
+     "n": 3,
+     "chunks": [
+      [
+       "This sorting",
+       "S"
+      ],
+      [
+       "appears to take place",
+       "V"
+      ],
+      [
+       "mainly during deep sleep,",
+       "M"
+      ],
+      [
+       "when slow waves sweep across the brain at regular intervals.",
+       "M"
+      ]
+     ],
+     "lit": "이 분류 작업은 / 일어나는 것으로 보인다 / 주로 깊은 잠을 자는 동안 / 그때 느린 파동이 규칙적인 간격으로 뇌를 가로질러 퍼진다",
+     "ko": "이 분류 작업은 주로 깊은 잠을 자는 동안 일어나는 것으로 보이는데, 그때 느린 파동이 규칙적인 간격으로 뇌 전체에 퍼진다.",
+     "grammar": [
+      "deep sleep, when ~: 시간을 나타내는 선행사 뒤 관계부사 when (which ×)",
+      "appears to take place: appear + to부정사"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "문장 삽입",
+      "지칭"
+     ],
+     "check": {
+      "ask": "관계부사",
+      "q": "This sorting appears to take place mainly during deep sleep, ( when / which ) slow waves sweep across the brain at regular intervals.",
+      "a": "when"
+     }
+    },
+    {
+     "n": 4,
+     "chunks": [
+      [
+       "During these waves,",
+       "M"
+      ],
+      [
+       "memories formed during the day",
+       "S"
+      ],
+      [
+       "are replayed and gradually transferred",
+       "V"
+      ],
+      [
+       "to more stable storage areas.",
+       "M"
+      ]
+     ],
+     "lit": "이 파동이 이는 동안 / 낮 동안 형성된 기억들은 / 다시 재생되고 점차 옮겨진다 / 더 안정적인 저장 영역으로",
+     "ko": "이 파동이 이는 동안 낮 동안 형성된 기억들은 다시 재생되어 더 안정적인 저장 영역으로 점차 옮겨진다.",
+     "grammar": [
+      "memories formed: 과거분사가 memories를 꾸밈 (forming ×)",
+      "are replayed and ~ transferred: 복수 주어의 수동태 병렬"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "지칭"
+     ],
+     "check": {
+      "ask": "분사의 꾸밈",
+      "q": "During these waves, memories ( formed / forming ) during the day are replayed and gradually transferred to more stable storage areas.",
+      "a": "formed"
+     }
+    },
+    {
+     "n": 5,
+     "chunks": [
+      [
+       "Moreover,",
+       "M"
+      ],
+      [
+       "the replay",
+       "S"
+      ],
+      [
+       "is",
+       "V"
+      ],
+      [
+       "selective:",
+       "C"
+      ],
+      [
+       "emotionally important or repeatedly practiced information",
+       "S"
+      ],
+      [
+       "is strengthened,",
+       "V"
+      ],
+      [
+       "while trivial details fade away.",
+       "M"
+      ]
+     ],
+     "lit": "게다가 / 재생은 / ~이다 / 선택적이다 / 감정적으로 중요하거나 반복해서 연습한 정보는 / 강화되고 / 반면 사소한 세부 사항은 사라진다",
+     "ko": "게다가 재생은 선택적이어서, 감정적으로 중요하거나 반복해서 연습한 정보는 강화되는 반면 사소한 세부 사항은 사라진다.",
+     "grammar": [
+      "emotionally important: 부사 emotionally가 형용사 important를 꾸밈 (emotional ×)",
+      "information is strengthened: information은 셀 수 없는 명사로 단수 취급"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "문장 삽입"
+     ],
+     "check": {
+      "ask": "부사",
+      "q": "Moreover, the replay is selective: ( emotionally / emotional ) important or repeatedly practiced information is strengthened, while trivial details fade away.",
+      "a": "emotionally"
+     }
+    },
+    {
+     "n": 6,
+     "chunks": [
+      [
+       "That",
+       "S"
+      ],
+      [
+       "is",
+       "V"
+      ],
+      [
+       "why an athlete who sleeps after training remembers the moves practiced again and again",
+       "C"
+      ],
+      [
+       "but forgets the minor details of the session.",
+       "C"
+      ]
+     ],
+     "lit": "그것이 / ~이다 / 훈련 뒤에 잠을 자는 운동선수가 되풀이해 연습한 동작은 기억하는 이유 / 그러나 그날 훈련의 사소한 세부 사항은 잊는 (이유)",
+     "ko": "그것이 바로 훈련 뒤에 잠을 자는 운동선수가 되풀이해 연습한 동작은 기억하지만 그날 훈련의 사소한 세부 사항은 잊는 이유이다.",
+     "grammar": [
+      "an athlete who sleeps ~ remembers ~ but forgets: 단수 주어 athlete에 맞춘 두 동사의 병렬 (forget ×)",
+      "the moves practiced again and again: 과거분사구가 moves를 꾸밈(연습된) (practicing ×)"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "문장 삽입",
+      "지칭"
+     ],
+     "check": {
+      "ask": "분사의 꾸밈",
+      "q": "That is why an athlete who sleeps after training remembers the moves ( practiced / practicing ) again and again but forgets the minor details of the session.",
+      "a": "practiced"
+     }
+    },
+    {
+     "n": 7,
+     "chunks": [
+      [
+       "Sleep,",
+       "S"
+      ],
+      [
+       "then,",
+       "M"
+      ],
+      [
+       "plays",
+       "V"
+      ],
+      [
+       "an active role",
+       "O"
+      ],
+      [
+       "in shaping what we learn.",
+       "M"
+      ]
+     ],
+     "lit": "잠은 / 그러므로 / 한다 / 적극적인 역할을 / 우리가 배우는 것을 만들어 가는 데",
+     "ko": "그러므로 잠은 우리가 배우는 것을 만들어 가는 데 적극적인 역할을 한다.",
+     "grammar": [
+      "in shaping: 전치사 in 뒤에는 동명사 (to shape ×)",
+      "what we learn: 선행사를 품은 관계대명사 what (that ×)",
+      "play a role in ~: ~에서 역할을 하다"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "주제문",
+      "요약"
+     ],
+     "check": {
+      "ask": "전치사 뒤 동명사",
+      "q": "Sleep, then, plays an active role in ( shaping / to shape ) what we learn.",
+      "a": "shaping"
+     }
+    }
+   ],
+   "question": {
+    "ask": "다음 글의 요지로 가장 적절한 것은?",
+    "answer": "④",
+    "basis": "2번째와 7번째 문장이 잠의 적극적 역할을 말한다.",
+    "choices": [
+     [
+      "Students should sleep more than ten hours every night.",
+      false,
+      "수면 시간은 나오지 않는다."
+     ],
+     [
+      "Deep sleep is the only time when the brain is active.",
+      false,
+      "깨어 있을 때도 활동한다."
+     ],
+     [
+      "Trivial details are the first memories to be strengthened.",
+      false,
+      "사소한 것은 사라진다."
+     ],
+     [
+      "Sleep actively supports learning by sorting and strengthening memories.",
+      true,
+      "글 전체의 내용이다."
+     ],
+     [
+      "Athletes need less sleep than other people.",
+      false,
+      "글에 없다."
+     ]
+    ],
+    "choices_ko": [
+     "학생은 매일 열 시간 넘게 자야 한다.",
+     "깊은 잠은 뇌가 활동하는 유일한 시간이다.",
+     "사소한 세부 사항이 가장 먼저 강화되는 기억이다.",
+     "잠은 기억을 분류하고 강화해 학습을 적극적으로 돕는다.",
+     "운동선수는 다른 사람보다 잠이 덜 필요하다."
+    ]
+   },
+   "types": [
+    "요지·주제·제목",
+    "어법",
+    "세부 내용"
+   ],
+   "vocab": [
+    [
+     "switch off",
+     "꺼지다"
+    ],
+    [
+     "sort",
+     "분류하다"
+    ],
+    [
+     "deserve",
+     "~할 만하다"
+    ],
+    [
+     "interval",
+     "간격"
+    ],
+    [
+     "transfer",
+     "옮기다"
+    ],
+    [
+     "selective",
+     "선택적인"
+    ]
+   ],
+   "recap": {
+    "keywords": [
+     [
+      "분류",
+      "sorting"
+     ],
+     [
+      "느린 파동",
+      "slow waves"
+     ],
+     [
+      "저장 영역",
+      "storage areas"
+     ]
+    ],
+    "quote": 7,
+    "bullets": [
+     "잠자는 뇌는 경험을 분류한다.",
+     "깊은 잠에서 기억이 옮겨지고 강화된다.",
+     "잠은 배움에 적극적인 역할을 한다."
+    ],
+    "map": {
+     "center": "잠과 기억",
+     "branches": [
+      [
+       "언제 일어나나?",
+       [
+        "깊은 잠"
+       ]
+      ],
+      [
+       "무엇이 강화되나?",
+       [
+        "중요한 정보"
+       ]
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

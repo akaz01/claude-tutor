@@ -1,0 +1,471 @@
+{
+ "meta": {
+  "exam": "2028학년도 대비 실전 모의고사 영어",
+  "grade": "고3",
+  "copyright": "직접 지은 글",
+  "canvas_title": "영어 실전 모의고사 1회 (고3 샘플)",
+  "canvas_note": "직접 지은 글 10편",
+  "originals": "originals.json",
+  "source_text": "source.json",
+  "types": [
+   "요지·주제·제목",
+   "세부 내용",
+   "어법",
+   "어휘",
+   "빈칸",
+   "무관한 문장",
+   "순서",
+   "문장 삽입",
+   "요약"
+  ]
+ },
+ "passages": [
+  {
+   "id": "M10",
+   "no": 10,
+   "type": "주제",
+   "score": 2,
+   "title_en": "Freedom Through Limits",
+   "title_ko": "제약을 통한 자유",
+   "gist": "엄격한 제약은 선택의 수를 줄여 각 결정에 주의를 모으게 하므로 상상력을 막기보다 날카롭게 한다.",
+   "summary": "하이쿠와 소네트의 형식, 세 가지 색으로 그리는 화가의 사례는 제약이 쉬운 길을 막고 각 선택의 질을 높인다는 점을 보여 준다. 제약은 상상력을 가로막지 않고 오히려 날카롭게 한다.",
+   "flow": [
+    [
+     "통념",
+     "1",
+     "자유는 규칙이 없는 것이라는 생각"
+    ],
+    [
+     "예시",
+     "2~5",
+     "시와 그림이 제약에서 나왔다"
+    ],
+    [
+     "결론",
+     "6~7",
+     "제약은 선택을 중요하게 만든다"
+    ]
+   ],
+   "sentences": [
+    {
+     "n": 1,
+     "chunks": [
+      [
+       "Beginners",
+       "S"
+      ],
+      [
+       "often assume",
+       "V"
+      ],
+      [
+       "that creative freedom means having no rules at all.",
+       "O"
+      ]
+     ],
+     "lit": "초보자들은 / 흔히 가정한다 / 창작의 자유란 규칙이 전혀 없는 것을 뜻한다고",
+     "ko": "초보자들은 흔히 창작의 자유가 규칙이 전혀 없는 것을 뜻한다고 가정한다.",
+     "grammar": [
+      "means having: mean + 동명사는 '~하는 것을 의미하다' (to have ×)",
+      "Beginners ~ assume: 복수 주어에 맞는 동사 assume"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "동명사",
+      "q": "Beginners often assume that creative freedom means ( having / to have ) no rules at all.",
+      "a": "having"
+     }
+    },
+    {
+     "n": 2,
+     "chunks": [
+      [
+       "Yet",
+       "M"
+      ],
+      [
+       "many celebrated works of art",
+       "S"
+      ],
+      [
+       "were born",
+       "V"
+      ],
+      [
+       "from strict limits.",
+       "M"
+      ]
+     ],
+     "lit": "그러나 / 많은 유명한 예술 작품들은 / 태어났다 / 엄격한 제약에서",
+     "ko": "그러나 유명한 예술 작품 가운데 상당수는 엄격한 제약에서 태어났다.",
+     "grammar": [
+      "works of art were born: 주어 works가 복수이므로 were (was ×)",
+      "celebrated: 과거분사가 형용사처럼 works를 꾸밈"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "주제문"
+     ],
+     "check": {
+      "ask": "수의 일치",
+      "q": "Yet many celebrated works of art ( were / was ) born from strict limits.",
+      "a": "were"
+     }
+    },
+    {
+     "n": 3,
+     "chunks": [
+      [
+       "The traditional haiku",
+       "S"
+      ],
+      [
+       "allows",
+       "V"
+      ],
+      [
+       "only seventeen syllables,",
+       "O"
+      ],
+      [
+       "and the sonnet",
+       "S"
+      ],
+      [
+       "demands",
+       "V"
+      ],
+      [
+       "fourteen lines with a fixed pattern of rhyme.",
+       "O"
+      ]
+     ],
+     "lit": "전통적인 하이쿠는 / 허용한다 / 겨우 열일곱 음절만 / 그리고 소네트는 / 요구한다 / 정해진 압운 형식을 가진 열네 줄을",
+     "ko": "전통적인 하이쿠는 열일곱 음절만을 허용하고, 소네트는 정해진 압운 형식을 갖춘 열네 줄을 요구한다.",
+     "grammar": [
+      "seventeen syllables: 기수 뒤에는 복수 명사 (syllable ×)",
+      "a fixed pattern of rhyme: fixed는 pattern을 꾸미는 과거분사"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "명사의 수",
+      "q": "The traditional haiku allows only seventeen ( syllables / syllable ), and the sonnet demands fourteen lines with a fixed pattern of rhyme.",
+      "a": "syllables"
+     }
+    },
+    {
+     "n": 4,
+     "chunks": [
+      [
+       "Poets who work within these forms",
+       "S"
+      ],
+      [
+       "cannot rely on",
+       "V"
+      ],
+      [
+       "easy phrases;",
+       "O"
+      ],
+      [
+       "they",
+       "S"
+      ],
+      [
+       "must search for",
+       "V"
+      ],
+      [
+       "the one word that carries the most meaning",
+       "O"
+      ],
+      [
+       "in the smallest space.",
+       "M"
+      ]
+     ],
+     "lit": "이런 형식 안에서 작업하는 시인들은 / 의존할 수 없다 / 쉬운 표현에 / 그들은 / 찾아야 한다 / 가장 많은 의미를 담은 단 하나의 단어를 / 가장 작은 공간 안에서",
+     "ko": "이런 형식 안에서 작업하는 시인들은 쉬운 표현에 기댈 수 없으며, 가장 작은 공간에서 가장 많은 의미를 담은 단 하나의 단어를 찾아야 한다.",
+     "grammar": [
+      "the one word that carries: 선행사 word가 단수이므로 carries (carry ×)",
+      "the most meaning in the smallest space: 최상급 앞에는 the"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "어법"
+     ],
+     "check": {
+      "ask": "수의 일치",
+      "q": "Poets who work within these forms cannot rely on easy phrases; they must search for the one word that ( carries / carry ) the most meaning in the smallest space.",
+      "a": "carries"
+     }
+    },
+    {
+     "n": 5,
+     "chunks": [
+      [
+       "A similar process",
+       "S"
+      ],
+      [
+       "occurs",
+       "V"
+      ],
+      [
+       "in painting,",
+       "M"
+      ],
+      [
+       "where an artist who is given only three colors",
+       "S"
+      ],
+      [
+       "is forced to notice",
+       "V"
+      ],
+      [
+       "how a single hue changes",
+       "O"
+      ],
+      [
+       "when placed beside another.",
+       "M"
+      ]
+     ],
+     "lit": "비슷한 과정이 / 일어난다 / 회화에서도 / 세 가지 색만 받은 화가는 / 어쩔 수 없이 알아차리게 된다 / 하나의 색조가 어떻게 달라지는지를 / 다른 색 옆에 놓일 때",
+     "ko": "비슷한 과정이 회화에서도 일어나는데, 세 가지 색만 받은 화가는 하나의 색조가 다른 색 옆에 놓일 때 어떻게 달라지는지 알아차리지 않을 수 없게 된다.",
+     "grammar": [
+      "is forced to notice: be forced + to부정사 (noticing ×)",
+      "when placed: 접속사 뒤 '주어 + be'가 생략된 분사구문"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "to부정사",
+      "q": "A similar process occurs in painting, where an artist who is given only three colors is forced ( to notice / noticing ) how a single hue changes when placed beside another.",
+      "a": "to notice"
+     }
+    },
+    {
+     "n": 6,
+     "chunks": [
+      [
+       "Limits",
+       "S"
+      ],
+      [
+       "narrow",
+       "V"
+      ],
+      [
+       "the number of available choices,",
+       "O"
+      ],
+      [
+       "and this narrowing",
+       "S"
+      ],
+      [
+       "directs",
+       "V"
+      ],
+      [
+       "attention",
+       "O"
+      ],
+      [
+       "to the quality of each decision.",
+       "M"
+      ]
+     ],
+     "lit": "제약은 / 좁힌다 / 선택 가능한 것들의 수를 / 그리고 이렇게 좁혀지는 것은 / 향하게 한다 / 주의를 / 각 결정의 질로",
+     "ko": "제약은 선택 가능한 것의 수를 좁히고, 이렇게 좁혀지는 것은 각 결정의 질로 주의를 향하게 한다.",
+     "grammar": [
+      "directs attention to: direct A to B는 A를 B로 향하게 하다 (for ×)",
+      "the number of available choices: the number of는 '~의 수'를 뜻함"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "요약"
+     ],
+     "check": {
+      "ask": "전치사",
+      "q": "Limits narrow the number of available choices, and this narrowing directs attention ( to / for ) the quality of each decision.",
+      "a": "to"
+     }
+    },
+    {
+     "n": 7,
+     "chunks": [
+      [
+       "Rather than blocking imagination,",
+       "M"
+      ],
+      [
+       "then,",
+       "M"
+      ],
+      [
+       "constraints",
+       "S"
+      ],
+      [
+       "can sharpen",
+       "V"
+      ],
+      [
+       "it",
+       "O"
+      ],
+      [
+       "by making every choice matter.",
+       "M"
+      ]
+     ],
+     "lit": "상상력을 막기보다는 / 그러므로 / 제약은 / 날카롭게 할 수 있다 / 그것을 / 모든 선택이 중요해지게 함으로써",
+     "ko": "그러므로 제약은 상상력을 가로막기보다, 모든 선택이 중요해지게 함으로써 오히려 상상력을 날카롭게 할 수 있다.",
+     "grammar": [
+      "Rather than blocking: rather than 뒤에 동명사 (blocked ×). 문장 맨 앞에서는 동사원형 block도 쓸 수 있음",
+      "making every choice matter: make + 목적어 + 동사원형"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "주제문",
+      "요약"
+     ],
+     "check": {
+      "ask": "동명사",
+      "q": "Rather than ( blocking / blocked ) imagination, then, constraints can sharpen it by making every choice matter.",
+      "a": "blocking"
+     }
+    }
+   ],
+   "question": {
+    "ask": "다음 글의 주제로 가장 적절한 것은?",
+    "answer": "②",
+    "basis": "1번째 문장의 통념과 7번째 문장의 결론이 대비된다.",
+    "choices": [
+     [
+      "the history of poetic forms across cultures",
+      false,
+      "역사가 아니라 제약의 효과를 다룬다."
+     ],
+     [
+      "how strict limits can sharpen creative work",
+      true,
+      "1번째와 7번째 문장이 말한다."
+     ],
+     [
+      "why beginners should avoid painting with few colors",
+      false,
+      "글은 반대로 말한다."
+     ],
+     [
+      "the importance of copying famous works of art",
+      false,
+      "모방은 나오지 않는다."
+     ],
+     [
+      "ways to make poems longer and more complex",
+      false,
+      "형식은 짧고 정해져 있다고 했다."
+     ]
+    ],
+    "choices_ko": [
+     "문화에 따른 시 형식의 역사",
+     "엄격한 제약이 창작을 날카롭게 하는 방식",
+     "초보자가 적은 색으로 그리지 말아야 하는 이유",
+     "유명 작품을 모방하는 일의 중요성",
+     "시를 더 길고 복잡하게 만드는 방법"
+    ]
+   },
+   "types": [
+    "요지·주제·제목",
+    "어법",
+    "세부 내용"
+   ],
+   "vocab": [
+    [
+     "assume",
+     "가정하다"
+    ],
+    [
+     "celebrated",
+     "유명한"
+    ],
+    [
+     "syllable",
+     "음절"
+    ],
+    [
+     "rhyme",
+     "압운(각운)"
+    ],
+    [
+     "hue",
+     "색조"
+    ],
+    [
+     "constraint",
+     "제약"
+    ]
+   ],
+   "recap": {
+    "keywords": [
+     [
+      "제약",
+      "limits"
+     ],
+     [
+      "선택의 질",
+      "quality of each decision"
+     ],
+     [
+      "상상력",
+      "imagination"
+     ]
+    ],
+    "quote": 7,
+    "bullets": [
+     "초보자는 자유를 규칙 없음으로 여긴다.",
+     "시와 그림의 제약은 선택을 좁힌다.",
+     "제약은 상상력을 날카롭게 한다."
+    ],
+    "map": {
+     "center": "제약과 창의성",
+     "branches": [
+      [
+       "제약은 무엇을 하나?",
+       [
+        "선택의 수를 좁힌다"
+       ]
+      ],
+      [
+       "그 결과는?",
+       [
+        "각 결정에 주의가 모인다"
+       ]
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,471 @@
+{
+ "meta": {
+  "exam": "2028학년도 대비 실전 모의고사 영어",
+  "grade": "고3",
+  "copyright": "직접 지은 글",
+  "canvas_title": "영어 실전 모의고사 1회 (고3 샘플)",
+  "canvas_note": "직접 지은 글 10편",
+  "originals": "originals.json",
+  "source_text": "source.json",
+  "types": [
+   "요지·주제·제목",
+   "세부 내용",
+   "어법",
+   "어휘",
+   "빈칸",
+   "무관한 문장",
+   "순서",
+   "문장 삽입",
+   "요약"
+  ]
+ },
+ "passages": [
+  {
+   "id": "M8",
+   "no": 8,
+   "type": "제목",
+   "score": 2,
+   "title_en": "Neighbors as a Hidden Safety Net",
+   "title_ko": "이웃이라는 보이지 않는 안전망",
+   "gist": "일상적으로 사람들이 만나는 장소는 위기 때 사람을 살리는 사회적 기반 시설 구실을 한다.",
+   "summary": "1995년 시카고 폭염에서 소득이 비슷한데도 피해가 달랐다. 연구자들은 보도, 가게, 도서관처럼 주민이 자주 만나는 장소가 있던 동네에서 이웃이 서로의 처지를 알고 문을 두드려 살폈다고 설명했다.",
+   "flow": [
+    [
+     "사건",
+     "1~2",
+     "같은 폭염에도 동네마다 피해가 달랐다"
+    ],
+    [
+     "의문",
+     "3",
+     "돈과 냉방 너머의 원인을 찾았다"
+    ],
+    [
+     "발견",
+     "4~5",
+     "만남의 장소가 사회적 기반 시설이다"
+    ],
+    [
+     "결과",
+     "6~7",
+     "이웃이 서로를 살폈다"
+    ]
+   ],
+   "sentences": [
+    {
+     "n": 1,
+     "chunks": [
+      [
+       "In July 1995,",
+       "M"
+      ],
+      [
+       "a deadly heat wave",
+       "S"
+      ],
+      [
+       "struck",
+       "V"
+      ],
+      [
+       "Chicago,",
+       "O"
+      ],
+      [
+       "but its victims",
+       "S"
+      ],
+      [
+       "were not spread",
+       "V"
+      ],
+      [
+       "evenly across the city.",
+       "M"
+      ]
+     ],
+     "lit": "1995년 7월에 / 치명적인 폭염이 / 덮쳤다 / 시카고를 / 그러나 그 희생자들은 / 퍼져 있지 않았다 / 도시 전체에 고르게",
+     "ko": "1995년 7월 치명적인 폭염이 시카고를 덮쳤지만, 희생자들은 도시 전역에 고르게 퍼져 있지 않았다.",
+     "grammar": [
+      "a deadly heat wave struck: 과거의 사건이므로 과거 시제",
+      "its victims were not spread: 주어 victims가 복수이므로 were (was ×)"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "수의 일치",
+      "q": "In July 1995, a deadly heat wave struck Chicago, but its victims ( were / was ) not spread evenly across the city.",
+      "a": "were"
+     }
+    },
+    {
+     "n": 2,
+     "chunks": [
+      [
+       "Some poor neighborhoods",
+       "S"
+      ],
+      [
+       "lost",
+       "V"
+      ],
+      [
+       "very few residents,",
+       "O"
+      ],
+      [
+       "while others with nearly identical incomes and housing",
+       "S"
+      ],
+      [
+       "suffered",
+       "V"
+      ],
+      [
+       "terribly.",
+       "M"
+      ]
+     ],
+     "lit": "일부 가난한 동네는 / 잃었다 / 아주 적은 주민을 / 반면 소득과 주거 수준이 거의 같은 다른 동네는 / 겪었다 / 끔찍하게",
+     "ko": "일부 가난한 동네는 주민을 거의 잃지 않은 반면, 소득과 주거 수준이 거의 같은 다른 동네는 끔찍한 피해를 입었다.",
+     "grammar": [
+      "very few residents: 셀 수 있는 복수 명사 앞에는 few (little ×)",
+      "suffered terribly: 동사를 꾸미는 말은 부사 terribly"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "순서"
+     ],
+     "check": {
+      "ask": "수량 형용사",
+      "q": "Some poor neighborhoods lost very ( few / little ) residents, while others with nearly identical incomes and housing suffered terribly.",
+      "a": "few"
+     }
+    },
+    {
+     "n": 3,
+     "chunks": [
+      [
+       "This puzzle",
+       "S"
+      ],
+      [
+       "led",
+       "V"
+      ],
+      [
+       "sociologists",
+       "O"
+      ],
+      [
+       "to look beyond",
+       "C"
+      ],
+      [
+       "the usual explanations of money and air conditioning.",
+       "O"
+      ]
+     ],
+     "lit": "이 수수께끼는 / 하게 했다 / 사회학자들이 / 너머를 보도록 / 돈과 에어컨이라는 흔한 설명의",
+     "ko": "이 수수께끼 때문에 사회학자들은 돈과 에어컨이라는 흔한 설명 너머로 눈을 돌리게 되었다.",
+     "grammar": [
+      "led sociologists to look: lead + 목적어 + to부정사 (looking ×)",
+      "This puzzle: 앞 문장의 내용을 가리키는 지시어"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "순서",
+      "지칭"
+     ],
+     "check": {
+      "ask": "목적격보어",
+      "q": "This puzzle led sociologists ( to look / looking ) beyond the usual explanations of money and air conditioning.",
+      "a": "to look"
+     }
+    },
+    {
+     "n": 4,
+     "chunks": [
+      [
+       "They",
+       "S"
+      ],
+      [
+       "discovered",
+       "V"
+      ],
+      [
+       "that the safer areas had lively sidewalks, small shops, and public libraries",
+       "O"
+      ],
+      [
+       "where residents regularly met and talked.",
+       "M"
+      ]
+     ],
+     "lit": "그들은 / 발견했다 / 더 안전한 지역에는 활기찬 보도, 작은 가게, 공공 도서관이 있었다는 것을 / 주민들이 정기적으로 모여 대화하던",
+     "ko": "그들은 더 안전한 지역에 주민들이 정기적으로 모여 대화를 나누던 활기찬 보도, 작은 가게, 공공 도서관이 있었음을 발견했다.",
+     "grammar": [
+      "public libraries where residents ~: 장소 선행사 뒤 관계부사 where (which ×)",
+      "met and talked: 과거 동사 두 개가 and로 이어진 병렬"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "순서"
+     ],
+     "check": {
+      "ask": "관계부사",
+      "q": "They discovered that the safer areas had lively sidewalks, small shops, and public libraries ( where / which ) residents regularly met and talked.",
+      "a": "where"
+     }
+    },
+    {
+     "n": 5,
+     "chunks": [
+      [
+       "Such places,",
+       "S"
+      ],
+      [
+       "the researchers argued,",
+       "M"
+      ],
+      [
+       "form",
+       "V"
+      ],
+      [
+       "a kind of social infrastructure",
+       "O"
+      ],
+      [
+       "that is as important as roads or power lines",
+       "M"
+      ],
+      [
+       "in a crisis.",
+       "M"
+      ]
+     ],
+     "lit": "그런 장소들은 / 연구자들이 주장했듯 / 이룬다 / 일종의 사회적 기반 시설을 / 도로나 송전선만큼 중요한 / 위기 상황에서",
+     "ko": "연구자들은 그런 장소가 위기 상황에서 도로나 송전선만큼 중요한 일종의 사회적 기반 시설을 이룬다고 주장했다.",
+     "grammar": [
+      "as important as: 원급 비교 as + 원급 + as (more important ×)",
+      "Such places: 앞 문장의 장소들을 가리키는 말"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "주제문",
+      "지칭"
+     ],
+     "check": {
+      "ask": "원급 비교",
+      "q": "Such places, the researchers argued, form a kind of social infrastructure that is as ( important / more important ) as roads or power lines in a crisis.",
+      "a": "important"
+     }
+    },
+    {
+     "n": 6,
+     "chunks": [
+      [
+       "Thanks to these everyday encounters,",
+       "M"
+      ],
+      [
+       "neighbors",
+       "S"
+      ],
+      [
+       "knew",
+       "V"
+      ],
+      [
+       "who lived alone, who was ill, and who might need help.",
+       "O"
+      ]
+     ],
+     "lit": "이런 일상적인 만남 덕분에 / 이웃들은 / 알았다 / 누가 혼자 살고, 누가 아프며, 누가 도움이 필요할지를",
+     "ko": "이런 일상적인 만남 덕분에 이웃들은 누가 혼자 살고, 누가 아프며, 누가 도움이 필요할지를 알고 있었다.",
+     "grammar": [
+      "Thanks to: ~ 덕분에, 전치사 to를 쓴다 (Thanks for ×)",
+      "who lived alone ~: 의문사 who가 이끄는 명사절이 knew의 목적어"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [
+      "순서"
+     ],
+     "check": {
+      "ask": "전치사",
+      "q": "( Thanks to / Thanks for ) these everyday encounters, neighbors knew who lived alone, who was ill, and who might need help.",
+      "a": "Thanks to"
+     }
+    },
+    {
+     "n": 7,
+     "chunks": [
+      [
+       "When the temperature rose,",
+       "M"
+      ],
+      [
+       "they",
+       "S"
+      ],
+      [
+       "simply knocked on",
+       "V"
+      ],
+      [
+       "those doors",
+       "O"
+      ],
+      [
+       "and checked,",
+       "V"
+      ],
+      [
+       "long before any official service arrived.",
+       "M"
+      ]
+     ],
+     "lit": "기온이 오르자 / 그들은 / 그저 두드렸다 / 그 집들의 문을 / 그리고 확인했다 / 어떤 공식 서비스가 도착하기 훨씬 전에",
+     "ko": "기온이 오르자 그들은 공식 서비스가 도착하기 훨씬 전에 그저 그 집들의 문을 두드리고 상태를 확인했다.",
+     "grammar": [
+      "long before: before를 꾸며 '훨씬 전에'를 뜻하는 long (very ×)",
+      "knocked on those doors and checked: 과거 동사의 병렬"
+     ],
+     "vocab": [],
+     "writing": [],
+     "flow": "",
+     "tags": [],
+     "check": {
+      "ask": "부사",
+      "q": "When the temperature rose, they simply knocked on those doors and checked, ( long / very ) before any official service arrived.",
+      "a": "long"
+     }
+    }
+   ],
+   "question": {
+    "ask": "다음 글의 제목으로 가장 적절한 것은?",
+    "answer": "④",
+    "basis": "4~5번째 문장이 만남의 장소를, 6~7번째 문장이 그 효과를 말한다.",
+    "choices": [
+     [
+      "Why Heat Waves Are Becoming Deadlier",
+      false,
+      "원인 분석이 아니라 동네 차이를 다룬다."
+     ],
+     [
+      "Poverty and Disaster: A Hidden Link",
+      false,
+      "소득이 비슷한데도 피해가 달랐다는 점과 어긋난다."
+     ],
+     [
+      "Technology as a Shield Against Extreme Weather",
+      false,
+      "기술은 나오지 않는다."
+     ],
+     [
+      "Everyday Meeting Places That Quietly Save Lives",
+      true,
+      "4~7번째 문장의 내용이다."
+     ],
+     [
+      "How Cities Can Replace Public Libraries",
+      false,
+      "도서관은 예시일 뿐이다."
+     ]
+    ],
+    "choices_ko": [
+     "폭염이 더 치명적으로 변하는 이유",
+     "가난과 재난의 숨은 관계",
+     "극한 날씨를 막는 방패로서의 기술",
+     "조용히 사람을 살리는 일상의 만남 장소",
+     "도시가 공공 도서관을 대체하는 방법"
+    ]
+   },
+   "types": [
+    "요지·주제·제목",
+    "어법",
+    "세부 내용"
+   ],
+   "vocab": [
+    [
+     "victim",
+     "희생자"
+    ],
+    [
+     "identical",
+     "동일한"
+    ],
+    [
+     "sociologist",
+     "사회학자"
+    ],
+    [
+     "infrastructure",
+     "기반 시설"
+    ],
+    [
+     "encounter",
+     "마주침"
+    ],
+    [
+     "official",
+     "공식적인"
+    ]
+   ],
+   "recap": {
+    "keywords": [
+     [
+      "폭염",
+      "heat wave"
+     ],
+     [
+      "사회적 기반 시설",
+      "social infrastructure"
+     ],
+     [
+      "일상의 만남",
+      "everyday encounters"
+     ]
+    ],
+    "quote": 5,
+    "bullets": [
+     "같은 폭염에도 동네별 피해가 달랐다.",
+     "주민이 만나는 장소가 안전한 동네에 있었다.",
+     "이웃은 공식 서비스보다 먼저 서로를 살폈다."
+    ],
+    "map": {
+     "center": "시카고 폭염",
+     "branches": [
+      [
+       "무엇이 달랐나?",
+       [
+        "만남의 장소 유무"
+       ]
+      ],
+      [
+       "이웃은 무엇을 했나?",
+       [
+        "문을 두드려 확인"
+       ]
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}
