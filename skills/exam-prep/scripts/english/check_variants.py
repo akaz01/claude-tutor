@@ -15,7 +15,7 @@ from collections import Counter
 sys.path[:0] = [str(Path(__file__).resolve().parent.parent / d) for d in ("common", "english", "korean", "math")]
 
 from type_basis import grade_of, judge
-from variants import build, load_set, row_of, sentence
+from variants import build, load_set, original_of, row_of, sentence
 
 MAX_DIFF = 1            # 정답 번호 수의 최대 차이
 MAX_LONGEST_RATIO = 1 / 3
@@ -68,6 +68,23 @@ def check_answers(v: dict) -> list[tuple[bool, str]]:
             (ratio <= MAX_LONGEST_RATIO, f"가장 긴 선지가 정답인 문항 {longest}/{len(written)}")]
 
 
+def check_sub_sentences(v: dict, p: dict) -> list[tuple[bool, str]]:
+    """서술형 물음이 지문 문장을 불러올 때(passage_n) 뗄 앞부분(trim)과 별표 자리(star)가 그 문장에 있는지.
+    문장을 rewrite로 바꿔 쓰면 원문에 맞춰 적은 trim·star가 조용히 빗나간다(12-12 코드 리뷰)."""
+    out = []
+    for item in v.get("items", []):
+        for s in item.get("subs", []):
+            if "passage_n" not in s:
+                continue
+            text = sentence(p, s["passage_n"])
+            where = f'[{item["no"]}] {s.get("label", "")}'.strip()
+            if s.get("trim"):
+                out.append((text.startswith(s["trim"]), f'{where} 뗄 앞부분 "{s["trim"]}"이 {s["passage_n"]}번 문장 첫머리에 있음'))
+            if s.get("star"):
+                out.append((s["star"][0] in text, f'{where} 별표 자리 "{s["star"][0]}"가 {s["passage_n"]}번 문장에 있음'))
+    return out
+
+
 def check_build(v: dict, p: dict) -> list[tuple[bool, str]]:
     errors: list[str] = []
     for it in v["items"]:
@@ -94,9 +111,9 @@ def leak_pairs(v: dict, p: dict) -> list[tuple[int, int]]:
 def run(variants_file: str) -> list[tuple[bool, str]]:
     v, blueprint, data = load_set(variants_file)
     p = data["passages"][0]
-    grades = {r["type"]: grade_of(r) for r in judge(p)}
+    grades = {r["type"]: grade_of(r) for r in judge(original_of(p))}
     pairs = leak_pairs(v, p)
-    return [*check_build(v, p), *check_types(v, blueprint, grades), *check_strips(v, blueprint, p), *check_marks(v, p),
+    return [*check_build(v, p), *check_sub_sentences(v, p), *check_types(v, blueprint, grades), *check_strips(v, blueprint, p), *check_marks(v, p),
             *check_answers(v), (not pairs, f"두 문항이 서로 답을 보이지 않음(한 쪽에 놓임){': ' + str(pairs) if pairs else ''}")]
 
 

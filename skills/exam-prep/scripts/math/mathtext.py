@@ -27,11 +27,11 @@ SPACES = {"\\,", "\\quad"}
 PRIME = "'"
 FORBIDDEN = set("#&~`\"$")                     # 한글 수식(hwpx)에서 명령이 되는 글자
 IGNORED = {"\\left", "\\right", "\\displaystyle"}
-DIRECT = {"≤": "\\le", "≥": "\\ge", "≠": "\\ne", "×": "\\times", "÷": "\\div", "·": "\\cdot", "−": "-", "±": "\\pm", "→": "\\to", "∞": "\\infty", "′": "'"}          # 바로 적은 기호
+DIRECT = {"\\%": "%", "≤": "\\le", "≥": "\\ge", "≠": "\\ne", "×": "\\times", "÷": "\\div", "·": "\\cdot", "−": "-", "±": "\\pm", "→": "\\to", "∞": "\\infty", "′": "'"}          # 바로 적은 기호
 HANGUL = re.compile(r"[가-힣]")
 OPEN, CLOSE = {"(": "(", "[": "[", "\\{": "{"}, {")": ")", "]": "]", "\\}": "}"}
 PAIR = {"(": ")", "[": "]", "{": "}", "|": "|"}
-TOKEN = re.compile(r"\\(?:text|pt|mathrm)\{[^{}]*\}|\\[A-Za-z]+|\\\\|\\[,{}]|(?!(?<=[(\[{])\d{1,3}(?:,\d{3})+\s*\\?[)\]}])\d{1,3}(?:,\d{3})+(?!\d)|\d+(?:\.\d+)?|[A-Za-z]|\s+|.")
+TOKEN = re.compile(r"\d{1,3}(?:\{,\}\d{3})+|\\(?:text|pt|mathrm)\{[^{}]*\}|\\[A-Za-z]+|\\\\|\\[,{}%]|(?!(?<=[(\[{])\d{1,3}(?:,\d{3})+\s*\\?[)\]}])\d{1,3}(?:,\d{3})+(?!\d)|\d+(?:\.\d+)?|[A-Za-z]|\s+|.")
 RAW = re.compile(r"\\(?:text|pt|mathrm)\{([^{}]*)\}")
 
 
@@ -46,9 +46,11 @@ class Node(NamedTuple):
     prime: str = ""
 
 
+
+
 class Reader:
     def __init__(self, text: str) -> None:
-        self.tokens = [DIRECT.get(t, t) for t in TOKEN.findall(text) if not t.isspace()]
+        self.tokens = [DIRECT.get(t, t) for t in (g.replace("{,}", ",") for g in TOKEN.findall(text)) if not t.isspace()]
         if any(HANGUL.search(t) and not RAW.fullmatch(t) for t in self.tokens):
             raise ValueError("수식 속 한글은 \\text{…}로")
         self.at = 0

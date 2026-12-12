@@ -1,7 +1,8 @@
 """변형 문항의 지문 조립과 자료 읽기.
 
 지문은 글을 새로 적지 않고 분석 자료의 문장 번호로 불러와 조각을 바꾼다.
-그래서 분석지와 문항의 글이 늘 같고, 고칠 곳은 분석 자료 한 곳이다.
+문장을 바꿔 쓸 때는 variants의 rewrite {문장 번호: 새 문장}에 적는다(rewritten).
+바꿔 쓰지 않은 문장은 분석지와 글이 같고 고칠 곳은 분석 자료 한 곳이다. 바꿔 쓴 문장은 rewrite 한 곳에서 고친다.
 자료: blueprint_*.json(출제 설계표) + variants_*.json(문항)
 """
 from __future__ import annotations
@@ -33,9 +34,36 @@ def open_first(name: str) -> dict[str, Any]:
 
 
 def load_set(variants_file: str) -> tuple[dict, dict, dict]:
-    """(문항 자료, 설계표, 지문 자료의 passage)."""
+    """(문항 자료, 설계표, 지문 자료의 passage). 지문은 rewrite(바꿔 쓴 문장)를 씌운 것."""
     v = open_first(variants_file)
-    return v, load(v["blueprint"]), load(v["passage"])
+    return v, load(v["blueprint"]), rewritten(load(v["passage"]), v.get("rewrite") or {})
+
+
+def rewritten(data: dict, rewrite: dict) -> dict:
+    """변형 지문: rewrite {문장 번호: 바꿔 쓴 문장}을 첫 지문에 씌운 사본(원본 자료는 그대로).
+    변형은 문항 꼴만 바꾸지 않고 문장도 바꿔 쓴다(사용자 2026-12-12 "문제 형식만 바뀌고 문장은 변형이 하나도 안됬어").
+    문항의 edit·common_edit·marks는 바꿔 쓴 문장 위에서 찾는다. 바꿔 쓴 문장의 분석(해석·문법 줄)은 원본 것이므로 뜻은 바꾸지 않는다."""
+    if not rewrite:
+        return data
+    if not isinstance(rewrite, dict):
+        raise SystemExit(f"rewrite는 {{문장 번호: 새 문장}} 꼴이어야 함: {type(rewrite).__name__}")
+    first = data["passages"][0]
+    known = {str(s["n"]) for s in first["sentences"]}
+    unknown = sorted(k for k in rewrite if str(k) not in known)
+    if unknown:
+        raise SystemExit(f"rewrite에 지문에 없는 문장 번호: {', '.join(unknown)}")
+    empty = sorted(k for k, t in rewrite.items() if not str(t).strip())
+    if empty:
+        raise SystemExit(f"rewrite의 빈 문장: {', '.join(empty)}")
+    new = {str(k): str(t).strip() for k, t in rewrite.items()}
+    sentences = [{**x, "chunks": [[new[str(x["n"])], ""]], "rewritten": True} if str(x["n"]) in new else x
+                 for x in first["sentences"]]
+    return {**data, "passages": [{**first, "sentences": sentences, "original": first}, *data["passages"][1:]]}
+
+
+def original_of(p: dict) -> dict:
+    """바꿔 쓰기 전 지문. 출제 유형 등급(type_basis.judge)은 분석지·실전예상과 같게 원본 글로 매긴다(12-12 코드 리뷰)."""
+    return p.get("original", p)
 
 
 def typeset_class() -> type:

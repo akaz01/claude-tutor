@@ -22,7 +22,7 @@ from parts import (band, date_name, ACC_SOFT, ACC_TEXT, ACC_TINT, CIRCLED, FS_NO
                    MAIN, RADIUS, ROW_HEAD, SUBJECT, TABLE_TOP, TD, TH, esc, sec_head)
 from type_basis import GRADES, fmt, grade_of, judge
 from soft import pill
-from variants import with_source, build, load, load_set, row_of, sentence, typeset_class
+from variants import with_source, build, load, load_set, original_of, row_of, sentence, typeset_class
 
 ITEM_W = 714                       # 문항 폭(쪽 너비 전체)
 GRADE_W = 44
@@ -167,7 +167,7 @@ def blueprint_rows(v: dict, blueprint: dict, grades: dict[str, str]) -> str:
 
 
 def design_page(v: dict, blueprint: dict, meta: dict, p: dict, no: int) -> str:
-    grades = {r["type"]: grade_of(r) for r in judge(p)}
+    grades = {r["type"]: grade_of(r) for r in judge(original_of(p))}
     ratio = blueprint["ratio"]
     heads = [("등급", True), ("유형", True), ("근거 문장", True), ("노릴 곳", False), ("함정", False), ("문항", True)]
     plan = table(f"{GRADE_W}px 92px 84px 1.2fr 1fr 48px", heads, blueprint_rows(v, blueprint, grades))
@@ -331,7 +331,7 @@ def lecture_blocks(item: dict, row: dict, grade: str, x: dict, p: dict, v: dict)
 
 def lecture_pages(items: list[dict], v: dict, blueprint: dict, p: dict, lec: dict) -> list[str]:
     """문항 강의를 이어 담은 쪽들(강의안 자료가 없으면 짧은 해설)."""
-    grades = {r["type"]: grade_of(r) for r in judge(p)}
+    grades = {r["type"]: grade_of(r) for r in judge(original_of(p))}
     rows = [(it, row_of(it, blueprint)) for it in items]
     # 첫머리 '쓰임 안내'는 뺐다(사용자 11-26 "쓰임 안내 문구는 빼고 진행해": 변형이 2문항이 되고 두 문항이 서로 답을 보이지 않게 검사하므로)
     if not lec:

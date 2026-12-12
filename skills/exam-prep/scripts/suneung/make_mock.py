@@ -1,16 +1,20 @@
-"""수능 꼴 실전 모의고사 한 회를 한 명령으로: 검산 → 문제지·해설지 짜기 → 넘침 검사 → PDF·hwpx 저장.
+"""수능 꼴 실전 모의고사 한 회를 한 명령으로: 공통 검사·검산 → 문제지·해설지 짜기 → 넘침 검사 → PDF·hwpx 저장.
 
 사용법(스킬 폴더에서):
-  python scripts/suneung/make_mock.py <영어|수학|통합과학> <자료.json> <저장폴더>
+  python scripts/suneung/make_mock.py <국어|수학|영어|한국사|통합사회|통합과학> <자료.json> <저장폴더>
          [--verify <검산.py>] [--name "<저장 이름>"] [--title "<맨 위 시험 이름>"] [--work <중간 폴더>] [--replace] [--no-hangul]
+         [--no-exam-marks] [--per-col <수>] [--compact]
 
+  영어 밖 과목: 먼저 공통 검사(check_mock.py: 번호·선지·정답 꼴·배점·정답 고르게·ㄱㄴㄷ 판정·오답 풀이)를 통과해야 한다.
   수학·통합과학: --verify가 꼭 있어야 한다. `python <검산.py> <자료.json>`이 끝내기 번호 0이어야 다음으로 간다
                  (본보기 examples/suneung/math/verify_mock.py, examples/suneung/science/verify_mock.py).
+  통합사회·국어·한국사: --verify를 주면 그것도 돌린다(통합사회 본보기 examples/suneung/social/verify_mock.py).
   영어: <자료.json>은 mock_<회>.json. 같은 폴더의 passage_*.json까지 validate_passage·check_mock·check_all로 검사한다.
-  --name     저장 이름 앞부분(기본 "<과목> 실전 모의고사"). 결과는 "<이름> 문제지", "<이름> 해설지"의 PDF·hwpx 네 파일.
+  --name     저장 이름 앞부분(기본 default_name). 결과는 문제지·해설지의 PDF·hwpx 네 파일(이름 꼴은 file_names: "<이름>_문제지", "<이름>_해설지").
   --work     중간 파일(캔버스·쪽 그림)을 둘 폴더. 주지 않으면 임시 폴더에 두고 끝나면 지운다.
   --replace  같은 이름의 결과(강사가 한글에서 고친 hwpx 포함)를 새것으로 바꾼다. 없으면 이미 있을 때 멈춘다(다른 회차를 덮지 않게).
   --no-hangul  한글로 쪽 수를 확인하지 않는다(자료를 고치는 동안).
+  --no-exam-marks, --per-col, --compact  학원 시험지 조판 선택: 문제지에만 넘긴다(suneung_sheet.add_layout_args).
 
 한 단계라도 실패하면 까닭을 보이고 끝내기 번호 1로 끝나며, 저장폴더에는 아무것도 두지 않는다.
 두 문서를 중간 폴더에 먼저 저장하고 둘 다 확인을 마쳐야 저장폴더로 함께 옮긴다(두 문서의 판이 어긋나지 않게).
@@ -29,7 +33,8 @@ from pathlib import Path
 
 SKILL = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
-SUBJECTS = ("영어", "수학", "통합과학")
+SUBJECTS = ("국어", "수학", "영어", "한국사", "통합사회", "통합과학")
+MUST_VERIFY = {"수학": "math", "통합과학": "science"}   # 검산 파일이 꼭 있어야 하는 과목 → 본보기 폴더
 KINDS = (("문제지", "suneung_sheet.py"), ("해설지", "suneung_key.py"))
 BAD_NAME = re.compile(r'[\\/:*?"<>|]')
 STAGE = SKILL / ".cache" / "suneung_stage"        # 두 문서를 먼저 저장하는 자리(save.py의 .cache와 같은 곳, 배포판에서 빠짐)
@@ -80,30 +85,51 @@ def verify(subject: str, data: Path, checker: Path | None) -> None:
         run(["scripts/english/check_mock.py", str(data)], "영어 문항 검사")
         run(["scripts/english/check_all.py", "all", "--data", str(folder)], "영어 검사 묶음")
         return
+    for line in run([str(HERE / "check_mock.py"), subject, str(data)], f"{subject} 공통 검사").splitlines():
+        if line.startswith("알림"):                  # 멈추지 않는 알림(선지 차례, 건너뛸 수 있는 핵심 보기)은 보여 준다
+            print(f"[{subject}] {line}", flush=True)
     if checker is None:
-        example = "math" if subject == "수학" else "science"
-        raise StepFailed(f"{subject}는 검산 파일이 있어야 함(--verify). 본보기: examples/suneung/{example}/verify_mock.py")
+        if subject in MUST_VERIFY:
+            raise StepFailed(f"{subject}는 검산 파일이 있어야 함(--verify). 본보기: examples/suneung/{MUST_VERIFY[subject]}/verify_mock.py")
+        return
     if not checker.is_file():
         raise StepFailed(f"검산 파일이 없음: {checker}")
     run([str(checker), str(data)], f"{subject} 검산")
 
 
-def typeset(subject: str, data: Path, work: Path, title: str) -> dict[str, Path]:
+def typeset(subject: str, data: Path, work: Path, title: str, layout: list[str] | None = None) -> dict[str, Path]:
     projects = {}
     for kind, tool in KINDS:
         out = work / kind
-        run([str(HERE / tool), subject, str(data), str(out), *(["--title", title] if title else [])], f"{subject} {kind} 짜기")
+        extra = (layout or []) if kind == "문제지" else []          # 조판 선택(교시·홀수형 빼기 등)은 문제지에만
+        run([str(HERE / tool), subject, str(data), str(out), *(["--title", title] if title else []), *extra], f"{subject} {kind} 짜기")
         run(["scripts/check_pages.py", str(out / "png"), str(out / "project")], f"{subject} {kind} 넘침 검사")
         projects[kind] = out / "project"
     return projects
 
 
-def edited_outputs(dest: Path, names: list[str]) -> list[str]:
-    """저장 폴더에 있는 hwpx 가운데 강사가 한글에서 고친 것."""
+def save_module():
+    """scripts/hwpx/save.py(저장 꼴 FLAT, 고친 hwpx 알아보기)."""
     hwpx_dir = str(SKILL / "scripts" / "hwpx")
     if hwpx_dir not in sys.path:
         sys.path.insert(0, hwpx_dir)
-    from save import edited
+    import save
+    return save
+
+
+def file_names(name: str) -> list[str]:
+    """두 문서의 저장 이름. 무료판(save.FLAT)은 <이름>_문제지처럼 파일 이름으로 나눈다(사용자 12-12)."""
+    flat = save_module().FLAT
+    return [f"{name}_{kind}" if flat else f"{name} {kind}" for kind, _ in KINDS]
+
+
+def default_name(subject: str) -> str:
+    return f"{subject}-실전모의고사" if save_module().FLAT else f"{subject} 실전 모의고사"
+
+
+def edited_outputs(dest: Path, names: list[str]) -> list[str]:
+    """저장 폴더에 있는 hwpx 가운데 강사가 한글에서 고친 것."""
+    edited = save_module().edited
     return [f"{n}.hwpx" for n in names if (dest / f"{n}.hwpx").exists() and edited(dest / f"{n}.hwpx")]
 
 
@@ -139,7 +165,7 @@ def check_dest(dest: Path, names: list[str], replace: bool) -> list[Path]:
 
 def save(projects: dict[str, Path], dest: Path, name: str, work: Path, replace: bool, hangul: bool) -> str:
     """두 문서를 작업 폴더에 먼저 저장하고, 둘 다 확인을 마치면 저장폴더로 함께 옮긴다(한 문서만 새 판이 되지 않게)."""
-    names = [f"{name} {kind}" for kind in projects]
+    names = [n for n, (kind, _) in zip(file_names(name), KINDS) if kind in projects]
     finals = check_dest(dest, names, replace)
     stage = STAGE / name                         # 저장 이름마다 한 자리: 저장 기록(save.py의 .cache)이 돌릴 때마다 쌓이지 않게
     shutil.rmtree(stage, ignore_errors=True)
@@ -183,14 +209,15 @@ def make(a: argparse.Namespace, work: Path) -> None:
     data = a.data.resolve()
     if not data.is_file():
         raise StepFailed(f"자료 파일이 없음: {data}")
-    name = a.name or f"{a.subject} 실전 모의고사"
+    name = a.name or default_name(a.subject)
     if BAD_NAME.search(name) or name != name.strip() or name.endswith("."):
         raise StepFailed(f"파일 이름으로 쓸 수 없는 저장 이름: {name!r} (\\ / : * ? \" < > | 와 끝의 빈칸·마침표를 뺀다)")
-    check_dest(a.dest.resolve(), [f"{name} {kind}" for kind, _ in KINDS], a.replace)     # 오래 걸리는 조판 전에 먼저
+    check_dest(a.dest.resolve(), file_names(name), a.replace)     # 오래 걸리는 조판 전에 먼저
     print(f"[{a.subject}] 검산", flush=True)
     verify(a.subject, data, a.verify.resolve() if a.verify else None)
     print(f"[{a.subject}] 문제지·해설지 짜기, 넘침 검사", flush=True)
-    projects = typeset(a.subject, data, work, a.title)
+    from suneung_sheet import layout_args
+    projects = typeset(a.subject, data, work, a.title, layout_args(a))
     print(f"[{a.subject}] 저장", flush=True)
     print(save(projects, a.dest.resolve(), name, work, a.replace, not a.no_hangul))
 
@@ -198,16 +225,19 @@ def make(a: argparse.Namespace, work: Path) -> None:
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description="수능 꼴 실전 모의고사 문제지·해설지 만들기")
-    ap.add_argument("subject", choices=SUBJECTS, metavar="과목", help="영어, 수학, 통합과학")
+    ap.add_argument("subject", choices=SUBJECTS, metavar="과목", help=", ".join(SUBJECTS))
     ap.add_argument("data", type=Path, help="자료 json(영어는 mock_<회>.json)")
     ap.add_argument("dest", type=Path, help="PDF·hwpx를 둘 폴더")
-    ap.add_argument("--verify", type=Path, help="수학·통합과학 검산 파일")
+    ap.add_argument("--verify", type=Path, help="검산 파일(수학·통합과학은 꼭, 다른 과목은 있으면)")
     ap.add_argument("--name", default="", help="저장 이름 앞부분")
     ap.add_argument("--title", default="", help="문제지 맨 위 시험 이름")
     ap.add_argument("--work", type=Path, help="중간 파일 폴더(주지 않으면 임시)")
     ap.add_argument("--replace", action="store_true", help="같은 이름의 결과(한글에서 고친 hwpx 포함)를 바꿈")
     ap.add_argument("--no-hangul", action="store_true", help="한글로 쪽 수를 확인하지 않음")
+    from suneung_sheet import add_layout_args, check_layout
+    add_layout_args(ap)
     a = ap.parse_args()
+    check_layout(a.subject, a.per_col, a.compact)                  # 검산 전에 조판 선택부터 확인
     try:
         if a.work:
             a.work.mkdir(parents=True, exist_ok=True)

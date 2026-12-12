@@ -4,7 +4,7 @@
   (0) 번호를 직접 주었는데 그 번호의 자료 파일이 하나도 없으면 문제
   (1) 있던 검사: 지문 자료(validate_passage) · 변형 점검(check_variants) · 변형 강의안(gen_variants.check_lecture)
       · 워크북(docs.check_workbook, 네 컷 four_cuts.check 포함) · 동형(gen_isomorph.check) · 문장 정리(digest.check)
-  (2) checks/*.py의 run(no, data) 모두(이름이 _로 시작하는 파일은 함께 쓰는 도구라 부르지 않는다)
+  (2) checks/*.py의 run(no, data) 모두(이름이 _로 시작하는 파일은 함께 쓰는 도구라 부르지 않는다), notes(no, data)가 있으면 그 알림도
   all이면 합본 자료(지문이 여럿인 지문 자료의 validate_passage, mock_*.json의 check_mock)와
   checks/*.py의 run_folder(data)(폴더 전체를 한 번 보는 검사)도 부른다.
 지문 자료 파일은 이름이 아니라 내용으로 찾는다(맨 위가 {"passages": [...]}인 json, checks/_data.py).
@@ -138,7 +138,8 @@ def check_modules() -> list[tuple[str, ModuleType | BaseException]]:
 def module_call(module: ModuleType | BaseException, no: str, data: Path) -> Found:
     if isinstance(module, BaseException):
         raise RuntimeError(f"검사 파일을 읽지 못함 · {type(module).__name__}: {module}")
-    return module.run(no, data), []
+    notes = module.notes(no, data) if hasattr(module, "notes") else []      # 알림(문제로 세지 않음): notes(no, data)가 있으면
+    return module.run(no, data), notes
 
 
 def guarded(name: str, call: Callable[[], Found]) -> Result:

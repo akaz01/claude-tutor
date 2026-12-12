@@ -9,7 +9,7 @@
  "items": [
   {
    "no": 1,
-   "score": 2,
+   "score": 1.5,
    "type": "통합과학1 물질과 규칙성(원소의 생성 · 스펙트럼)",
    "stem": [
     {
@@ -72,11 +72,14 @@
      540,
      656
     ]
-   }
+   },
+   "std": [
+    "[10통과1-02-01]"
+   ]
   },
   {
    "no": 2,
-   "score": 2,
+   "score": 1.5,
    "type": "통합과학1 물질과 규칙성(주기율 · 화학 결합)",
    "stem": [
     {
@@ -139,60 +142,58 @@
       7
      ]
     }
-   }
+   },
+   "std": [
+    "[10통과1-02-03]",
+    "[10통과1-02-04]"
+   ]
   },
   {
    "no": 3,
    "score": 2,
-   "type": "통합과학1 물질과 규칙성(물질의 전기적 성질)",
+   "type": "통합과학1 과학의 기초(정보의 디지털 변환)",
    "stem": [
     {
-     "t": "표는 물질 X~Z를 고체 상태와 액체 상태로 하여 전기 전도성을 조사한 결과이다. X~Z는 각각 염화 나트륨, 구리, 물 중 하나이다."
+     "t": "표는 소리를 디지털 신호로 바꾸는 두 방식 (가)와 (나)를 나타낸 것이다. 표본화는 소리 신호의 세기를 일정한 시간 간격으로 측정하는 것이고, 양자화는 측정한 값을 정해진 단계 중 하나로 나타내는 것이다."
     },
     {
      "grid": {
       "cols": [
-       70,
-       92,
-       92
+       60,
+       112,
+       100
       ],
       "head": 1,
       "rows": [
        [
-        "물질",
-        "고체 상태",
-        "액체 상태"
+        "방식",
+        "1초당 표본화 횟수",
+        "양자화 비트 수"
        ],
        [
-        "X",
-        "×",
-        "○"
+        "(가)",
+        "8000",
+        "8"
        ],
        [
-        "Y",
-        "×",
-        "×"
-       ],
-       [
-        "Z",
-        "○",
-        "○"
+        "(나)",
+        "16000",
+        "4"
        ]
       ]
-     },
-     "note": "(○: 전류가 흐름, ×: 전류가 거의 흐르지 않음)"
+     }
     },
     {
-     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 물은 불순물이 없는 순수한 물이다.)"
+     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 측정값 하나는 양자화 비트 수만큼의 비트로 나타낸다.)"
     },
     {
-     "t": "ㄱ. X는 염화 나트륨이다."
+     "t": "ㄱ. 측정값 하나를 나타낼 수 있는 단계의 수는 (가)가 (나)의 $16$배이다."
     },
     {
-     "t": "ㄴ. Z는 외부에서 힘을 가하면 쉽게 부서진다."
+     "t": "ㄴ. 1초 분량의 소리를 나타내는 데 필요한 정보량은 (나)가 (가)보다 많다."
     },
     {
-     "t": "ㄷ. Y에 X를 녹인 수용액은 전기 전도성이 없다."
+     "t": "ㄷ. 아날로그 신호를 디지털 신호로 바꾸면 복사나 전송을 여러 번 할수록 원래 신호의 값을 유지하기 어려워진다."
     }
    ],
    "choices": [
@@ -204,45 +205,43 @@
    ],
    "answer": "①",
    "solution": [
-    "고체에서는 흐르지 않고 액체에서 흐르는 X는 이온 결합 물질인 염화 나트륨, 두 상태 모두 흐르는 Z는 금속인 구리, 두 상태 모두 흐르지 않는 Y는 공유 결합 물질인 물이다.",
-    "ㄱ. X는 염화 나트륨이다. (옳음)",
-    "ㄴ. 구리는 자유 전자가 있어 힘을 가하면 부서지지 않고 얇게 펴지거나 늘어난다. 쉽게 부서지는 것은 이온 결합 물질의 성질이다. (옳지 않음)",
-    "ㄷ. 염화 나트륨을 물에 녹이면 $\\mathrm{Na}^{+}$과 $\\mathrm{Cl}^{-}$으로 나누어져 자유롭게 움직이므로 수용액은 전기 전도성이 있다. (옳지 않음)"
+    "양자화 비트 수가 $n$이면 측정값 하나를 $2^{n}$개의 단계 중 하나로 나타낼 수 있다.",
+    "ㄱ. 단계의 수는 (가)가 $2^{8}=256$, (나)가 $2^{4}=16$이므로 (가)가 (나)의 $16$배이다. (옳음)",
+    "ㄴ. 1초 분량의 정보량은 (가)가 $8000\times 8=64000$비트, (나)가 $16000\times 4=64000$비트로 같다. (옳지 않음)",
+    "ㄷ. 디지털 신호는 $0$과 $1$로 나타내므로 잡음에 강하고, 복사나 전송을 여러 번 해도 원래 값을 그대로 유지하기 쉽다. (옳지 않음)"
    ],
    "why": [
-    "② 고체에서 전류가 흐르지 않는 X를 이온 결합 물질로 알아보지 못하고, 염화 나트륨 수용액에서도 이온이 움직이지 못한다고 봄",
-    "③ 쉽게 부서지는 이온 결합 물질의 성질을 금속인 Z에 붙임",
-    "④ ㄱ을 놓치고, 이온 결합 물질의 성질을 Z에 붙이며 염화 나트륨 수용액의 전기 전도성을 부정함",
-    "⑤ 세 보기를 모두 옳다고 봄: Z는 금속이라 펴지고, 염화 나트륨 수용액은 전류가 흐름"
+    "② ㄷ만 옳다고 봄: 디지털 신호가 복사·전송을 거듭하면 값이 바뀐다고 거꾸로 보고, 단계의 수가 $2^{n}$임을 놓침",
+    "③ ㄱ, ㄴ을 옳다고 봄: 표본화 횟수가 많은 (나)의 정보량이 더 많다고 보고 양자화 비트 수를 곱하지 않음",
+    "④ ㄴ, ㄷ을 옳다고 봄: 단계의 수를 비트 수의 비($8:4$)로 보아 $2$배로 셈하고, 디지털 신호의 장점을 거꾸로 봄",
+    "⑤ 세 보기를 모두 옳다고 봄: 두 방식의 정보량이 같고, 디지털 신호는 복사·전송에도 값이 잘 유지됨"
    ],
    "facts": {
     "rows": [
      [
-      "물질",
-      "고체 상태",
-      "액체 상태"
+      "방식",
+      "1초당 표본화 횟수",
+      "양자화 비트 수"
      ],
      [
-      "X",
-      "×",
-      "○"
+      "(가)",
+      "8000",
+      "8"
      ],
      [
-      "Y",
-      "×",
-      "×"
-     ],
-     [
-      "Z",
-      "○",
-      "○"
+      "(나)",
+      "16000",
+      "4"
      ]
     ]
-   }
+   },
+   "std": [
+    "[10통과1-01-04]"
+   ]
   },
   {
    "no": 4,
-   "score": 3,
+   "score": 2.5,
    "type": "통합과학1 시스템과 상호작용(역학 시스템 · 충격량)",
    "stem": [
     {
@@ -252,7 +251,7 @@
      "fig": "<svg width=\"258\" height=\"148\" viewBox=\"0 0 300 172\" role=\"img\" aria-label=\"A, B가 받은 힘의 크기를 시간에 따라 나타낸 그래프\" style=\"display: block; margin: 0 auto\"><defs><marker id=\"ah\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L8 4L0 8z\" fill=\"#000000\"></path></marker></defs><line x1=\"40.0\" y1=\"150.0\" x2=\"290.0\" y2=\"150.0\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#ah)\"></line><line x1=\"40.0\" y1=\"150.0\" x2=\"40.0\" y2=\"10.0\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#ah)\"></line><text x=\"34.0\" y=\"158.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">0</text><text x=\"290.0\" y=\"141.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">시간(s)</text><text x=\"44.0\" y=\"4.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">힘(N)</text><polyline points=\"40.0,150.0 65.0,30.0 90.0,150.0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.4\"></polyline><polyline points=\"40.0,150.0 140.0,120.0 240.0,150.0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\"></polyline><line x1=\"40.0\" y1=\"30.0\" x2=\"65.0\" y2=\"30.0\" stroke=\"#000000\" stroke-width=\"0.8\" stroke-dasharray=\"2 2\"></line><line x1=\"40.0\" y1=\"120.0\" x2=\"140.0\" y2=\"120.0\" stroke=\"#000000\" stroke-width=\"0.8\" stroke-dasharray=\"2 2\"></line><text x=\"31.0\" y=\"30.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">40</text><text x=\"31.0\" y=\"120.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">10</text><text x=\"90.0\" y=\"161.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">0.01</text><text x=\"240.0\" y=\"161.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">0.04</text><text x=\"74.0\" y=\"28.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; \">A</text><text x=\"152.0\" y=\"112.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; \">B</text></svg>"
     },
     {
-     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 충돌하는 동안 중력과 공기 저항은 무시한다.) [3점]"
+     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 충돌하는 동안 중력과 공기 저항은 무시한다.)"
     },
     {
      "t": "ㄱ. 충돌 직전 A의 속력은 $2\\,\\mathrm{m/s}$이다."
@@ -314,11 +313,14 @@
       0
      ]
     ]
-   }
+   },
+   "std": [
+    "[10통과1-03-04]"
+   ]
   },
   {
    "no": 5,
-   "score": 3,
+   "score": 2,
    "type": "통합과학1 시스템과 상호작용(지구 시스템 · 물의 순환)",
    "stem": [
     {
@@ -328,7 +330,7 @@
      "fig": "<svg width=\"265\" height=\"175\" viewBox=\"0 0 308 204\" role=\"img\" aria-label=\"물의 순환 모식도\" style=\"display: block; margin: 0 auto\"><defs><marker id=\"ah\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L8 4L0 8z\" fill=\"#000000\"></path></marker></defs><rect x=\"8.0\" y=\"6.0\" width=\"292.0\" height=\"50.0\" fill=\"#EFEFEF\" stroke=\"#000000\" stroke-width=\"1\"></rect><line x1=\"154.0\" y1=\"6.0\" x2=\"154.0\" y2=\"56.0\" stroke=\"#000000\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></line><text x=\"76.0\" y=\"20.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; font-weight: 700; \">육지 상공의 대기</text><text x=\"232.0\" y=\"20.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; font-weight: 700; \">해양 상공의 대기</text><line x1=\"190.0\" y1=\"43.0\" x2=\"118.0\" y2=\"43.0\" stroke=\"#000000\" stroke-width=\"1.2\" marker-end=\"url(#ah)\"></line><text x=\"172.0\" y=\"35.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; font-style: italic; \">B</text><rect x=\"8.0\" y=\"128.0\" width=\"136.0\" height=\"38.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"></rect><text x=\"76.0\" y=\"147.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">육지</text><rect x=\"164.0\" y=\"128.0\" width=\"136.0\" height=\"38.0\" fill=\"#E2E2E2\" stroke=\"#000000\" stroke-width=\"1\"></rect><text x=\"232.0\" y=\"147.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">해양</text><line x1=\"30.0\" y1=\"58.0\" x2=\"30.0\" y2=\"126.0\" stroke=\"#000000\" stroke-width=\"1.2\" marker-end=\"url(#ah)\"></line><text x=\"36.0\" y=\"86.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">강수</text><text x=\"36.0\" y=\"101.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">111</text><line x1=\"120.0\" y1=\"126.0\" x2=\"120.0\" y2=\"58.0\" stroke=\"#000000\" stroke-width=\"1.2\" marker-end=\"url(#ah)\"></line><text x=\"114.0\" y=\"86.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">증발산</text><text x=\"114.0\" y=\"101.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">71</text><line x1=\"188.0\" y1=\"58.0\" x2=\"188.0\" y2=\"126.0\" stroke=\"#000000\" stroke-width=\"1.2\" marker-end=\"url(#ah)\"></line><text x=\"194.0\" y=\"86.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">강수</text><text x=\"194.0\" y=\"101.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">385</text><line x1=\"280.0\" y1=\"126.0\" x2=\"280.0\" y2=\"58.0\" stroke=\"#000000\" stroke-width=\"1.2\" marker-end=\"url(#ah)\"></line><text x=\"274.0\" y=\"86.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">증발</text><text x=\"274.0\" y=\"101.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">425</text><line x1=\"96.0\" y1=\"184.0\" x2=\"212.0\" y2=\"184.0\" stroke=\"#000000\" stroke-width=\"1.2\" marker-end=\"url(#ah)\"></line><text x=\"154.0\" y=\"196.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; font-style: italic; \">A</text></svg>"
     },
     {
-     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점]"
+     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
     },
     {
      "t": "ㄱ. A는 $50$이다."
@@ -366,7 +368,10 @@
     "land_evap": 71,
     "sea_rain": 385,
     "sea_evap": 425
-   }
+   },
+   "std": [
+    "[10통과1-03-01]"
+   ]
   },
   {
    "no": 6,
@@ -426,21 +431,24 @@
       "ea": "E1"
      }
     }
-   }
+   },
+   "std": [
+    "[10통과1-03-05]"
+   ]
   },
   {
    "no": 7,
-   "score": 3,
+   "score": 2,
    "type": "통합과학2 변화와 다양성(지질 시대)",
    "stem": [
     {
-     "t": "그림 (가)는 어느 지역의 지층 단면을, (나)는 (가)의 지층에서 산출되는 화석의 생존 시기를 나타낸 것이다. A~D는 퇴적층이고, E는 화성암이다."
+     "t": "그림 (가)는 어느 지역의 지층 단면을, (나)는 (가)의 지층에서 산출되는 화석의 생존 시기를 나타낸 것이다. A~D는 퇴적층이다."
     },
     {
      "pair": [
       [
        {
-        "fig": "<svg width=\"114\" height=\"134\" viewBox=\"0 0 132 156\" role=\"img\" aria-label=\"지층 단면\" style=\"display: block; margin: 0 auto\"><rect x=\"4.0\" y=\"6.0\" width=\"124.0\" height=\"30.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"></rect><text x=\"18.0\" y=\"21.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">A</text><text x=\"98.0\" y=\"21.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">화폐석</text><rect x=\"4.0\" y=\"36.0\" width=\"124.0\" height=\"34.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"></rect><text x=\"18.0\" y=\"53.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">B</text><text x=\"98.0\" y=\"53.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">암모나이트</text><rect x=\"4.0\" y=\"70.0\" width=\"124.0\" height=\"38.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"></rect><text x=\"18.0\" y=\"89.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">C</text><text x=\"98.0\" y=\"89.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">삼엽충</text><rect x=\"4.0\" y=\"108.0\" width=\"124.0\" height=\"42.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"></rect><text x=\"18.0\" y=\"129.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">D</text><text x=\"98.0\" y=\"129.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">삼엽충</text><path d=\"M34,150 L38,122 L32,98 L42,80 L45,70 L53,70 L59,86 L55,108 L62,130 L60,150 Z\" fill=\"#C8C8C8\" stroke=\"#000000\" stroke-width=\"1.2\"></path><text x=\"47.0\" y=\"112.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">E</text><rect x=\"4.6\" y=\"68.4\" width=\"122.8\" height=\"3.2\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"0\"></rect><path d=\"M4,70 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0 q3,-3 6,0 q3,3 6,0\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.2\"></path></svg>"
+        "fig": "<svg width=\"114\" height=\"134\" viewBox=\"0 0 132 156\" role=\"img\" aria-label=\"지층 단면\" style=\"display: block; margin: 0 auto\"><rect x=\"4.0\" y=\"6.0\" width=\"124.0\" height=\"30.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"></rect><text x=\"18.0\" y=\"21.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">A</text><text x=\"98.0\" y=\"21.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">화폐석</text><rect x=\"4.0\" y=\"36.0\" width=\"124.0\" height=\"34.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"></rect><text x=\"18.0\" y=\"53.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">B</text><text x=\"98.0\" y=\"53.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">암모나이트</text><rect x=\"4.0\" y=\"70.0\" width=\"124.0\" height=\"38.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"></rect><text x=\"18.0\" y=\"89.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">C</text><text x=\"98.0\" y=\"89.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">삼엽충</text><rect x=\"4.0\" y=\"108.0\" width=\"124.0\" height=\"42.0\" fill=\"#FFFFFF\" stroke=\"#000000\" stroke-width=\"1\"></rect><text x=\"18.0\" y=\"129.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 13.2px; font-weight: 700; \">D</text><text x=\"98.0\" y=\"129.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">삼엽충</text></svg>"
        }
       ],
       [
@@ -455,7 +463,7 @@
      ]
     },
     {
-     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점]"
+     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 지층은 역전되지 않았다.)"
     },
     {
      "t": "ㄱ. B는 중생대에 퇴적되었다."
@@ -464,7 +472,7 @@
      "t": "ㄴ. C가 퇴적된 후 B가 퇴적되기 전까지의 기간에 생물의 대멸종이 있었다."
     },
     {
-     "t": "ㄷ. E는 C보다 먼저 형성되었다."
+     "t": "ㄷ. C와 D는 서로 다른 대(代)에 퇴적되었다."
     }
    ],
    "choices": [
@@ -479,13 +487,13 @@
     "(나)에서 삼엽충은 고생대, 암모나이트는 중생대, 화폐석은 신생대에만 살았다.",
     "ㄱ. B에서 암모나이트 화석이 나오므로 B는 중생대에 퇴적되었다. (옳음)",
     "ㄴ. C는 고생대, B는 중생대 지층이므로 그 사이에 고생대 말의 대멸종이 있었다. (옳음)",
-    "ㄷ. E는 D와 C를 뚫고 들어간 화성암이므로 C가 퇴적된 뒤에 형성되었다. 또 B와 C 사이의 부정합면(침식면)에서 잘려 B에 덮여 있으므로 B가 퇴적되기 전에 형성되었다. (옳지 않음)"
+    "ㄷ. C와 D에서는 모두 삼엽충 화석이 나오므로 둘 다 고생대에 퇴적되었다. (옳지 않음)"
    ],
    "why": [
     "① 고생대에서 중생대로 넘어갈 때의 대멸종을 지층 경계와 잇지 못해 ㄴ을 버림",
-    "② 암모나이트의 생존 시기를 잘못 읽어 ㄱ을 버리고, 관입암이 뚫은 지층보다 먼저 생겼다고 거꾸로 봄",
-    "④ ㄱ의 화석과 시대를 잘못 짝짓고, 관입암이 뚫은 지층보다 먼저 생겼다고 거꾸로 봄",
-    "⑤ 아래에 있는 관입암 E가 C보다 먼저 생겼다고 봄(관입한 암석은 뚫은 지층보다 나중에 생김)"
+    "② 암모나이트의 생존 시기를 잘못 읽어 ㄱ을 버리고, 같은 화석이 나오는 C와 D를 다른 시대로 봄",
+    "④ ㄱ의 화석과 시대를 잘못 짝짓고, 삼엽충이 나오는 C와 D를 다른 시대로 봄",
+    "⑤ 위아래로 맞닿은 지층은 늘 다른 대(代)에 쌓였다고 봄(C와 D는 모두 삼엽충이 나오는 고생대 지층)"
    ],
    "facts": {
     "layers": [
@@ -522,18 +530,6 @@
       "fossil": "삼엽충"
      }
     ],
-    "unconformity": [
-     "B",
-     "C"
-    ],
-    "intrusion": {
-     "name": "E",
-     "cuts": [
-      "D",
-      "C"
-     ],
-     "cut_off_by": "unconformity"
-    },
     "eras": [
      "고생대",
      "중생대",
@@ -544,7 +540,10 @@
      "암모나이트": "중생대",
      "화폐석": "신생대"
     }
-   }
+   },
+   "std": [
+    "[10통과2-01-01]"
+   ]
   },
   {
    "no": 8,
@@ -555,7 +554,7 @@
      "t": "그림은 어떤 세균 집단에 항생제를 처리하였을 때 시간에 따른 내성 세균과 비내성 세균의 개체 수를, 아래는 이에 대해 학생 A~C가 나눈 대화를 나타낸 것이다."
     },
     {
-     "fig": "<svg width=\"258\" height=\"151\" viewBox=\"0 0 300 176\" role=\"img\" aria-label=\"항생제 처리 후 내성 세균과 비내성 세균의 개체 수 변화\" style=\"display: block; margin: 0 auto\"><defs><marker id=\"ah\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L8 4L0 8z\" fill=\"#000000\"></path></marker></defs><line x1=\"30.0\" y1=\"154.0\" x2=\"292.0\" y2=\"154.0\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#ah)\"></line><line x1=\"30.0\" y1=\"154.0\" x2=\"30.0\" y2=\"14.0\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#ah)\"></line><text x=\"24.0\" y=\"162.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">0</text><text x=\"290.0\" y=\"168.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">시간</text><text x=\"34.0\" y=\"8.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">개체 수</text><path d=\"M30,50 L120,50 C150,54 160,140 200,146 L280,147\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.4\"></path><path d=\"M30,132 L120,132 C160,130 180,70 230,62 L280,60\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\"></path><line x1=\"120.0\" y1=\"154.0\" x2=\"120.0\" y2=\"26.0\" stroke=\"#000000\" stroke-width=\"0.8\" stroke-dasharray=\"2 2\"></line><line x1=\"230.0\" y1=\"154.0\" x2=\"230.0\" y2=\"26.0\" stroke=\"#000000\" stroke-width=\"0.8\" stroke-dasharray=\"2 2\"></line><text x=\"120.0\" y=\"166.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; \"><tspan font-style=\"italic\">t</tspan><tspan dy=\"3\" font-size=\"0.72em\">1</tspan><tspan dy=\"-3\"> </tspan></text><text x=\"230.0\" y=\"166.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; \"><tspan font-style=\"italic\">t</tspan><tspan dy=\"3\" font-size=\"0.72em\">2</tspan><tspan dy=\"-3\"> </tspan></text><text x=\"120.0\" y=\"20.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">항생제 처리</text><text x=\"70.0\" y=\"40.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">비내성 세균</text><text x=\"266.0\" y=\"50.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">내성 세균</text></svg>"
+     "fig": "<svg width=\"258\" height=\"151\" viewBox=\"0 0 300 176\" role=\"img\" aria-label=\"항생제 처리 후 내성 세균과 비내성 세균의 개체 수 변화\" style=\"display: block; margin: 0 auto\"><defs><marker id=\"ah\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L8 4L0 8z\" fill=\"#000000\"></path></marker></defs><line x1=\"30.0\" y1=\"154.0\" x2=\"292.0\" y2=\"154.0\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#ah)\"></line><line x1=\"30.0\" y1=\"154.0\" x2=\"30.0\" y2=\"14.0\" stroke=\"#000000\" stroke-width=\"1\" marker-end=\"url(#ah)\"></line><text x=\"24.0\" y=\"162.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">0</text><text x=\"290.0\" y=\"168.0\" fill=\"#000000\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">시간</text><text x=\"34.0\" y=\"8.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 11.0px; \">개체 수</text><path d=\"M30,50 L120,50 C150,54 160,140 200,146 L280,147\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.4\"></path><path d=\"M30,132 L120,132 C160,130 180,70 230,62 L280,60\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\"></path><line x1=\"120.0\" y1=\"154.0\" x2=\"120.0\" y2=\"26.0\" stroke=\"#000000\" stroke-width=\"0.8\" stroke-dasharray=\"2 2\"></line><line x1=\"230.0\" y1=\"154.0\" x2=\"230.0\" y2=\"26.0\" stroke=\"#000000\" stroke-width=\"0.8\" stroke-dasharray=\"2 2\"></line><text x=\"120.0\" y=\"166.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; \"><tspan font-style=\"italic\">t</tspan><tspan dy=\"3\" font-size=\"0.72em\">1</tspan><tspan dy=\"-3\"> </tspan></text><text x=\"230.0\" y=\"166.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 12.1px; \"><tspan font-style=\"italic\">t</tspan><tspan dy=\"3\" font-size=\"0.72em\">2</tspan><tspan dy=\"-3\"> </tspan></text><text x=\"120.0\" y=\"20.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">항생제 처리</text><text x=\"70.0\" y=\"40.0\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">비내성 세균</text><text x=\"236.0\" y=\"50.0\" fill=\"#000000\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family: 'Noto Serif KR', 'Batang', serif; font-size: 10.5px; \">내성 세균</text></svg>"
     },
     {
      "talk": [
@@ -659,11 +658,14 @@
       ]
      ]
     }
-   }
+   },
+   "std": [
+    "[10통과2-01-02]"
+   ]
   },
   {
    "no": 9,
-   "score": 3,
+   "score": 2.5,
    "type": "통합과학2 변화와 다양성(화학 변화 · 산과 염기의 중화 반응)",
    "stem": [
     {
@@ -692,7 +694,7 @@
      ]
     },
     {
-     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 혼합 전과 후 온도는 같고, 물의 자동 이온화는 무시한다.) [3점]"
+     "t": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 혼합 전과 후 온도는 같고, 물의 자동 이온화는 무시한다.)"
     },
     {
      "t": "ㄱ. Ⅰ은 산성이다."
@@ -830,7 +832,10 @@
       90
      ]
     ]
-   }
+   },
+   "std": [
+    "[10통과2-01-04]"
+   ]
   },
   {
    "no": 10,
@@ -982,7 +987,10 @@
       "3"
      ]
     ]
-   }
+   },
+   "std": [
+    "[10통과2-02-05]"
+   ]
   }
  ]
 }

@@ -64,11 +64,14 @@ def item3(rep, it):
 
 
 def item4(rep, it):
-    found = [(a, d) for a in INTS for d in INTS if a + 2 * d == 5 and a + 6 * d == 17]
-    rep.check("4번 수열이 하나", len(found) == 1, found)
-    a, d = found[0]
-    pick(rep, it, sum(a + k * d for k in range(10)))
-    check_lines(rep, "4번", it["solution"], {"a_": lambda n: Fraction(3 * n - 4), "d": Fraction(3)}, least=8)
+    """표준정규분포표 대신 오차 함수로 P(46<=X<=58)을 구하고(표는 넷째 자리 반올림), 표 값의 합과 견준다."""
+    cdf = lambda x: 0.5 * (1 + math.erf((x - 50) / (4 * math.sqrt(2))))  # noqa: E731
+    exact = cdf(58) - cdf(46)
+    table = {1.0: 0.3413, 2.0: 0.4772}
+    rep.check("4번 표 값이 오차 함수와 맞음", all(abs(0.5 * math.erf(z / math.sqrt(2)) - v) < 6e-5 for z, v in table.items()), table)
+    rep.check("4번 표로 구한 값과 정확한 값의 차가 작음", abs(exact - (table[1.0] + table[2.0])) < 2e-4, exact)
+    pick(rep, it, table[1.0] + table[2.0], 1e-9)
+    check_lines(rep, "4번", it["solution"], {}, least=3)
 
 
 def item5(rep, it):
@@ -188,7 +191,7 @@ def main() -> int:
     rep.check("5지선다 정답 번호가 같은 것 3개 이상 없음", len(marks) == 7 and max(marks.count(m) for m in set(marks)) <= 2, marks)
     rep.check("1~7번 선지 다섯, 8~10번 단답형", all(len(it["choices"]) == 5 for it in its[:7]) and all(not it["choices"] for it in its[7:]))
     rep.check("단답형 답이 1~999 자연수", all(1 <= stated(it) <= 999 and stated(it).denominator == 1 for it in its[7:]))
-    rep.check("배점 2·2·3·3·3·3·4 / 3·4·4", [it["score"] for it in its] == [2, 2, 3, 3, 3, 3, 4, 3, 4, 4])
+    rep.check("배점 2·2·3·3·3·3·3 / 3·4·4", [it["score"] for it in its] == [2, 2, 3, 3, 3, 3, 3, 3, 4, 4])   # 12-12 검토: 7번은 3점 수준
     rep.check("2점 문항에도 [2점] 표시", all("[2점]" in it["stem"][-1]["t"] for it in its if it["score"] == 2))
     answers = [it["answer"] for it in its[:7]]
     rep.check("5지선다 정답 번호가 ①~⑤에 모두 있고 한 번호가 둘을 넘지 않음", all(1 <= answers.count(c) <= 2 for c in "①②③④⑤"), answers)

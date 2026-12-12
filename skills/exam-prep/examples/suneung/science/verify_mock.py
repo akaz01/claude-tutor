@@ -21,6 +21,7 @@ MARK = re.compile(r"\((옳음|옳지 않음)\)\s*$")
 
 # 계산으로 정할 수 없고 개념(교과 지식)으로 정하는 판정: {문항: {표시: (참거짓, 까닭)}}
 CONCEPT = {
+    3: {"ㄷ": (False, "디지털 신호는 0과 1로 나타내 잡음에 강하므로 복사·전송을 거듭해도 원래 값을 유지하기 쉽다")},
     8: {"B": (False, "항생제는 변이를 일으키지 않고 이미 있던 내성 세균을 선택할 뿐이다(자연 선택)")},
 }
 
@@ -66,12 +67,10 @@ def item2(it: dict) -> list[bool]:
 
 
 def item3(it: dict) -> list[bool]:
-    """전기 전도성 표에서 물질을 정한다: 이온 결합(고체 ×, 액체 ○), 금속(둘 다 ○), 공유 결합(둘 다 ×)."""
-    kind = {"×○": "염화 나트륨", "○○": "구리", "××": "물"}
-    who = {row[0]: kind[row[1] + row[2]] for row in grid_of(it)[1:]}
-    brittle = {"염화 나트륨": True, "구리": False, "물": False}
-    conducts = who["X"] == "염화 나트륨" and who["Y"] == "물"               # 물에 이온 결합 물질을 녹이면 이온이 움직임
-    return [who["X"] == "염화 나트륨", brittle[who["Z"]], not conducts]
+    """디지털 변환: 양자화 비트 수 n이면 단계 2^n, 1초 정보량 = 표본화 횟수 × 비트 수. ㄷ은 개념(디지털은 복사·전송에 강함)."""
+    rows = {r[0]: (int(r[1]), int(r[2])) for r in grid_of(it)[1:]}
+    (ra, ba), (rb, bb) = rows["(가)"], rows["(나)"]
+    return [2 ** ba == 16 * 2 ** bb, rb * bb > ra * ba, CONCEPT[3]["ㄷ"][0]]
 
 
 def item4(it: dict) -> list[bool]:
@@ -108,16 +107,13 @@ def item6(it: dict) -> list[bool]:
 
 
 def item7(it: dict) -> list[bool]:
-    """지층: 화석으로 시대를 정하고, 관입·부정합 관계에서 E의 형성 시기(앞뒤)를 계산한다."""
+    """지층: 화석으로 층마다 지질 시대를 정해 판정한다(관입 관계는 지구과학Ⅰ이라 묻지 않음, 12-12 검토)."""
     f = it["facts"]
     layers = {L["name"]: L for L in f["layers"]}
     age = {n: r for r, n in enumerate(sorted(layers, key=lambda n: -layers[n]["y"][1]))}   # 아래(y 큼)일수록 먼저 쌓임
     era = {n: f["eras"].index(f["fossil_era"][L["fossil"]]) for n, L in layers.items()}
-    intr = f["intrusion"]
-    lower = max(age[n] for n in intr["cuts"])                               # E는 뚫린 지층이 쌓인 뒤에 생김
-    upper = age[f["unconformity"][0]] if intr["cut_off_by"] == "unconformity" else len(age)   # 부정합면에서 잘려 위 지층에 덮임
-    assert lower < upper, "관입 관계가 모순"
-    return [f["eras"][era["B"]] == "중생대", era["B"] > era["C"], upper <= age["C"]]
+    assert all(age[a] > age[b] for a, b in zip("ABC", "BCD")), "위 지층일수록 나중에 쌓임"
+    return [f["eras"][era["B"]] == "중생대", era["B"] > era["C"], era["C"] != era["D"]]
 
 
 def at(pts: list, x: float) -> Fraction:
@@ -279,7 +275,8 @@ def main() -> int:
         check_item(rep, it)
     answers = [it["answer"] for it in data["items"]]
     rep.check("정답 번호 고름(번호마다 2개)", all(answers.count(c) == 2 for c in CIRCLED), answers)
-    rep.check("[3점] 표시와 배점", all(sum("[3점]" in x.get("t", "") for x in it["stem"]) == (it["score"] == 3) for it in data["items"]))
+    rep.check("배점 1.5·2·2.5(2028 체제), 발문에 배점 표시를 직접 쓰지 않음",
+              all(it["score"] in (1.5, 2, 2.5) and not any("점]" in x.get("t", "") for x in it["stem"]) for it in data["items"]))
     print(f"틀린 것 {rep.failed}개")
     return 1 if rep.failed else 0
 

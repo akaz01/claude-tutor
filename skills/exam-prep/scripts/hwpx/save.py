@@ -55,6 +55,19 @@ PASSING = re.compile(r"Timeout \d+ms exceeded|Target page, context or browser ha
                      r"|Target crashed|Connection closed while reading from the driver")   # 뒤의 둘: 쪽 그리개·구동기가 죽음(메모리, 리뷰 11-26)
 
 
+# 크롬은 스킬 안 글꼴을 Type3 꼴로 넣는다. garbage 3 이상(같은 객체 합치기)은 글꼴끼리 글자 모양을 섞어
+# '홀수형'이 ' 수형', '통합사회'가 '통합사N'으로 찍혔다(12-12 검토에서 발견). 쓰지 않는 객체만 지운다.
+PDF_GARBAGE = 2
+
+
+def same_text(sources: list[str], doc: Any, what: str) -> None:
+    """합친 PDF의 쪽마다 글자가 낱장과 같은지. 다르면 멈춘다(글자가 바뀐 PDF를 내보내지 않는다)."""
+    for k, (want, sheet) in enumerate(zip(sources, doc), 1):
+        if plain_letters(want) != plain_letters(sheet.get_text()):
+            lost = plain_letters(want) - plain_letters(sheet.get_text())
+            raise RuntimeError(f"{what} {k}쪽 글자가 합치면서 바뀜(빠진 글자 {''.join(lost.elements())[:30]})")
+
+
 class Target(NamedTuple):
     name: str
     files: list[str]
@@ -67,7 +80,7 @@ def save_pdf(project: Path, names: list[str], out: Path, shots: Path | None = No
     import fitz
     own = browser is None
     browser = browser or Browser()
-    doc, pages, tab = fitz.open(), [], None
+    doc, pages, tab, texts = fitz.open(), [], None, []
     if shots:
         shots.mkdir(parents=True, exist_ok=True)
     try:
@@ -76,10 +89,13 @@ def save_pdf(project: Path, names: list[str], out: Path, shots: Path | None = No
             open_page(tab, project, name)
             made = tab.pdf(width="794px", height="1123px", print_background=True, page_ranges="1", margin=dict.fromkeys(("top", "bottom", "left", "right"), "0"))
             with fitz.open(stream=io.BytesIO(made), filetype="pdf") as one:
+                texts.append(one[0].get_text())
                 doc.insert_pdf(one)
             if shots:
                 pages.append(read_open_page(tab, n, name, shots))
-        doc.save(str(out), deflate=True, garbage=4)
+        doc.save(str(out), deflate=True, garbage=PDF_GARBAGE)
+        with fitz.open(out) as saved:
+            same_text(texts, saved, out.name)
     finally:
         close_tab(tab)                                               # 실패해도 탭을 닫는다(리뷰 11-26)
         doc.close()
@@ -384,6 +400,10 @@ def check_names(names: list[str]) -> None:
 SIDE_TAG = {"학생용": "학생", "강사용": "강사"}
 LEAD_NO = re.compile(r"^(\d+)")
 
+# 저장 꼴. FLAT이면 저장폴더(과목 폴더) 하나에 파일 이름으로만 나누고, 합본은 시험마다 통합본만 만든다
+# (사용자 2026-12-12 "그냥 과목으로만 나누고 파일 이름으로 분류하자", 고른 안 "번호 먼저", "통합본만 남김").
+FLAT = True
+
 
 GROUPS = (("3 평가", ("변형문제", "동형문제", "실전예상", "문제지", "해설지")),        # 앞에서부터 처음 맞는 묶음
           ("2 복습", ("해석", "문장 요약", "단어 시험", "어법")),
@@ -442,7 +462,23 @@ def doc_file(name: str, side: str, title: str) -> str:
     대한 통합본 1개, 그리고 분리된 자료 배치", 고른 안 "세트 폴더 + 묶음 폴더", "세트 합본도 둠", "새 꼴로 + 꼬리표 유지").
     강사용·학생용 폴더 맨 위에 통합본, 세트 폴더 맨 위에 세트 합본(bundle_pdfs)."""
     doc = LEAD_NO.sub(lambda m: f"{int(m[1]):02d}", title).replace(" ", "")
-    return f"{exam_folder(name)}/{side}/{set_folder(name)}/{group_of(title)}/{set_key(name)}_{doc}_{SIDE_TAG.get(side, side)}"
+    tail = f"{set_key(name)}_{doc}_{SIDE_TAG.get(side, side)}"
+    if FLAT:                                                       # 폴더 없이 이름만: <시험>_<번호>_<자료>_<강사|학생>
+        return tail
+    return f"{exam_folder(name)}/{side}/{set_folder(name)}/{group_of(title)}/{tail}"
+
+
+def part_name(name: str, part: str) -> str:
+    """--split으로 나눈 문서의 이름(문제지·해설지 등)."""
+    return f"{name}_{part}" if FLAT else f"{name} - {part}"
+
+
+def exam_of(stem: str) -> str | None:
+    """<시험>_<번호>_<자료>_<강사|학생> 꼴 파일 이름의 시험 부분. 꼬리표나 번호 칸이 없으면 None(통합본에 넣지 않는다)."""
+    parts = stem.rsplit("_", 3)
+    if len(parts) != 4 or parts[3] not in SIDE_TAG.values() or not all(parts):
+        return None
+    return parts[0]
 
 
 def bundle_name(key: str, tag: str) -> str:
@@ -466,14 +502,21 @@ def merge_pdfs(out: Path, parts: list[Path], base: Path) -> bool:
     listed = json.dumps([str(f.relative_to(base)).replace("\\", "/") for f in parts], ensure_ascii=False)
     if out.exists() and out.stat().st_mtime >= max(f.stat().st_mtime for f in parts) and bundle_list(out) == listed:
         return False
-    doc = fitz.open()
+    doc, texts = fitz.open(), []
     for f in parts:
         with fitz.open(f) as one:
+            texts += [sheet.get_text() for sheet in one]
             doc.insert_pdf(one)
     doc.set_metadata({**doc.metadata, "keywords": listed})
     temp = out.with_suffix(".tmp")
-    doc.save(str(temp), deflate=True, garbage=4)
+    doc.save(str(temp), deflate=True, garbage=PDF_GARBAGE)
     doc.close()
+    try:
+        with fitz.open(temp) as saved:
+            same_text(texts, saved, out.name)
+    except RuntimeError:
+        temp.unlink(missing_ok=True)
+        raise
     temp.replace(out)
     return True
 
@@ -500,6 +543,41 @@ def bundle_pdfs(folder: Path, exam: str) -> list[str]:
             if merge_pdfs(out, bundles, sidedir):
                 made.append(out.name)
     return made
+
+
+def flat_order(f: Path) -> tuple:
+    """통합본 차례: 번호(작은 번호부터, 숫자가 아닌 번호는 뒤) → 자료 번호."""
+    _, no, doc, _ = f.stem.rsplit("_", 3)
+    m = LEAD_NO.match(no)
+    return (0, int(m[1]), no, doc) if m else (1, 0, no, doc)
+
+
+def flat_bundles(folder: Path, exam: str) -> list[str]:
+    """저장폴더(과목 폴더)에서 이 시험의 낱개 PDF를 강사·학생마다 이어 <시험>_통합본_<강사|학생>.pdf 하나로. 세트 합본은 없다."""
+    made = []
+    for tag in SIDE_TAG.values():
+        parts = sorted((f for f in folder.glob(f"*_{tag}.pdf")                      # 다른 시험의 통합본은 낱개가 아니다(리뷰 12-12)
+                        if exam_of(f.stem) == exam and not f.name.endswith(f"_통합본_{tag}.pdf")), key=flat_order)
+        if not parts:
+            continue
+        out = folder / whole_name(exam, tag)
+        if merge_pdfs(out, parts, folder):
+            made.append(out.name)
+    return made
+
+
+def bundles(folder: Path, exam: str) -> list[str]:
+    """저장 꼴에 맞는 합본(FLAT: 시험마다 통합본만, 아니면 세트 합본 + 통합본)."""
+    return flat_bundles(folder, exam) if FLAT else bundle_pdfs(folder, exam)
+
+
+def bundle_targets(groups: list[tuple[Path, Path, list[Target], bool]]) -> list[tuple[Path, str]]:
+    """합본을 만들 (저장폴더, 시험). FLAT은 파일 이름의 시험 부분, 아니면 맨 위 폴더(이름에 / 가 든 세트 저장만)."""
+    if FLAT:
+        found = {(folder, exam) for _, folder, jobs, _ in groups for t in jobs if (exam := exam_of(t.name))}
+    else:
+        found = {(folder, t.name.split("/")[0]) for _, folder, jobs, _ in groups for t in jobs if "/" in t.name}
+    return sorted(found)
 
 
 def bundle_list(pdf: Path) -> str:
@@ -542,7 +620,8 @@ def targets(project: Path, names: list[str], split: str) -> list[Target]:
         cut = next((k for k, t in enumerate(heads) if split in t), 0)
         if not cut:
             raise SystemExit(f"{name}: 쪽 제목 가운데 '{split}'이 없거나 첫 쪽부터라 나눌 수 없음({', '.join(heads)})")
-        out += [Target(f"{name} - 문제지", files[:cut], heads[:cut]), Target(f"{name} - {'해설지' if split == '해설' else split}", files[cut:], heads[cut:])]
+        out += [Target(part_name(name, "문제지"), files[:cut], heads[:cut]),
+                Target(part_name(name, "해설지" if split == "해설" else split), files[cut:], heads[cut:])]
     return out
 
 
@@ -704,9 +783,9 @@ def main(argv: list[str] | None = None) -> int:
                     if streak == GIVE_UP:
                         print(f"잠깐 실패(브라우저)가 문서 {GIVE_UP}개에서 잇달아 나서 멈춤 → 메모리를 확인하고 다시 돌린다"
                               "(끝난 문서는 건너뜀)", flush=True)
-    for folder, name in sorted({(folder, t.name.split("/")[0]) for _, folder, jobs, _ in groups for t in jobs if "/" in t.name}):
+    for folder, name in bundle_targets(groups):
         try:
-            for made in bundle_pdfs(folder, name):
+            for made in bundles(folder, name):
                 print(f"{name}: {made} 만듦", flush=True)
         except Exception as e:  # noqa: BLE001 (합본이 실패해도 낱개 저장은 그대로, 실패로 센다)
             failed += 1

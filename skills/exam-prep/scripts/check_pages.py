@@ -29,7 +29,9 @@ CHECK = """
         const q = m.getBoundingClientRect();
         if (q.right > r.right + 2 || q.left < r.left - 2) out.push('식이 칸을 넘음: ' + m.textContent.slice(0, 40));
       }
-    if (el.children.length === 0 && el.scrollWidth > el.clientWidth + 2 && cs.whiteSpace === 'nowrap')
+    if (cs.display === 'flex' && cs.flexWrap === 'nowrap' && el.scrollWidth > el.clientWidth + 2)      // 한 줄에 늘어놓은 선지가 단을 넘음
+      out.push('가로 넘침: ' + (el.textContent || '').trim().slice(0, 40));
+    if ((el.children.length === 0 || cs.display !== 'inline') && el.scrollWidth > el.clientWidth + 2 && cs.whiteSpace === 'nowrap')
       out.push('가로 넘침: ' + (el.textContent || '').trim().slice(0, 40));
   }
   for (const el of root.querySelectorAll('div[style*="position: absolute"]')) {

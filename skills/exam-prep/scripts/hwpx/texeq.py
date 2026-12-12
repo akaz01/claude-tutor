@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import re
 
-TOKEN = re.compile(r"\\(?:text|pt|mathrm)\{[^{}]*\}|\\[A-Za-z]+|\\\\|\\[,{}]|\d{1,3}(?:,\d{3})+(?!\d)|\d+(?:\.\d+)?|[A-Za-z]|\s+|.")
+TOKEN = re.compile(r"\d{1,3}(?:\{,\}\d{3})+|\\(?:text|pt|mathrm)\{[^{}]*\}|\\[A-Za-z]+|\\\\|\\[,{}%]|\d{1,3}(?:,\d{3})+(?!\d)|\d+(?:\.\d+)?|[A-Za-z]|\s+|.")
 RAW = re.compile(r"\\(text|pt|mathrm)\{([^{}]*)\}")
 PLAIN = {"\\le": "<=", "\\leq": "<=", "\\ge": ">=", "\\geq": ">=", "\\ne": "!=", "\\neq": "!=", "\\to": "->", "\\so": "RARROW", "\\Rightarrow": "RARROW",
          "\\Leftrightarrow": "LRARROW", "\\in": "in", "\\notin": "notin", "\\subset": "subset", "\\mid": "|", "\\perp": "bot", "\\parallel": "//",
@@ -17,7 +17,7 @@ PLAIN = {"\\le": "<=", "\\leq": "<=", "\\ge": ">=", "\\geq": ">=", "\\ne": "!=",
          "\\sum": "sum", "\\int": "int", "\\lim": "lim", "|(": "left |", "|)": "right |"}
 GREEK = {"alpha", "beta", "gamma", "delta", "epsilon", "theta", "lambda", "mu", "pi", "rho", "sigma", "phi", "omega"}
 CAPITAL = {"Delta": "DELTA", "Sigma": "SIGMA", "Omega": "OMEGA"}
-DIRECT = {"≤": "<=", "≥": ">=", "≠": "!=", "×": "times", "÷": "div", "·": "cdot", "−": "-", "±": "+-", "→": "->", "∞": "inf", "′": "'"}
+DIRECT = {"\\%": "%", "≤": "<=", "≥": ">=", "≠": "!=", "×": "times", "÷": "div", "·": "cdot", "−": "-", "±": "+-", "→": "->", "∞": "inf", "′": "'"}
 OPEN, CLOSE = {"(": "left (", "[": "left [", "\\{": "left lbrace"}, {")": "right )", "]": "right ]", "\\}": "right rbrace"}
 TALL = ("\\frac", "\\dfrac", "\\binom", "\\begin", "\\int", "\\sum")
 COMMAND = set("#&~`\"}$")                       # 한글 수식에서 명령이 되는 글자
@@ -43,9 +43,11 @@ def tall_bars(tokens: list[str]) -> list[str]:
     return out
 
 
+
+
 class Reader:
     def __init__(self, text: str) -> None:
-        self.tokens = tall_bars([t for t in TOKEN.findall(text) if not t.isspace()])
+        self.tokens = tall_bars([t for t in (g.replace("{,}", ",") for g in TOKEN.findall(text)) if not t.isspace()])
         self.at = 0
 
     def peek(self) -> str:

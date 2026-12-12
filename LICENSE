@@ -27,6 +27,11 @@ still requires permission.
 - 글꼴(skills/exam-prep/assets/fonts): Noto Sans KR, Noto Serif KR, STIX Two Math, Tinos
   (SIL Open Font License 1.1, 라이선스 글은 글꼴 옆의 OFL-*.txt). 웹 글꼴(woff2)로 바꾸고
   Noto 두 글꼴은 드문 한자를 뺐습니다.
+- 인물 그림(skills/exam-prep/assets/clipart): OpenMoji 15.1.0 검은 선 그림
+  (CC BY-SA 4.0, 자세한 것은 그 폴더의 LICENSE.md). 파일 이름만 바꿨습니다.
+- 한국사 본보기 사진(skills/exam-prep/examples/suneung/history/images): 사진마다 원래 사용권
+  (CC BY-SA, 공공누리 제1유형). 작가·출처는 그 폴더의 출처.md와 해설지 끝 '자료 출처' 칸에
+  적었습니다. 흑백으로 바꾸고 크기를 줄였으며, 비파형 동검 사진은 전시 번호표를 지웠습니다.
 
 -----------------------------------------------------------------------
 

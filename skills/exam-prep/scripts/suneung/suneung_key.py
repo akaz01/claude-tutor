@@ -1,6 +1,6 @@
 """수능·모의고사 '정답 및 해설' 꼴 해설지(흑백, 2단). 쪽 틀은 suneung_sheet.py와 같다.
 
-사용법: python scripts/suneung/suneung_key.py <수학|통합과학|영어> <자료.json> <출력폴더> [--title "맨 위 시험 이름"]
+사용법: python scripts/suneung/suneung_key.py <국어|수학|영어|한국사|통합사회|통합과학> <자료.json> <출력폴더> [--title "맨 위 시험 이름"]
 첫 쪽: 시험 이름 줄 → '○○ 영역 정답 및 해설' → 정답표(문항 번호·정답·배점) → 2단 해설.
 문항마다: 번호·정답 줄, [단원]/[유형·소재], [해설], (영어) [해석], [오답 피하기].
 """
@@ -88,7 +88,7 @@ def block(no: int, answer: str, parts: list[tuple[str, bool]]) -> list[tuple[str
     return out
 
 
-# ---------------------------------------------------------------- 수학·과탐
+# ---------------------------------------------------------------- 국어·수학·한국사·통합사회·통합과학
 
 def labelled(head: str, rows: list[str]) -> list[tuple[str, bool]]:
     """이름표와 줄들 → 줄마다 한 조각(긴 해설도 단 사이에서 나뉜다). 이름표는 첫 줄과 붙여 단 끝에 혼자 남지 않게."""
@@ -97,16 +97,21 @@ def labelled(head: str, rows: list[str]) -> list[tuple[str, bool]]:
     return [(head + shown[0], False), *((r, False) for r in shown[1:])]
 
 
-def math_items(data: dict) -> tuple[list[tuple[str, str, str]], list[str]]:
+def math_items(data: dict, subject: str = "수학") -> tuple[list[tuple[str, str, str]], list[str]]:
     from gen_math import answer_text
     from mathtext import mixed
+    table = ss.mock_check().standards(subject)
     rows, blocks = [], []
     for it in data["items"]:
         ans = answer_text(it)
-        rows.append((str(it["no"]), ans, str(it.get("score", 2))))
+        rows.append((str(it["no"]), ans, ss.score_text(it.get("score", 2))))
         why = it.get("why") or []
         why = why if isinstance(why, list) else [why]
-        parts = labelled(line(label("단원") + mixed(it.get("type", ""))) + line(label("해설")), it["solution"])
+        std = [f"{c} {table[c]['text']}" for c in it.get("std", []) if c in table]       # 평가원 문항 정보처럼 성취기준을 밝힌다
+        left = "text-align: left"                    # 양쪽 정렬이면 짧은 줄의 낱말 사이가 크게 벌어진다
+        head = line(label("단원") + mixed(it.get("type", ""))) + "".join(line(label("성취기준") + mixed(s), left) for s in std[:1])
+        head += "".join(line(mixed(s), f"padding-left: 10px; {left}") for s in std[1:])
+        parts = labelled(head + line(label("해설")), it["solution"])
         if why:
             parts += labelled(line(label("오답 피하기")), why)
         blocks += block(it["no"], ans, parts)
@@ -149,8 +154,10 @@ def build(subject: str, data_file: Path, title: str) -> tuple[dict[str, tuple[st
         meta = json.loads(data_file.read_text(encoding="utf-8")).get("meta", {})
     else:
         data = json.loads(data_file.read_text(encoding="utf-8"))
-        rows, blocks = math_items(data)
+        rows, blocks = math_items({"items": ss.mock_check().items_of(data, subject)}, subject)      # 국어는 세트를 펴서
         meta = data["meta"]
+        if src := ss.sources_html(ss.photo_credits(data), ss.has_part(data, "scene")):    # 사진·인물 그림 출처는 해설지 끝에
+            blocks.append((f'<div style="{STYLE}">{src}</div>', False))
     table = answer_table(rows)
     table_h = ss.measure([table])[0] + 6
     from columns import Piece, flow
